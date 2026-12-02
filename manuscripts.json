@@ -6,6 +6,7 @@
   "pub_year": 2021,
   "pub_date": "2021-12-06",
   "title": "EASI-FISH for thick tissue defines lateral hypothalamus spatio-molecular organization",
+  "article_type": "research",
   "acronym": "EASI-FISH",
   "organism": [
    "mouse"
@@ -175,6 +176,7 @@
   "pub_year": 2019,
   "pub_date": "2019-09-30",
   "title": "Scalable and Isotropic Expansion of Tissues with Simply Tunable Expansion Ratio",
+  "article_type": "research",
   "acronym": "ZOOM",
   "organism": [
    "mouse",
@@ -449,6 +451,7 @@
   "pub_year": 2023,
   "pub_date": "2023-01-02",
   "title": "Magnify is a universal molecular anchoring strategy for expansion microscopy",
+  "article_type": "research",
   "acronym": "Magnify",
   "organism": [
    "mouse",
@@ -821,6 +824,7 @@
   "pub_year": 2016,
   "pub_date": "2016-07-04",
   "title": "Nanoscale imaging of RNA with expansion microscopy",
+  "article_type": "research",
   "acronym": "ExFISH",
   "organism": [
    "mouse",
@@ -904,6 +908,7 @@
   "pub_year": 2023,
   "pub_date": "2023-09-18",
   "title": "GelMap: intrinsic calibration and deformation mapping for expansion microscopy",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -1129,6 +1134,7 @@
   "pub_year": 2025,
   "pub_date": "2025-05-07",
   "title": "Light-microscopy-based connectomic reconstruction of mammalian brain tissue",
+  "article_type": "research",
   "acronym": "LICONN",
   "organism": [
    "mouse"
@@ -1409,6 +1415,7 @@
   "pub_year": 2020,
   "pub_date": "2020-07-31",
   "title": "Light microscopy of proteins in their ultrastructural context",
+  "article_type": "research",
   "acronym": "pan-ExM",
   "organism": [
    "human"
@@ -1610,6 +1617,7 @@
   "pub_year": 2022,
   "pub_date": "2022-02-18",
   "title": "Visualizing cellular and tissue ultrastructure using Ten-fold Robust Expansion Microscopy (TREx)",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "mouse",
@@ -1860,6 +1868,7 @@
   "pub_year": 2025,
   "pub_date": "2025-01-10",
   "title": "Super-resolution expansion microscopy in plant roots",
+  "article_type": "research",
   "acronym": "PlantEx",
   "organism": [
    "arabidopsis thaliana"
@@ -2096,6 +2105,7 @@
   "pub_year": 2019,
   "pub_date": "2019-10-17",
   "title": "Mechanically resolved imaging of bacteria using expansion microscopy",
+  "article_type": "research",
   "acronym": "μExM",
   "organism": [
    "lactobacillus plantarum",
@@ -2200,6 +2210,7 @@
   "pub_year": 2019,
   "pub_date": "2019-09-30",
   "title": "Nanoscale imaging of E. coli cells by expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "escherichia coli"
@@ -2249,6 +2260,7 @@
   "pub_year": 2019,
   "pub_date": "2019-11-04",
   "title": "Expansion Microscopy of Lipid Membranes",
+  "article_type": "preprint",
   "acronym": "mExM",
   "organism": [
    "mouse"
@@ -2406,6 +2418,7 @@
   "pub_year": 2025,
   "pub_date": "2025-01-24",
   "title": "Ultrastructure expansion microscopy: Enlarging our perspective on apicomplexan cell division",
+  "article_type": "review",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -2452,7 +2465,8 @@
   "first_author": "Bos",
   "pub_year": 2025,
   "pub_date": "2025-10-30",
-  "title": "Uniform distribution of photosystems in dark-adapted\n                  <i>Synechocystis</i>\n                  cells",
+  "title": "Uniform distribution of photosystems in dark-adapted Synechocystis cells",
+  "article_type": "preprint",
   "acronym": "cryo-ExM",
   "organism": [
    "synechocystis sp. pcc 6803",
@@ -2582,6 +2596,7 @@
   "pub_year": 2022,
   "pub_date": "2022-02-02",
   "title": "Fluorescent labeling of abundant reactive entities (FLARE) for cleared-tissue and super-resolution microscopy",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -2667,6 +2682,7 @@
   "pub_year": 2019,
   "pub_date": "2019-08-23",
   "title": "Molecular organization of mammalian meiotic chromosome axis revealed by expansion STORM microscopy",
+  "article_type": "research",
   "acronym": "ExSTORM",
   "organism": [
    "mouse"
@@ -2825,6 +2841,7 @@
   "pub_year": 2024,
   "pub_date": "2024-05-23",
   "title": "Super‐Resolution Imaging of Clickable Lipids With Lipid Expansion Microscopy (LExM)",
+  "article_type": "protocol",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -2891,6 +2908,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Expansion microscopy on Drosophila spermatocyte centrioles",
+  "article_type": "book_chapter",
   "acronym": "U-ExM",
   "organism": [
    "drosophila melanogaster"
@@ -2950,6 +2968,7 @@
   "pub_year": 2016,
   "pub_date": "2016-04-11",
   "title": "Expansion microscopy with conventional antibodies and fluorescent proteins",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -3185,6 +3204,7 @@
   "pub_year": 2022,
   "pub_date": "2022-08-22",
   "title": "Expansion microscopy with carboxylic trifunctional linkers",
+  "article_type": "research",
   "acronym": "CT-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -3276,6 +3296,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-07",
   "title": "Combining single-molecule and expansion microscopy in fission yeast to visualize protein structures at the nanostructural level",
+  "article_type": "research",
   "acronym": "SExY",
   "organism": [
    "schizosaccharomyces pombe"
@@ -3349,6 +3370,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Expansion STED microscopy (ExSTED)",
+  "article_type": "book_chapter",
   "acronym": "ExSTED",
   "organism": [],
   "organism_canonical": [],
@@ -3460,6 +3482,7 @@
   "pub_year": 2021,
   "pub_date": "2021-11-12",
   "title": "Epitope-preserving magnified analysis of proteome (eMAP)",
+  "article_type": "research",
   "acronym": "eMAP",
   "organism": [
    "mouse",
@@ -3771,7 +3794,8 @@
   "first_author": "Kalichava",
   "pub_year": 2021,
   "pub_date": "2021-10-13",
-  "title": "Ultrastructure expansion microscopy in\n                    <i>Trypanosoma brucei</i>",
+  "title": "Ultrastructure expansion microscopy in Trypanosoma brucei",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -3959,6 +3983,7 @@
   "pub_year": 2021,
   "pub_date": "2021-08-20",
   "title": "Tetra-gel enables superior accuracy in combined super-resolution imaging and expansion microscopy",
+  "article_type": "research",
   "acronym": "tetra-gel ExM",
   "organism": [],
   "organism_canonical": [],
@@ -4003,6 +4028,7 @@
   "pub_year": 2018,
   "pub_date": "2018-02-14",
   "title": "Quantifying Expansion Microscopy with DNA Origami Expansion Nanorulers",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -4035,7 +4061,8 @@
   "first_author": "Sheard",
   "pub_year": 2025,
   "pub_date": "2025-10-28",
-  "title": "A detailed protocol for expansion microscopy of\n                    <i>Paracentrotus lividus</i>\n                    embryos and larvae: Incorporating decalcification for improved imaging",
+  "title": "A detailed protocol for expansion microscopy of Paracentrotus lividus embryos and larvae: Incorporating decalcification for improved imaging",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [
    "paracentrotus lividus"
@@ -4117,6 +4144,7 @@
   "pub_year": 2023,
   "pub_date": "2023-06-20",
   "title": "Ten-fold Robust Expansion Microscopy",
+  "article_type": "protocol",
   "acronym": "TREx",
   "organism": [
    "mouse",
@@ -4222,6 +4250,7 @@
   "pub_year": 2020,
   "pub_date": "2020-06-04",
   "title": "Expansion Microscopy for Beginners: Visualizing Microtubules in Expanded Cultured HeLa Cells",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -4267,6 +4296,7 @@
   "pub_year": 2019,
   "pub_date": "2019-09-30",
   "title": "Nanoscale Imaging of Synaptic Connections with Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -4337,6 +4367,7 @@
   "pub_year": 2019,
   "pub_date": "2019-08-09",
   "title": "Detection of Chlamydia Developmental Forms and Secreted Effectors by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -4443,6 +4474,7 @@
   "pub_year": 2021,
   "pub_date": "2021-03-16",
   "title": "The Expandables: Cracking the Staphylococcal Cell Wall for Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "staphylococcus aureus",
@@ -4632,7 +4664,8 @@
   "first_author": "Parveen",
   "pub_year": 2023,
   "pub_date": "2023-04-28",
-  "title": "Using Expansion Microscopy to Physically Enlarge Whole-Mount &lt;em&gt;Drosophila&lt;/em&gt; Embryos for Super-Resolution Imaging",
+  "title": "Using Expansion Microscopy to Physically Enlarge Whole-Mount Drosophila Embryos for Super-Resolution Imaging",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -4716,6 +4749,7 @@
   "pub_year": 2020,
   "pub_date": "2020-05-29",
   "title": "Feature-rich covalent stains for super-resolution and cleared tissue fluorescence microscopy",
+  "article_type": "research",
   "acronym": "FLARE",
   "organism": [
    "human",
@@ -4798,6 +4832,7 @@
   "pub_year": 2023,
   "pub_date": "2023-10-04",
   "title": "Expansion microscopy resolves the thylakoid structure of spinach",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "spinacia oleracea"
@@ -4836,6 +4871,7 @@
   "pub_year": 2023,
   "pub_date": "2023-12-11",
   "title": "Visualization of Single Escherichia coli Cells in the State of SOS Response using Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "escherichia coli"
@@ -4874,6 +4910,7 @@
   "pub_year": 2022,
   "pub_date": "2022-05-04",
   "title": "Expansion Microscopy on Saccharomyces cerevisiae",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "saccharomyces cerevisiae"
@@ -4922,7 +4959,8 @@
   "first_author": "Derevtsova",
   "pub_year": 2021,
   "pub_date": "2021-07-01",
-  "title": "Applying the Expansion Microscopy\nMethod in Neurobiology",
+  "title": "Applying the Expansion Microscopy Method in Neurobiology",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -4993,6 +5031,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-08",
   "title": "A Multifunctional Probe for Visualization of the Nanoscale Distribution of Cholesterol in Cells by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -5060,6 +5099,7 @@
   "pub_year": 2022,
   "pub_date": "2022-09-28",
   "title": "Single cell analysis of PANoptosome cell death complexes through an expansion microscopy method",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -5150,6 +5190,7 @@
   "pub_year": 2020,
   "pub_date": "2020-12-01",
   "title": "Visualization of the intracellular structures of bacteria using expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "escherichia coli"
@@ -5199,6 +5240,7 @@
   "pub_year": 2021,
   "pub_date": "2021-09-01",
   "title": "Expansion microscopy facilitates quantitative super-resolution studies of cytoskeletal structures in kinetoplastid parasites",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei",
@@ -5404,6 +5446,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-16",
   "title": "HiExM: high-throughput expansion microscopy enables scalable super-resolution imaging",
+  "article_type": "research",
   "acronym": "HiExM",
   "organism": [
    "human"
@@ -5453,6 +5496,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Mechanical expansion microscopy",
+  "article_type": "book_chapter",
   "acronym": "locked-ExM",
   "organism": [
    "escherichia coli",
@@ -5574,7 +5618,8 @@
   "first_author": "Jiang",
   "pub_year": 2018,
   "pub_date": "2018-06-15",
-  "title": "Superresolution imaging of <i>Drosophila</i> tissues using expansion microscopy",
+  "title": "Superresolution imaging of Drosophila tissues using expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -5688,6 +5733,7 @@
   "pub_year": 2018,
   "pub_date": "2018-12-17",
   "title": "Imaging cellular ultrastructures using expansion microscopy (U-ExM)",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii",
@@ -5893,6 +5939,7 @@
   "pub_year": 2024,
   "pub_date": "2024-12-20",
   "title": "Expansion microscopy reveals neural circuit organization in genetic animal models",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [
    "danio rerio",
@@ -5926,6 +5973,7 @@
   "pub_year": 2021,
   "pub_date": "2021-08-25",
   "title": "Morphological assessment of GABA and glutamate inputs to GnRH neurons in intact female mice using expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -6073,6 +6121,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-18",
   "title": "Expansion Microscopy of the Enteric Nervous System: A Feasibility Study",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -6142,6 +6191,7 @@
   "pub_year": 2025,
   "pub_date": "2025-04-10",
   "title": "Root expansion microscopy: A robust method for super resolution imaging in Arabidopsis",
+  "article_type": "research",
   "acronym": "ROOT-ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -6358,6 +6408,7 @@
   "pub_year": 2023,
   "pub_date": "2023-03",
   "title": "Expansion microscopy of neutrophil nuclear structure and extracellular traps",
+  "article_type": "research",
   "acronym": null,
   "organism": [
    "human"
@@ -6496,6 +6547,7 @@
   "pub_year": 2022,
   "pub_date": "2022-10-03",
   "title": "Lipid Expansion Microscopy",
+  "article_type": "research",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -6586,6 +6638,7 @@
   "pub_year": 2018,
   "pub_date": "2018-07-10",
   "title": "X10 expansion microscopy enables 25‐nm resolution on conventional microscopes",
+  "article_type": "research",
   "acronym": "X10",
   "organism": [
    "rat"
@@ -6760,7 +6813,8 @@
   "first_author": "Lin",
   "pub_year": 2022,
   "pub_date": "2022-11-17",
-  "title": "Expansion Microscopy‐based imaging for visualization of mitochondria in <i>Drosophila</i> ovarian germline stem cells",
+  "title": "Expansion Microscopy‐based imaging for visualization of mitochondria in Drosophila ovarian germline stem cells",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -6864,6 +6918,7 @@
   "pub_year": 2017,
   "pub_date": "2017-03-22",
   "title": "Expansion mini-microscopy: An enabling alternative in point-of-care diagnostics",
+  "article_type": "review",
   "acronym": "ExMM",
   "organism": [
    "mouse",
@@ -6948,7 +7003,8 @@
   "first_author": "Klena",
   "pub_year": 2023,
   "pub_date": "2023-09-05",
-  "title": "An In-depth Guide to the Ultrastructural Expansion Microscopy (U-ExM) of &lt;em&gt;Chlamydomonas reinhardtii&lt;/em&gt;",
+  "title": "An In-depth Guide to the Ultrastructural Expansion Microscopy (U-ExM) of Chlamydomonas reinhardtii",
+  "article_type": "protocol",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -7145,6 +7201,7 @@
   "pub_year": 2022,
   "pub_date": "2022-08-09",
   "title": "Ultrastructure Expansion Microscopy (U-ExM) in Trypanosoma cruzi: localization of tubulin isoforms and isotypes",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -7253,6 +7310,7 @@
   "pub_year": 2023,
   "pub_date": "2023-08-11",
   "title": "Expansion microscopy of apicomplexan parasites",
+  "article_type": "review",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -7291,6 +7349,7 @@
   "pub_year": 2017,
   "pub_date": "2017-04-17",
   "title": "Iterative expansion microscopy",
+  "article_type": "research",
   "acronym": "iExM",
   "organism": [
    "mouse"
@@ -7614,6 +7673,7 @@
   "pub_year": 2025,
   "pub_date": "2025-04-20",
   "title": "Visualization of F-Actin Through Expansion Microscopy (ExM) with Trifunctional Linker-Conjugated Phalloidin",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -7659,6 +7719,7 @@
   "pub_year": 2021,
   "pub_date": "2021-03-29",
   "title": "Applications of Super Resolution Expansion Microscopy in Yeast",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "saccharomyces cerevisiae"
@@ -7709,6 +7770,7 @@
   "pub_year": 2022,
   "pub_date": "2022-08-26",
   "title": "A Beginner’s Guide to the Characterization of Hydrogel Microarchitecture for Cellular Applications",
+  "article_type": "review",
   "acronym": null,
   "organism": [],
   "organism_canonical": [],
@@ -7732,6 +7794,7 @@
   "pub_year": 2023,
   "pub_date": "2023-06-20",
   "title": "Expansion Microscopy Application for Calcium Protein Clustering Imaging in Cells and Brain Tissues",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -7802,6 +7865,7 @@
   "pub_year": 2023,
   "pub_date": "2023-05-26",
   "title": "Controlled Grafting Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -7859,6 +7923,7 @@
   "pub_year": 2020,
   "pub_date": "2020-09-15",
   "title": "Practical method for superresolution imaging of primary cilia and centrioles by expansion microscopy using an amplibody for fluorescence signal amplification",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "human"
@@ -8186,6 +8251,7 @@
   "pub_year": 2023,
   "pub_date": "2023-10-25",
   "title": "Enhanced synaptic protein visualization by multicolor super-resolution expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -8342,7 +8408,8 @@
   "first_author": "Cahoon",
   "pub_year": 2017,
   "pub_date": "2017-07-31",
-  "title": "Superresolution expansion microscopy reveals the three-dimensional organization of the\n                    <i>Drosophila</i>\n                    synaptonemal complex",
+  "title": "Superresolution expansion microscopy reveals the three-dimensional organization of the Drosophila synaptonemal complex",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -8536,6 +8603,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-03",
   "title": "Expansion microscopy in Placozoa: improving resolution and preservation of fragile samples during marine expedition",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "trichoplax adhaerens"
@@ -8585,6 +8653,7 @@
   "pub_year": 2024,
   "pub_date": "2024-06-27",
   "title": "PExM: polyplex expansion microscopy for cell trafficking studies",
+  "article_type": "research",
   "acronym": "PExM",
   "organism": [
    "human"
@@ -8665,6 +8734,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-09",
   "title": "Visualization of Trypanosoma brucei flagellar pocket collar biogenesis identifies two new cytoskeletal structures",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -8782,6 +8852,7 @@
   "pub_year": 2025,
   "pub_date": "2025-08-13",
   "title": "Single extracellular vesicle imaging via rolling circle amplification–expansion microscopy",
+  "article_type": "research",
   "acronym": "RCA-ExM",
   "organism": [
    "human"
@@ -8852,6 +8923,7 @@
   "pub_year": 2022,
   "pub_date": "2022-04-05",
   "title": "Aptamer-Based Cell Nucleus Imaging via Expansion Microscopy",
+  "article_type": "research",
   "acronym": "aptamer-ExM",
   "organism": [
    "human"
@@ -8954,6 +9026,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Improving the resolution of fluorescence nanoscopy using post-expansion labeling microscopy",
+  "article_type": "book_chapter",
   "acronym": "ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -8981,6 +9054,7 @@
   "pub_year": 2022,
   "pub_date": "2022-09-29",
   "title": "Improved Dye Survival in Expansion Microscopy through Stabilizer‐Conjugated Linkers",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -9059,6 +9133,7 @@
   "pub_year": 2020,
   "pub_date": "2020-04-03",
   "title": "Expansion Microscopy for Cell Biology Analysis in Fungi",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "ustilago maydis",
@@ -9146,6 +9221,7 @@
   "pub_year": 2023,
   "pub_date": "2023-05-22",
   "title": "Photo-expansion microscopy enables super-resolution imaging of cells embedded in 3D hydrogels",
+  "article_type": "research",
   "acronym": "PhotoExM",
   "organism": [
    "human",
@@ -9354,6 +9430,7 @@
   "pub_year": 2025,
   "pub_date": "2025",
   "title": "Expansion microscopy revealed specific impacts of nano zinc oxide on early organ development in fish",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "oryzias melastigma"
@@ -9403,6 +9480,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-06",
   "title": "Imaging Giardia intestinalis cellular organisation using expansion microscopy reveals atypical centrin localisation",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "giardia intestinalis"
@@ -9486,6 +9564,7 @@
   "pub_year": 2022,
   "pub_date": "2022-06-18",
   "title": "Expansion microscopy allows high resolution single cell analysis of epigenetic readers",
+  "article_type": "research",
   "acronym": "ExEpi",
   "organism": [
    "human"
@@ -9628,6 +9707,7 @@
   "pub_year": 2024,
   "pub_date": "2024-11-22",
   "title": "Accelerated protein retention expansion microscopy using microwave radiation",
+  "article_type": "research",
   "acronym": "M/WExM",
   "organism": [
    "xenopus laevis",
@@ -9780,6 +9860,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-28",
   "title": "Stimuli-Responsive Phosphate Hydrogel: A Study on Swelling Behavior, Mechanical Properties, and Application in Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -9826,6 +9907,7 @@
   "pub_year": 2018,
   "pub_date": "2018-07-10",
   "title": "Volumetric, Nanoscale Optical Imaging of Mouse and Human Kidney via Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -10024,6 +10106,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-09",
   "title": "One-step nanoscale expansion microscopy reveals individual protein shapes",
+  "article_type": "research",
   "acronym": "ONE",
   "organism": [
    "rat",
@@ -10255,6 +10338,7 @@
   "pub_year": 2022,
   "pub_date": "2022-03-07",
   "title": "In Situ Super‐Resolution Imaging of Organoids and Extracellular Matrix Interactions via Phototransfer by Allyl Sulfide Exchange‐Expansion Microscopy (PhASE‐ExM)",
+  "article_type": "research",
   "acronym": "PhASE-ExM",
   "organism": [
    "mouse"
@@ -10361,6 +10445,7 @@
   "pub_year": 2016,
   "pub_date": "2016-07-04",
   "title": "Protein-retention expansion microscopy of cells and tissues labeled using standard fluorescent proteins and antibodies",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "mouse",
@@ -10647,6 +10732,7 @@
   "pub_year": 2025,
   "pub_date": "2025-02-18",
   "title": "Nanoscale Resolution Imaging of Whole Mouse Embryos Using Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -10940,6 +11026,7 @@
   "pub_year": 2022,
   "pub_date": "2022-05-06",
   "title": "Expansion microscopy with ninefold swelling (NIFS) hydrogel permits cellular ultrastructure imaging on conventional microscope",
+  "article_type": "research",
   "acronym": "NIFS",
   "organism": [],
   "organism_canonical": [],
@@ -11030,6 +11117,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-15",
   "title": "3D-Aligner: advanced computational tool for correcting image distortion in expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -11125,6 +11213,7 @@
   "pub_year": 2024,
   "pub_date": "2024-01-01",
   "title": "Following the cellular itinerary of renal aquaporin-2 shuttling with 4.5x expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -11192,6 +11281,7 @@
   "pub_year": 2024,
   "pub_date": "2024-07-12",
   "title": "The components of an electrical synapse as revealed by expansion microscopy of a single synaptic contact",
+  "article_type": "research",
   "acronym": "ProExM",
   "organism": [
    "zebrafish"
@@ -11373,6 +11463,7 @@
   "pub_year": 2023,
   "pub_date": "2023-05-03",
   "title": "Nanoscale Whole-Body Expansion Microscopy Revealed the Early Skeletal Developmental Malformation Induced by Silver Nanoparticles",
+  "article_type": "research",
   "acronym": "whole-ExM",
   "organism": [
    "zebrafish"
@@ -11421,6 +11512,7 @@
   "pub_year": 2019,
   "pub_date": "2019-02-08",
   "title": "Three-Dimensional and Chemical Mapping of Intracellular Signaling Nanodomains in Health and Disease with Enhanced Expansion Microscopy",
+  "article_type": "research",
   "acronym": "EExM",
   "organism": [
    "rat"
@@ -11513,6 +11605,7 @@
   "pub_year": 2015,
   "pub_date": "2015-01-30",
   "title": "Expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -11595,6 +11688,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "A protocol to expand plant nuclei",
+  "article_type": "book_chapter",
   "acronym": "ExM",
   "organism": [
    "hordeum vulgare"
@@ -11655,6 +11749,7 @@
   "pub_year": 2017,
   "pub_date": "2017-10-24",
   "title": "Feasibility of 3D Reconstruction of Neural Morphology Using Expansion Microscopy and Barcode-Guided Agglomeration",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -11678,7 +11773,8 @@
   "first_author": "Bondarenko",
   "pub_year": 2024,
   "pub_date": "2024-09-25",
-  "title": "Enzymatically enhanced ultrastructure expansion microscopy unlocks expansion of\n            <i>in vitro Toxoplasma gondii</i>\n            cysts",
+  "title": "Enzymatically enhanced ultrastructure expansion microscopy unlocks expansion of in vitro Toxoplasma gondii cysts",
+  "article_type": "research",
   "acronym": "StcE-U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -11885,6 +11981,7 @@
   "pub_year": 2020,
   "pub_date": "2020-03",
   "title": "Multiplexed expansion microscopy of the brain through fluorophore screening",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -12087,6 +12184,7 @@
   "pub_year": 2020,
   "pub_date": "2020-04-14",
   "title": "Improving resolving ability of expansion microscopy by varying crosslinker concentration",
+  "article_type": "research",
   "acronym": "0.06%-MBAA ExM",
   "organism": [],
   "organism_canonical": [],
@@ -12131,6 +12229,7 @@
   "pub_year": 2021,
   "pub_date": "2021-05-28",
   "title": "Multiplexed single-cell profiling of chromatin states at genomic loci by expansion microscopy",
+  "article_type": "research",
   "acronym": "SCEPTRE",
   "organism": [
    "human"
@@ -12310,6 +12409,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Expansion microscopy of the mitotic spindle",
+  "article_type": "book_chapter",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -12378,7 +12478,8 @@
   "first_author": "Konupková",
   "pub_year": 2025,
   "pub_date": "2025-02-07",
-  "title": "Visualisation of\n                    <i>Euglena gracilis</i>\n                    organelles and cytoskeleton using expansion microscopy",
+  "title": "Visualisation of Euglena gracilis organelles and cytoskeleton using expansion microscopy",
+  "article_type": "research",
   "acronym": null,
   "organism": [
    "euglena gracilis"
@@ -12473,6 +12574,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-26",
   "title": "Microtubules as a versatile reference standard for expansion microscopy",
+  "article_type": "research",
   "acronym": "X10 ExM",
   "organism": [],
   "organism_canonical": [],
@@ -12639,6 +12741,7 @@
   "pub_year": 2023,
   "pub_date": "2023-11-30",
   "title": "iU-ExM: nanoscopy of organelles and tissues with iterative ultrastructure expansion microscopy",
+  "article_type": "research",
   "acronym": "iU-ExM",
   "organism": [
    "chlamydomonas reinhardtii",
@@ -12880,6 +12983,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-15",
   "title": "Expanding Insights: Harnessing Expansion Microscopy for Super-Resolution Analysis of HIV-1–Cell Interactions",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -13093,6 +13197,7 @@
   "pub_year": 2021,
   "pub_date": "2021-04-27",
   "title": "Measurement of expansion factor and distortion for expansion microscopy using isolated renal glomeruli as landmarks",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "pig",
@@ -13174,6 +13279,7 @@
   "pub_year": 2018,
   "pub_date": "2018-04-19",
   "title": "Expansion Stimulated Emission Depletion Microscopy (ExSTED)",
+  "article_type": "research",
   "acronym": "ExSTED",
   "organism": [
    "mouse",
@@ -13324,6 +13430,7 @@
   "pub_year": 2022,
   "pub_date": "2022-01-13",
   "title": "Visualizing the native cellular organization by coupling cryofixation with expansion microscopy (Cryo-ExM)",
+  "article_type": "research",
   "acronym": "Cryo-ExM",
   "organism": [
    "human",
@@ -13563,6 +13670,7 @@
   "pub_year": 2021,
   "pub_date": "2021-11-06",
   "title": "Expansion Microscopy Reveals Plasmodium falciparum Blood-Stage Parasites Undergo Anaphase with A Chromatin Bridge in the Absence of Mini-Chromosome Maintenance Complex Binding Protein",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -13745,6 +13853,7 @@
   "pub_year": 2021,
   "pub_date": "2021-08-13",
   "title": "Expansion tomography for large volume tissue imaging with nanoscale resolution",
+  "article_type": "research",
   "acronym": "ExT",
   "organism": [
    "mouse"
@@ -13870,6 +13979,7 @@
   "pub_year": 2020,
   "pub_date": "2020-09-24",
   "title": "High-Resolution Imaging of Tumor Spheroids and Organoids Enabled by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -14028,6 +14138,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-28",
   "title": "Proximity labeling expansion microscopy (PL-ExM) evaluates interactome labeling techniques",
+  "article_type": "research",
   "acronym": "PL-ExM",
   "organism": [
    "mouse"
@@ -14219,6 +14330,7 @@
   "pub_year": 2024,
   "pub_date": "2024-12-28",
   "title": "Derivative Technologies of Expansion Microscopy and Applications in Biomedicine",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -14244,6 +14356,7 @@
   "pub_year": 2023,
   "pub_date": "2023-01-05",
   "title": "Expansion microscopy of the chick embryo neural tube to overcome molecular crowding at the centrosomes-cilia",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [
    "chick"
@@ -14407,6 +14520,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Mapping the neuronal cytoskeleton using expansion microscopy",
+  "article_type": "book_chapter",
   "acronym": "ExM",
   "organism": [
    "rat",
@@ -14490,6 +14604,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-02",
   "title": "Expansion and fluctuations-enhanced microscopy for nanoscale molecular profiling of cells and tissues",
+  "article_type": "protocol",
   "acronym": "ExSRRF",
   "organism": [
    "human"
@@ -14559,6 +14674,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-29",
   "title": "Super-resolution co-imaging of proteins and nucleic acids on expansion microscopy",
+  "article_type": "research",
   "acronym": "Phan-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -14688,6 +14804,7 @@
   "pub_year": 2020,
   "pub_date": "2020-03-17",
   "title": "Fluorescence Photobleaching as an Intrinsic Tool to Quantify the 3D Expansion Factor of Biological Samples in Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -14722,6 +14839,7 @@
   "pub_year": 2021,
   "pub_date": "2021",
   "title": "Application of expansion microscopy on developing Arabidopsis seeds",
+  "article_type": "book_chapter",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -14827,6 +14945,7 @@
   "pub_year": 2023,
   "pub_date": "2023-11-13",
   "title": "Visualization of the membrane surface and cytoskeleton of oligodendrocyte progenitor cell growth cones using a combination of scanning ion conductance and four times expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -14907,6 +15026,7 @@
   "pub_year": 2020,
   "pub_date": "2020-07-07",
   "title": "Molecular resolution imaging by post-labeling expansion single-molecule localization microscopy (Ex-SMLM)",
+  "article_type": "research",
   "acronym": "Ex-SMLM",
   "organism": [
    "monkey",
@@ -15045,6 +15165,7 @@
   "pub_year": 2017,
   "pub_date": "2017-07-17",
   "title": "Nanoscale imaging of clinical specimens using pathology-optimized expansion microscopy",
+  "article_type": "research",
   "acronym": "ExPath",
   "organism": [
    "human"
@@ -15281,6 +15402,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-29",
   "title": "Visualizing the trans-synaptic arrangement of synaptic proteins by expansion microscopy",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -15408,6 +15530,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02",
   "title": "Isotropic multi-scale neuronal reconstruction from high-ratio expansion microscopy with contrastive unsupervised deep generative models",
+  "article_type": "research",
   "acronym": "X10",
   "organism": [
    "drosophila"
@@ -15455,6 +15578,7 @@
   "pub_year": 2022,
   "pub_date": "2022-07-19",
   "title": "Imaging nanoscale nuclear structures with expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -15556,6 +15680,7 @@
   "pub_year": 2021,
   "pub_date": "2021-07-07",
   "title": "Protein-retention expansion microscopy for visualizing subcellular organelles in fixed brain tissue",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -15756,7 +15881,8 @@
   "first_author": "Guilloux",
   "pub_year": 2025,
   "pub_date": "2025-06-01",
-  "title": "Optimized expansion microscopy reveals species-specific spindle microtubule organization in <i>Xenopus</i> egg extracts",
+  "title": "Optimized expansion microscopy reveals species-specific spindle microtubule organization in Xenopus egg extracts",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "xenopus laevis",
@@ -15828,7 +15954,8 @@
   "first_author": "Eschment",
   "pub_year": 2025,
   "pub_date": "2025-10-31",
-  "title": "<i>CEP290</i>\n                    deficiency disrupts ciliary axonemal architecture in human iPSC-derived brain organoids",
+  "title": "CEP290 deficiency disrupts ciliary axonemal architecture in human iPSC-derived brain organoids",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -15898,6 +16025,7 @@
   "pub_year": 2020,
   "pub_date": "2020-06-26",
   "title": "Tracking down the molecular architecture of the synaptonemal complex by expansion microscopy",
+  "article_type": "research",
   "acronym": "MAP-SIM",
   "organism": [
    "mouse"
@@ -15990,6 +16118,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-13",
   "title": "Expansion microscopy reveals thylakoid organisation alterations due to genetic mutations and far-red light acclimation",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana",
@@ -16030,6 +16159,7 @@
   "pub_year": 2025,
   "pub_date": "2025-05-15",
   "title": "IntAct-U-ExM: Ultrastructure Expansion microscopy of actin networks via an internally-tagged actin",
+  "article_type": "preprint",
   "acronym": "IntAct-U-ExM",
   "organism": [
    "saccharomyces cerevisiae",
@@ -16093,6 +16223,7 @@
   "pub_year": 2023,
   "pub_date": "2023-07-07",
   "title": "Chromatin expansion microscopy reveals nanoscale organization of transcription and chromatin",
+  "article_type": "research",
   "acronym": "ChromExM",
   "organism": [
    "zebrafish"
@@ -16186,6 +16317,7 @@
   "pub_year": 2024,
   "pub_date": "2024-07-18",
   "title": "Orthogonal DNA Self‐Assembly‐Based Expansion Microscopy Platform for Amplified, Multiplexed Biomarker Imaging",
+  "article_type": "research",
   "acronym": "o-DAExM",
   "organism": [
    "Homo sapiens"
@@ -16356,6 +16488,7 @@
   "pub_year": 2018,
   "pub_date": "2018-01-12",
   "title": "Plasmonic nanoparticle-based expansion microscopy with surface-enhanced Raman and dark-field spectroscopic imaging",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -16415,6 +16548,7 @@
   "pub_year": 2018,
   "pub_date": "2018-03-19",
   "title": "Multiplexed imaging of high-density libraries of RNAs with MERFISH and expansion microscopy",
+  "article_type": "research",
   "acronym": "expansion MERFISH",
   "organism": [
    "human"
@@ -16507,6 +16641,7 @@
   "pub_year": 2023,
   "pub_date": "2023-12",
   "title": "Geometry-preserving expansion microscopy microplates enable high-fidelity nanoscale distortion mapping",
+  "article_type": "research",
   "acronym": "Plate-based ExM",
   "organism": [
    "human",
@@ -16634,6 +16769,7 @@
   "pub_year": 2024,
   "pub_date": "2024-05-07",
   "title": "Ultrastructure expansion microscopy (U‐ExM) of mouse and human kidneys for analysis of subcellular structures",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -16916,6 +17052,7 @@
   "pub_year": 2021,
   "pub_date": "2021-06-10",
   "title": "Expansion Microscopy with a Thermally Adjustable Expansion Factor Using Thermoresponsive Biospecimen–Hydrogel Hybrids",
+  "article_type": "research",
   "acronym": "T-RevExM",
   "organism": [
    "human",
@@ -17087,6 +17224,7 @@
   "pub_year": 2019,
   "pub_date": "2019-11-19",
   "title": "Expansion microscopy for the analysis of centrioles and cilia",
+  "article_type": "research",
   "acronym": "cMAP",
   "organism": [
    "human",
@@ -17311,6 +17449,7 @@
   "pub_year": 2025,
   "pub_date": "2025-05-20",
   "title": "Expansion Microscopy Provides Nanoscale Insight into Nucleolar Reorganization and Nuclear Foci Formation during Nucleolar Stress",
+  "article_type": "research",
   "acronym": "pro-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -17434,6 +17573,7 @@
   "pub_year": 2016,
   "pub_date": "2016-07-25",
   "title": "Multiplexed and scalable super-resolution imaging of three-dimensional protein localization in size-adjustable tissues",
+  "article_type": "research",
   "acronym": "MAP",
   "organism": [
    "mouse"
@@ -17779,6 +17919,7 @@
   "pub_year": 2018,
   "pub_date": "2018-03-05",
   "title": "A three-dimensional single-cell-resolution whole-brain atlas using CUBIC-X expansion microscopy and tissue clearing",
+  "article_type": "research",
   "acronym": "CUBIC-X",
   "organism": [
    "mouse"
@@ -17816,6 +17957,7 @@
   "pub_year": 2023,
   "pub_date": "2023-05-19",
   "title": "Molecular Decrowding by Tissue Expansion Allows Precise Determination of the Spatial Distribution of Synaptic Proteins at a Nanometer Scale by exTEM",
+  "article_type": "research",
   "acronym": "exTEM",
   "organism": [
    "mouse"
@@ -18128,6 +18270,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-31",
   "title": "Ultrastructural expansion microscopy reveals unexpected levels of glycosome heterogeneity in African trypanosomes",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -18199,6 +18342,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-02",
   "title": "From Trypomastigotes to Trypomastigotes: Analyzing the One-Way Intracellular Journey of Trypanosoma cruzi by Ultrastructure Expansion Microscopy",
+  "article_type": "research",
   "acronym": "UExM",
   "organism": [
    "trypanosoma cruzi"
@@ -18270,7 +18414,8 @@
   "first_author": "Atchou",
   "pub_year": 2023,
   "pub_date": "2023-11-30",
-  "title": "Pre-gelation staining expansion microscopy for visualisation of the <i>Plasmodium</i> liver stage",
+  "title": "Pre-gelation staining expansion microscopy for visualisation of the Plasmodium liver stage",
+  "article_type": "research",
   "acronym": "PS-ExM",
   "organism": [
    "plasmodium berghei",
@@ -18411,6 +18556,7 @@
   "pub_year": 2023,
   "pub_date": "2023-09-01",
   "title": "MicroMagnify: A Multiplexed Expansion Microscopy Method for Pathogens and Infected Tissues",
+  "article_type": "research",
   "acronym": "μMagnify",
   "organism": [
    "escherichia coli",
@@ -18679,6 +18825,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-28",
   "title": "Trifunctional sphingomyelin derivatives enable nanoscale resolution of sphingomyelin turnover in physiological and infection processes via expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -18775,6 +18922,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-14",
   "title": "Super‐Resolution Imaging in Collagen‐Abundant Thick Tissues",
+  "article_type": "research",
   "acronym": "ColExM",
   "organism": [
    "mouse"
@@ -18880,6 +19028,7 @@
   "pub_year": 2022,
   "pub_date": "2022-08-29",
   "title": "Revealing nanostructures in brain tissue via protein decrowding by iterative expansion microscopy",
+  "article_type": "research",
   "acronym": "ExR",
   "organism": [
    "mouse"
@@ -19143,6 +19292,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-15",
   "title": "A basal body microtubule singlet-to-doublet transition in Plasmodium male gametogenesis",
+  "article_type": "research",
   "acronym": "iU-ExM",
   "organism": [
    "plasmodium yoelii",
@@ -19260,6 +19410,7 @@
   "pub_year": 2020,
   "pub_date": "2020-05-01",
   "title": "Expansion microscopy of C. elegans",
+  "article_type": "research",
   "acronym": "ExCel",
   "organism": [
    "caenorhabditis elegans"
@@ -19585,6 +19736,7 @@
   "pub_year": 2025,
   "pub_date": "2025-06-13",
   "title": "Fast photostable expansion microscopy using QDots and deconvolution",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -19687,6 +19839,7 @@
   "pub_year": 2018,
   "pub_date": "2018-08-02",
   "title": "Expansion Microscopy: Protocols for Imaging Proteins and RNA in Cells and Tissues",
+  "article_type": "protocol",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -19789,6 +19942,7 @@
   "pub_year": 2025,
   "pub_date": "2025-06-12",
   "title": "Visualizing nuclear pore complex plasticity with pan-expansion microscopy",
+  "article_type": "research",
   "acronym": "pan-ExM",
   "organism": [
    "human"
@@ -19979,6 +20133,7 @@
   "pub_year": 2021,
   "pub_date": "2021-01-29",
   "title": "Expansion sequencing: Spatially precise in situ transcriptomics in intact biological systems",
+  "article_type": "research",
   "acronym": "ExSeq",
   "organism": [
    "mouse",
@@ -20087,6 +20242,7 @@
   "pub_year": 2022,
   "pub_date": "2022-07-09",
   "title": "Nanoscale fluorescence imaging of biological ultrastructure via molecular anchoring and physical expansion",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -20113,6 +20269,7 @@
   "pub_year": 2021,
   "pub_date": "2021-07-06",
   "title": "Label-retention expansion microscopy",
+  "article_type": "research",
   "acronym": "LR-ExM",
   "organism": [
    "human",
@@ -20313,7 +20470,8 @@
   "first_author": "Wen",
   "pub_year": 2020,
   "pub_date": "2020-03-16",
-  "title": "Evaluation of Direct Grafting Strategies <i>via</i> Trivalent Anchoring for Enabling Lipid Membrane and Cytoskeleton Staining in Expansion Microscopy",
+  "title": "Evaluation of Direct Grafting Strategies via Trivalent Anchoring for Enabling Lipid Membrane and Cytoskeleton Staining in Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -20404,6 +20562,7 @@
   "pub_year": 2019,
   "pub_date": "2019-02-08",
   "title": "Light-sheet fluorescence expansion microscopy: fast mapping of neural circuits at super resolution",
+  "article_type": "research",
   "acronym": "LSFEM",
   "organism": [
    "mouse"
@@ -20528,6 +20687,7 @@
   "pub_year": 2022,
   "pub_date": "2022-05-09",
   "title": "Expansion Microscopy for Imaging the Cell–Material Interface",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -20631,6 +20791,7 @@
   "pub_year": 2024,
   "pub_date": "2024-03-10",
   "title": "Expansion and Light‐Sheet Microscopy for Nanoscale 3D Imaging",
+  "article_type": "review",
   "acronym": "ExLSFM",
   "organism": [],
   "organism_canonical": [],
@@ -20654,6 +20815,7 @@
   "pub_year": 2017,
   "pub_date": "2017-11-21",
   "title": "Expansion microscopy of zebrafish for neuroscience and developmental biology studies",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "zebrafish"
@@ -20746,6 +20908,7 @@
   "pub_year": 2020,
   "pub_date": "2020-06-26",
   "title": "ExCIDS: a combined approach coupling Expansion Microscopy (ExM) and Circular Intensity Differential Scattering (CIDS) for chromatin-DNA imaging",
+  "article_type": "research",
   "acronym": "ExCIDS",
   "organism": [],
   "organism_canonical": [],
@@ -20780,6 +20943,7 @@
   "pub_year": 2023,
   "pub_date": "2023-12-18",
   "title": "Atlas of Plasmodium falciparum intraerythrocytic development using expansion microscopy",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -21148,6 +21312,7 @@
   "pub_year": 2023,
   "pub_date": "2023-08-31",
   "title": "Imaging brain tissue architecture across millimeter to nanometer scales",
+  "article_type": "research",
   "acronym": "proExM, MAP",
   "organism": [
    "mouse"
@@ -21251,6 +21416,7 @@
   "pub_year": 2020,
   "pub_date": "2020-12-07",
   "title": "Click-ExM enables expansion microscopy for all biomolecules",
+  "article_type": "research",
   "acronym": "click-ExM",
   "organism": [
    "human",
@@ -21427,6 +21593,7 @@
   "pub_year": 2025,
   "pub_date": "2025-04-22",
   "title": "TEMI: tissue-expansion mass-spectrometry imaging",
+  "article_type": "research",
   "acronym": "TEMI",
   "organism": [
    "mouse"
@@ -21488,6 +21655,7 @@
   "pub_year": 2025,
   "pub_date": "2025-06-16",
   "title": "Expansion microscopy reveals nano-scale insights into the human neuromuscular junction",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -21559,6 +21727,7 @@
   "pub_year": 2024,
   "pub_date": "2024-03-30",
   "title": "Proteus mirabilis biofilm expansion microscopy yields over 4-fold magnification for super-resolution of biofilm structure and subcellular DNA organization",
+  "article_type": "research",
   "acronym": "PmbExM",
   "organism": [
    "Proteus mirabilis"
@@ -21620,6 +21789,7 @@
   "pub_year": 2022,
   "pub_date": "2022-10-21",
   "title": "Meeting Zn Needs during Medaka Eye Development: Nanoscale Visualization of Retina by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "oryzias melastigma"
@@ -21670,6 +21840,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-11",
   "title": "Single-shot 20-fold expansion microscopy",
+  "article_type": "research",
   "acronym": "20ExM",
   "organism": [
    "mouse"
@@ -21796,6 +21967,7 @@
   "pub_year": 2023,
   "pub_date": "2023-06-12",
   "title": "Plasmon-Enhanced Expansion Microscopy",
+  "article_type": "research",
   "acronym": "p-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -21831,6 +22003,7 @@
   "pub_year": 2023,
   "pub_date": "2023-12-05",
   "title": "Expansion microscopy applied to mono- and dual-species biofilms",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "limosilactobacillus reuteri",
@@ -21933,6 +22106,7 @@
   "pub_year": 2023,
   "pub_date": "2023-08-07",
   "title": "An Image-Based High-Throughput and High-Content Drug Screening Method Based on Microarray and Expansion Microscopy",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -22000,7 +22174,8 @@
   "first_author": "Cox",
   "pub_year": 2025,
   "pub_date": "2025-03-06",
-  "title": "<scp>ExPOSE</scp>\n                    : a comprehensive toolkit to perform expansion microscopy in plant protoplast systems",
+  "title": "ExPOSE : a comprehensive toolkit to perform expansion microscopy in plant protoplast systems",
+  "article_type": "research",
   "acronym": "ExPOSE",
   "organism": [
    "arabidopsis thaliana",
@@ -22089,6 +22264,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-09",
   "title": "Expansion microscopy reveals characteristic ultrastructural features of pathogenic budding yeast species",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "candida albicans",
@@ -22219,6 +22395,7 @@
   "pub_year": 2022,
   "pub_date": "2022-01-25",
   "title": "Expansion microscopy of Plasmodium gametocytes reveals the molecular architecture of a bipartite microtubule organisation centre coordinating mitosis with axoneme assembly",
+  "article_type": "research",
   "acronym": "U-ExM, Pan-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -22329,6 +22506,7 @@
   "pub_year": 2023,
   "pub_date": "2023-03-21",
   "title": "Expansion microscopy with trypsin digestion and tyramide signal amplification (TT-ExM) for protein and lipid staining",
+  "article_type": "preprint",
   "acronym": "TT-ExM",
   "organism": [
    "african green monkey",
@@ -22459,6 +22637,7 @@
   "pub_year": 2025,
   "pub_date": "2025-02-12",
   "title": "Dense, continuous membrane labeling and expansion microscopy visualization of ultrastructure in tissues",
+  "article_type": "research",
   "acronym": "umExM",
   "organism": [
    "mouse"
@@ -22575,6 +22754,7 @@
   "pub_year": 2023,
   "pub_date": "2023-11-23",
   "title": "Differential labelling of human sub-cellular compartments with fluorescent dye esters and expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -22843,6 +23023,7 @@
   "pub_year": 2020,
   "pub_date": "2020-03-19",
   "title": "Nanoscale imaging using differential expansion microscopy",
+  "article_type": "research",
   "acronym": "DiExM",
   "organism": [
    "rat",
@@ -22914,6 +23095,7 @@
   "pub_year": 2021,
   "pub_date": "2021-08-23",
   "title": "A Universal Labeling Strategy for Nucleic Acids in Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -23035,7 +23217,8 @@
   "first_author": "Suen",
   "pub_year": 2023,
   "pub_date": "2023-02-07",
-  "title": "Expansion microscopy reveals subdomains in\n                    <i>C. elegans</i>\n                    germ granules",
+  "title": "Expansion microscopy reveals subdomains in C. elegans germ granules",
+  "article_type": "research",
   "acronym": "EExM",
   "organism": [
    "caenorhabditis elegans"
@@ -23128,6 +23311,7 @@
   "pub_year": 2025,
   "pub_date": "2025-02-11",
   "title": "Functionalized Docetaxel Probes for Refined Visualization of Mitotic Spindles by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [],
   "organism_canonical": [],
@@ -23261,6 +23445,7 @@
   "pub_year": 2025,
   "pub_date": "2025-06",
   "title": "Ultrastructural expansion microscopy (U-ExM) visualization of malaria parasite dense granules using RESA as a representative marker protein",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -23343,6 +23528,7 @@
   "pub_year": 2017,
   "pub_date": "2017-11-30",
   "title": "Hybrid Structured Illumination Expansion Microscopy Reveals Microbial Cytoskeleton Organization",
+  "article_type": "research",
   "acronym": "ExSIM",
   "organism": [
    "giardia lamblia"
@@ -23448,6 +23634,7 @@
   "pub_year": 2025,
   "pub_date": "2025-04-25",
   "title": "Expansion microscopy allows quantitative characterization of structural organization of platelet aggregates",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -23519,6 +23706,7 @@
   "pub_year": 2022,
   "pub_date": "2022-03-01",
   "title": "Simultaneous expansion microscopy imaging of proteins and mRNAs via dual-ExM",
+  "article_type": "research",
   "acronym": "dual-ExM",
   "organism": [
    "mouse"
@@ -23656,6 +23844,7 @@
   "pub_year": 2023,
   "pub_date": "2023-07-08",
   "title": "Expansion microscopy in honeybee brains for high-resolution neuroanatomical analyses in social insects",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "honeybee"
@@ -23815,6 +24004,7 @@
   "pub_year": 2018,
   "pub_date": "2018-08-02",
   "title": "Combined expansion microscopy with structured illumination microscopy for analyzing protein complexes",
+  "article_type": "protocol",
   "acronym": "ExM-SIM",
   "organism": [
    "drosophila melanogaster"
@@ -23886,6 +24076,7 @@
   "pub_year": 2021,
   "pub_date": "2021-10-04",
   "title": "Subdiffraction-resolution fluorescence imaging of immunological synapse formation between NK cells and A. fumigatus by expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -24028,6 +24219,7 @@
   "pub_year": 2023,
   "pub_date": "2023-04-11",
   "title": "Aptamer-based expansion microscopy platform enables signal-amplified imaging of dendritic spines",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -24076,6 +24268,7 @@
   "pub_year": 2021,
   "pub_date": "2021-08-27",
   "title": "Toward High Spatially Resolved Proteomics Using Expansion Microscopy",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -24099,6 +24292,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-02",
   "title": "Photoacoustic expansion microscopy of melanosomes",
+  "article_type": "research",
   "acronym": "PA-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -24120,6 +24314,7 @@
   "pub_year": 2020,
   "pub_date": "2020-07-15",
   "title": "Using Expansion Microscopy to Visualize and Characterize the Morphology of Mitochondrial Cristae",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -24290,6 +24485,7 @@
   "pub_year": 2021,
   "pub_date": "2021-03-11",
   "title": "Expansion microscopy provides new insights into the cytoskeleton of malaria parasites including the conservation of a conoid",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei",
@@ -24431,6 +24627,7 @@
   "pub_year": 2020,
   "pub_date": "2020-11-11",
   "title": "Challenges of Using Expansion Microscopy for Super-resolved Imaging of Cellular Organelles",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -24533,6 +24730,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-13",
   "title": "One step 4x and 12x 3D-ExM: robust super-resolution microscopy in cell biology",
+  "article_type": "preprint",
   "acronym": "3D-ExM",
   "organism": [
    "human",
@@ -24763,7 +24961,8 @@
   "first_author": "Kuo",
   "pub_year": 2024,
   "pub_date": "2024-11-23",
-  "title": "Bio-orthogonal Glycan Imaging of Cultured Cells and Whole Animal <i>C. elegans</i> with Expansion Microscopy",
+  "title": "Bio-orthogonal Glycan Imaging of Cultured Cells and Whole Animal C. elegans with Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "caenorhabditis elegans",
@@ -24836,6 +25035,7 @@
   "pub_year": 2022,
   "pub_date": "2022-12-16",
   "title": "Ultrastructure expansion microscopy reveals the cellular architecture of budding and fission yeast",
+  "article_type": "research",
   "acronym": "UExM",
   "organism": [
    "saccharomyces cerevisiae",
@@ -25076,6 +25276,7 @@
   "pub_year": 2022,
   "pub_date": "2022-11-30",
   "title": "Spatially resolved proteomics via tissue expansion",
+  "article_type": "research",
   "acronym": "ProteomEx",
   "organism": [
    "mouse"
@@ -25146,6 +25347,7 @@
   "pub_year": 2022,
   "pub_date": "2022-09-30",
   "title": "TissUExM enables quantitative ultrastructural analysis in whole vertebrate embryos by expansion microscopy",
+  "article_type": "research",
   "acronym": "TissUExM",
   "organism": [
    "zebrafish",
@@ -25363,6 +25565,7 @@
   "pub_year": 2020,
   "pub_date": "2020-12-02",
   "title": "Nanoscale imaging of bacterial infections by sphingolipid expansion microscopy",
+  "article_type": "research",
   "acronym": "sphingolipid ExM",
   "organism": [
    "human",
@@ -25473,6 +25676,7 @@
   "pub_year": 2021,
   "pub_date": "2021-06-26",
   "title": "Expansion microscopy-based imaging of nuclear structures in cultured cells",
+  "article_type": "protocol",
   "acronym": "X10",
   "organism": [
    "human"
@@ -25588,6 +25792,7 @@
   "pub_year": 2024,
   "pub_date": "2024-12-30",
   "title": "Rapid lightsheet fluorescence imaging of whole Drosophila brains at nanoscale resolution by potassium acrylate-based expansion microscopy",
+  "article_type": "research",
   "acronym": "KA-ExM/PKA-ExM",
   "organism": [
    "drosophila melanogaster",
@@ -25697,6 +25902,7 @@
   "pub_year": 2020,
   "pub_date": "2020-04-01",
   "title": "Nanoscale imaging of clinical specimens using conventional and rapid-expansion pathology",
+  "article_type": "protocol",
   "acronym": "ExPath",
   "organism": [
    "human"
@@ -26053,6 +26259,7 @@
   "pub_year": 2025,
   "pub_date": "2025-02-05",
   "title": "Mapping Protein Distribution in the Canine Photoreceptor Sensory Cilium and Calyceal Processes by Ultrastructure Expansion Microscopy",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -26420,6 +26627,7 @@
   "pub_year": 2020,
   "pub_date": "2020-12-14",
   "title": "PAExM: label-free hyper-resolution photoacoustic expansion microscopy",
+  "article_type": "research",
   "acronym": "PAExM",
   "organism": [
    "mouse"
@@ -26445,6 +26653,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-02",
   "title": "Mapping EGFR1 sorting domains in endosomes with a calibrated 3D expansion microscopy toolkit",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -26537,6 +26746,7 @@
   "pub_year": 2024,
   "pub_date": "2024-11-20",
   "title": "Adhesive interactions within microbial consortia can be differentiated at the single-cell level through expansion microscopy",
+  "article_type": "research",
   "acronym": "heterotropic expansion microscopy",
   "organism": [
    "streptococcus mutans",
@@ -26595,6 +26805,7 @@
   "pub_year": 2023,
   "pub_date": "2023-12-08",
   "title": "Protein and lipid expansion microscopy with trypsin and tyramide signal amplification for 3D imaging",
+  "article_type": "research",
   "acronym": "TT-ExM",
   "organism": [
    "monkey",
@@ -26700,6 +26911,7 @@
   "pub_year": 2023,
   "pub_date": "2023-10-03",
   "title": "Trifunctional Linkers Enable Improved Visualization of Actin by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -26881,6 +27093,7 @@
   "pub_year": 2023,
   "pub_date": "2023-08-01",
   "title": "Iterative immunostaining combined with expansion microscopy and image processing reveals nanoscopic network organization of nuclear lamina",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "dog",
@@ -26974,7 +27187,8 @@
   "first_author": "Park",
   "pub_year": 2020,
   "pub_date": "2020-10-23",
-  "title": "Super-Resolution Three-Dimensional Imaging of Actin Filaments in Cultured Cells and the Brain <i>via</i> Expansion Microscopy",
+  "title": "Super-Resolution Three-Dimensional Imaging of Actin Filaments in Cultured Cells and the Brain via Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -27246,6 +27460,7 @@
   "pub_year": 2023,
   "pub_date": "2023-09-20",
   "title": "Expansion microscopy using a single anchor molecule for high-yield multiplexed imaging of proteins and RNAs",
+  "article_type": "research",
   "acronym": "uniExM",
   "organism": [
    "human",
@@ -27397,6 +27612,7 @@
   "pub_year": 2021,
   "pub_date": "2021-03-29",
   "title": "A highly homogeneous polymer composed of tetrahedron-like monomers for high-isotropy expansion microscopy",
+  "article_type": "research",
   "acronym": "TG-based ExM",
   "organism": [
    "mouse",
@@ -27583,6 +27799,7 @@
   "pub_year": 2020,
   "pub_date": "2020-09-17",
   "title": "Prospects and limitations of expansion microscopy in chromatin ultrastructure determination",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "hordeum vulgare"
@@ -27655,6 +27872,7 @@
   "pub_year": 2021,
   "pub_date": "2021-05-14",
   "title": "Expansion Microscopy with Multifunctional Polymer Dots",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -27822,6 +28040,7 @@
   "pub_year": 2020,
   "pub_date": "2020-04-27",
   "title": "‘Live and Large’: Super-Resolution Optical Fluctuation Imaging (SOFI) and Expansion Microscopy (ExM) of Microtubule Remodelling by Rabies Virus P Protein",
+  "article_type": "research",
   "acronym": "Pro-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -27866,6 +28085,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-20",
   "title": "Expansion Microscopy of Synaptic Contacts on the Mauthner Cells of Larval Zebrafish",
+  "article_type": "protocol",
   "acronym": "proExM",
   "organism": [
    "danio rerio"
@@ -28038,6 +28258,7 @@
   "pub_year": 2024,
   "pub_date": "2024-07-22",
   "title": "Multiplexed spatial transcriptomics methods and the application of expansion microscopy",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -28060,6 +28281,7 @@
   "pub_year": 2023,
   "pub_date": "2023-10-04",
   "title": "Expansion Microscopy of trichomonads",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trichomonas vaginalis",
@@ -28156,6 +28378,7 @@
   "pub_year": 2018,
   "pub_date": "2018-09-27",
   "title": "Expansion enhanced nanoscopy",
+  "article_type": "research",
   "acronym": "ExN",
   "organism": [
    "mouse"
@@ -28281,6 +28504,7 @@
   "pub_year": 2019,
   "pub_date": "2019-02-18",
   "title": "A practical guide to optimization in X10 expansion microscopy",
+  "article_type": "protocol",
   "acronym": "X10",
   "organism": [
    "rat"
@@ -28371,7 +28595,8 @@
   "first_author": "Takahashi",
   "pub_year": 2026,
   "pub_date": "2026-05-27",
-  "title": "Cross-species molecular mapping of the photoreceptor sensory cilium and periciliary complexes identifies conserved and species-specific architectural features",
+  "title": "Cross-species molecular mapping of the photoreceptor sensory cilium and periciliary structures identifies conserved and species-specific architectural features",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "canine",
@@ -28398,6 +28623,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-05",
   "title": "In situ proteomics unveils specialized domains for extrasynaptic signaling on neuronal cilia",
+  "article_type": "research",
   "acronym": "pan-ExM-t",
   "organism": [
    "mouse"
@@ -28519,6 +28745,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-04",
   "title": "High-fold Homogeneous Expansion Microscopy Reveals Ultrastructural Centrioles",
+  "article_type": "research",
   "acronym": "hiHomoExM",
   "organism": [
    "human"
@@ -28730,6 +28957,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-01",
   "title": "Revisiting the Molecular Architecture of Photoreceptor Ribbon Synapses Using Ultrastructure Expansion Microscopy",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -29170,6 +29398,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-14",
   "title": "Cryptosporidium secreted proteins form a complex layered interface with the host cell",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum",
@@ -29283,6 +29512,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-21",
   "title": "A genome-wide genetic screen identifies a novel kDNA replication protein in trypanosomes",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -29395,6 +29625,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-15",
   "title": "Expansion Revealing of Pathology Resolves Nanostructures Associated with Inflammatory Phenotypes in COVID-19 Decedent Human Brain Tissue",
+  "article_type": "preprint",
   "acronym": "ExRPath",
   "organism": [
    "human"
@@ -29418,6 +29649,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-16",
   "title": "HAK-actin, a U-ExM-compatible probe to image the actin cytoskeleton",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -29774,7 +30006,8 @@
   "first_author": "De Grandis",
   "pub_year": 2026,
   "pub_date": "2026-06-02",
-  "title": "Revisiting cysteine protease function in\n                    <i>Trypanosoma cruzi</i>\n                    : implications for parasite egress and differentiation",
+  "title": "Revisiting cysteine protease function in Trypanosoma cruzi : implications for parasite egress and differentiation",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi",
@@ -29844,6 +30077,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-22",
   "title": "Simultaneous brain-wide single-cell recording resolves spatiotemporal memory architecture",
+  "article_type": "preprint",
   "acronym": "GLOBE",
   "organism": [
    "Mus musculus"
@@ -29867,6 +30101,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-22",
   "title": "Single-Molecule Localization Expansion Nanoscopy via Spontaneously Blinking Fluorophores",
+  "article_type": "research",
   "acronym": "Ex-STORM",
   "organism": [],
   "organism_canonical": [],
@@ -29942,6 +30177,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-22",
   "title": "Tensile expansion microscopy applies mechanical force to super-resolve fixed and image live cellular samples",
+  "article_type": "preprint",
   "acronym": "TExM",
   "organism": [],
   "organism_canonical": [],
@@ -29984,6 +30220,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-18",
   "title": "Review of expansion microscopy combined with advanced imaging modalities",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -30003,6 +30240,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-13",
   "title": "Low concentrations of amyloid-beta oligomers induce synaptogenesis characteristic for mild cognitive impairment and alter the de novo proteome",
+  "article_type": "research",
   "acronym": null,
   "organism": [
    "rat"
@@ -30091,6 +30329,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-23",
   "title": "pan-ASLM: Axially Swept Light Sheet Microscopy for Fast and High-Resolution Imaging of Expanded Samples",
+  "article_type": "research",
   "acronym": "pan-ExM",
   "organism": [
    "mouse"
@@ -30157,6 +30396,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-25",
   "title": "A high-affinity split-HaloTag for live-cell protein labeling",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -30221,6 +30461,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-17",
   "title": "Mapping Epidermal Growth Factor Receptor-1 Sorting Domains in Endosomes with a Calibrated Three-Dimensional Expansion Microscopy Toolkit",
+  "article_type": "research",
   "acronym": "10× ExM",
   "organism": [
    "human"
@@ -30430,6 +30671,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-07",
   "title": "Molecular architecture of the ciliary base in mammalian multiciliated cells",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -30586,6 +30828,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-24",
   "title": "Loss-of-function variants in SAXO6, encoding a microtubule inner protein of photoreceptor cilia, cause a late-onset retinal dystrophy",
+  "article_type": "research",
   "acronym": "iU-ExM",
   "organism": [
    "human"
@@ -30676,6 +30919,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-14",
   "title": "Expansion Microscopy reveals changes in cellular and extracellular structures between healthy and perturbed tendons",
+  "article_type": "preprint",
   "acronym": "FLARE-ExM",
   "organism": [
    "mouse",
@@ -30768,6 +31012,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-28",
   "title": "3D Expansion–PALM (PhotoActivated Localization Microscopy) Dissects Protein–Protein Interactions Down to the Molecular Scale in Bacteria",
+  "article_type": "research",
   "acronym": "Ex-PALM",
   "organism": [
    "escherichia coli"
@@ -30814,6 +31059,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-29",
   "title": "The trypanosomatid dynamin-like protein associates with glycosomes",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "Crithidia fasciculata",
@@ -30950,6 +31196,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-24",
   "title": "A geothermal amoeba sets a new upper temperature limit for eukaryotes",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "Incendiamoeba cascadensis",
@@ -30975,6 +31222,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-18",
   "title": "Plants in the expansion era: recent advances in expansion microscopy in plant systems",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [
    "hordeum vulgare",
@@ -31008,6 +31256,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-09",
   "title": "The luminal ring protein C2CD3 acts as a radial in-to-out organizer of the distal centriole and appendages",
+  "article_type": "research",
   "acronym": "U-ExM / iU-ExM",
   "organism": [
    "human",
@@ -31295,6 +31544,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-27",
   "title": "Polarity reversal of stable microtubules during neuronal development",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -31372,6 +31622,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-27",
   "title": "An essential adaptor for apicoplast fission and inheritance in malaria parasites",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -31440,6 +31691,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-18",
   "title": "Srcap Chromatin Remodeler Is Required for Efficient Replication Dynamics in Mammalian Cells",
+  "article_type": "research",
   "acronym": null,
   "organism": [
    "human"
@@ -31473,6 +31725,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-20",
   "title": "High Precision Antibody-Free Microtubule Labeling for Expansion Microscopy",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -31504,6 +31757,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-11",
   "title": "Protocol for 3D sub-10-nm multicolor expansion STED nanoscopy using small-molecule organic probes",
+  "article_type": "protocol",
   "acronym": "SMOP-ExSTED",
   "organism": [
    "monkey",
@@ -31549,6 +31803,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-03",
   "title": "Canine parvovirus infection affects host cell nucleolar organization and ribosome biogenesis",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "felis catus",
@@ -31641,6 +31896,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03",
   "title": "Protocol for applying expansion microscopy to the study of mammalian neuromuscular junctions",
+  "article_type": "protocol",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -31708,6 +31964,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-05",
   "title": "Optical super-resolution histology of formalin-fixed paraffin-embedded tissue samples: challenges and opportunities",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -31731,7 +31988,8 @@
   "first_author": "Xu",
   "pub_year": 2025,
   "pub_date": "2025-11-12",
-  "title": "A self-organizing single-cell morphology circuit optimizes\n                  <i>Podophrya collini</i>\n                  predatory trap structure",
+  "title": "A self-organizing single-cell morphology circuit optimizes Podophrya collini predatory trap structure",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "podophrya collini"
@@ -31822,6 +32080,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-24",
   "title": "Metalens for passive generation of a droplet Bessel beam",
+  "article_type": "research",
   "acronym": "iExM",
   "organism": [],
   "organism_canonical": [],
@@ -31864,6 +32123,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-01",
   "title": "Dynamic remodeling of centrioles and the microtubule cytoskeleton in the lifecycle of chytrid fungi",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "rhizoclosmatium globosum"
@@ -31987,6 +32247,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-28",
   "title": "PCM1 coordinates centrosome asymmetry with polarized endosome dynamics to regulate daughter cell fate",
+  "article_type": "research",
   "acronym": "LR-ExM",
   "organism": [
    "zebrafish"
@@ -32174,6 +32435,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-24",
   "title": "RNG2 tethers the conoid to the apical polar ring in Toxoplasma gondii to enable parasite motility and invasion",
+  "article_type": "research",
   "acronym": "iU-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -32242,6 +32504,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-05",
   "title": "Centrin-POC5 inner scaffold provides distal centriole integrity for sperm flagellar assembly",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -32484,6 +32747,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-01",
   "title": "Two genes, one culprit - a functional candidate validation of a SPATA7 deletion in dogs with day blindness/retinal degeneration",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -32572,6 +32836,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-22",
   "title": "Nanoscale Imaging of Biological Tissues: Techniques, Challenges and Emerging Frontiers",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -32591,6 +32856,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-06",
   "title": "Visualising viral interactions and mechanisms at the nanoscale with expansion microscopy",
+  "article_type": "review",
   "acronym": null,
   "organism": [],
   "organism_canonical": [],
@@ -32610,6 +32876,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-31",
   "title": "Discovery of Abundant Nano-scale Lymphatic-like Vessels in Brains",
+  "article_type": "preprint",
   "acronym": null,
   "organism": [
    "mouse",
@@ -32680,6 +32947,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-02",
   "title": "Unraveling Subcellular Ultrastructure with Cyclically Multiplexed Expansion Microscopy",
+  "article_type": "preprint",
   "acronym": "Cy-ExM",
   "organism": [
    "mouse"
@@ -32759,6 +33027,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-15",
   "title": "Maximising imaging volumes of expanded tissues for inverted fluorescence microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -32857,7 +33126,8 @@
   "first_author": "Gurung",
   "pub_year": 2026,
   "pub_date": "2026-01-08",
-  "title": "The essential function of the apical polar ring during the blood stage of\n                  <i>Plasmodium falciparum</i>",
+  "title": "The essential function of the apical polar ring during the blood stage of Plasmodium falciparum",
+  "article_type": "preprint",
   "acronym": "iU-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -32948,6 +33218,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-20",
   "title": "Correcting Image Distortion in Expansion Microscopy Using 3D-Aligner",
+  "article_type": "protocol",
   "acronym": "3D-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -32967,6 +33238,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-27",
   "title": "Landscape expansion microscopy reveals interactions between membrane and phase-separated organelles",
+  "article_type": "research",
   "acronym": "land-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -33195,7 +33467,8 @@
   "first_author": "Burns",
   "pub_year": 2026,
   "pub_date": "2026-01-19",
-  "title": "Visualizing\n                    <i>Drosophila</i>\n                    centrioles by expansion microscopy",
+  "title": "Visualizing Drosophila centrioles by expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster",
@@ -33430,7 +33703,8 @@
   "first_author": "Mitchell",
   "pub_year": 2026,
   "pub_date": "2026-01-30",
-  "title": "Principles of\n                  <i>in situ</i>\n                  protein sequencing: expansion microscopy-adapted Edman degradation and amino acid recognition",
+  "title": "Principles of in situ protein sequencing: expansion microscopy-adapted Edman degradation and amino acid recognition",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -33450,6 +33724,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-22",
   "title": "Dual-Color Expansion Microscopy of Membrane Proteins Using Bioorthogonal Labeling",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -33525,6 +33800,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-20",
   "title": "Transmembrane proteins mediate basal complex assembly and individual daughter cell formation in malaria parasites",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -33626,6 +33902,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-12",
   "title": "Examination of lipid distributions in hydrogel-expanded mouse brain tissue using imaging mass spectrometry",
+  "article_type": "research",
   "acronym": "ExIMS",
   "organism": [
    "mouse"
@@ -33672,6 +33949,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-11",
   "title": "Expansion microscopy visualizes the photosystem distribution in Synechocystis cells",
+  "article_type": "research",
   "acronym": "cryo-ExM",
   "organism": [
    "synechocystis sp. pcc 6803",
@@ -33797,6 +34075,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-14",
   "title": "The application of ultrastructure expansion microscopy reveals the apical microtubule architecture of Babesia",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "babesia divergens"
@@ -33931,6 +34210,7 @@
   "pub_year": 2026,
   "pub_date": "2026",
   "title": "Expansion microscopy (ExM) of lipids for super-resolution imaging of membranes",
+  "article_type": "book_chapter",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -33973,6 +34253,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-31",
   "title": "Charting the landscape of cytoskeletal diversity in microbial eukaryotes",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "amphidinium carterae",
@@ -34251,6 +34532,7 @@
   "pub_year": 2025,
   "pub_date": "2025-08-13",
   "title": "CLARITY in Alzheimer’s Research: Merging Tissue Transparency with Next-Gen Neurotechnologies",
+  "article_type": "review",
   "acronym": "SREM",
   "organism": [],
   "organism_canonical": [],
@@ -34270,6 +34552,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-31",
   "title": "Diatom ultrastructural diversity across controlled and natural environments",
+  "article_type": "research",
   "acronym": "cryo-ExM",
   "organism": [
    "coscinodiscus granii",
@@ -34389,6 +34672,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-21",
   "title": "Microtubule organization and molecular architecture of ciliary basal bodies in multiciliated airway cells",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "human"
@@ -34908,6 +35192,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-07",
   "title": "Stretching the boundaries: Expansion microscopy a game changer in super-resolution imaging",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -34927,6 +35212,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-01",
   "title": "Unveiling the molecular architecture of T cells and immune synapses with cryo-expansion microscopy",
+  "article_type": "research",
   "acronym": "cryo-ExM",
   "organism": [
    "human"
@@ -35335,7 +35621,8 @@
   "first_author": "Xie",
   "pub_year": 2026,
   "pub_date": "2026-03-17",
-  "title": "In Situ\n                    <scp>3D</scp>\n                    Super Resolution Nanoscale Imaging of Cell Spheroids by Expansion Microscopy",
+  "title": "In Situ 3D Super Resolution Nanoscale Imaging of Cell Spheroids by Expansion Microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -35378,6 +35665,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-12",
   "title": "Integrated approaches for multiscale mitochondrial structure and function analysis",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -35396,7 +35684,8 @@
   "first_author": "Fochler",
   "pub_year": 2026,
   "pub_date": "2026-04-28",
-  "title": "Divergent protein kinase A contributes to the regulation of flagellar waveforms in\n                    <i>Leishmania mexicana</i>",
+  "title": "Divergent protein kinase A contributes to the regulation of flagellar waveforms in Leishmania mexicana",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "leishmania mexicana"
@@ -35476,6 +35765,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-19",
   "title": "Expansion Microscopy: High-Resolution Fluorescent Imaging with a Conventional Microscope",
+  "article_type": "protocol",
   "acronym": "Cryo-ExM",
   "organism": [
    "human",
@@ -35579,6 +35869,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-22",
   "title": "Developmental changes in the Aedes aegypti mosquito endocrine gland complex",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "aedes aegypti"
@@ -35625,6 +35916,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-26",
   "title": "Self-Supervised Isotropic Resolution Enhancement of Expansion Microscopy via Quantized Compression",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila",
@@ -35650,6 +35942,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-19",
   "title": "Abl kinase activation promotes axon initial segment disassembly and protein sorting defects in Alzheimer’s disease",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -35696,6 +35989,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-12",
   "title": "A divergent Plasmodium NEK4 acts as a key regulator driving the early events of meiosis",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -35786,6 +36080,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-14",
   "title": "The apical polar ring is essential during the blood stage of Plasmodium falciparum",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -35909,6 +36204,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-26",
   "title": "All-optical visualization of specific molecules in the ultrastructural context of brain tissue",
+  "article_type": "research",
   "acronym": "pan-ExM-t",
   "organism": [
    "mouse",
@@ -36088,7 +36384,8 @@
   "first_author": "Sena",
   "pub_year": 2026,
   "pub_date": "2026-06-10",
-  "title": "Proliferating toward sex: characterization of cell division of\n                    <i>Toxoplasma gondii</i>\n                    ’s pre-sexual stages",
+  "title": "Proliferating toward sex: characterization of cell division of Toxoplasma gondii ’s pre-sexual stages",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -36135,6 +36432,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-16",
   "title": "Mesoscale volumetric fluorescence imaging at nanoscale resolution by photochemical sectioning",
+  "article_type": "research",
   "acronym": "VIPS",
   "organism": [
    "mouse",
@@ -36216,6 +36514,7 @@
   "pub_year": 2026,
   "pub_date": "2026-10-26",
   "title": "Microtubules coordinate cellularization in a coenocytic relative of animals",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "sphaeroforma arctica"
@@ -36372,6 +36671,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-08",
   "title": "A cytoskeleton-associated Plasmodium protein critical for organelle segregation",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -36473,6 +36773,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-30",
   "title": "Sphingolipids associate with the chlamydial nucleoid and mark developmental transitions in Chlamydia trachomatis",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "chlamydia trachomatis"
@@ -36595,7 +36896,8 @@
   "first_author": "Chen",
   "pub_year": 2026,
   "pub_date": "2026-09-07",
-  "title": "Mitochondrial Dyes\nwith Balanced Permeability-Fixability\nfor Live, Fixed, and Expanded Multicellular Imaging",
+  "title": "Mitochondrial Dyes with Balanced Permeability-Fixability for Live, Fixed, and Expanded Multicellular Imaging",
+  "article_type": "research",
   "acronym": "iU-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -36671,6 +36973,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-25",
   "title": "DENND3-p.R534S disrupts dyadic microdomain architecture to drive potentially pro-arrhythmic calcium and electrophysiologic instability",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -36690,6 +36993,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-10",
   "title": "The Tensile Expansion Microscopy (TExM) cell stretcher: an iris expansion device integrated with automated real-time autofocus and tracking to super-resolve cells",
+  "article_type": "preprint",
   "acronym": "TExM",
   "organism": [
    "mouse"
@@ -36736,6 +37040,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-28",
   "title": "Whole-organ single-cell mapping defines growth dynamics and clonal organization in developing and adult zebrafish livers",
+  "article_type": "research",
   "acronym": "WAO-ExM",
   "organism": [
    "zebrafish"
@@ -36815,6 +37120,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-21",
   "title": "Molecular and cellular insights into the parasitic infection of bloom-forming marine diatoms by Pirsonia diadema",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "pirsonia diadema",
@@ -36918,6 +37224,7 @@
   "pub_year": 2026,
   "pub_date": "2026-10-09",
   "title": "Network fixation expansion microscopy",
+  "article_type": "preprint",
   "acronym": "nfExM",
   "organism": [
    "human"
@@ -37008,6 +37315,7 @@
   "pub_year": 2026,
   "pub_date": "2026-10-09",
   "title": "Progressive Actomyosin Remodeling Defining a Structured Podocyte Injury Response in Nephrotic Syndrome",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -37077,7 +37385,8 @@
   "first_author": "McCarty",
   "pub_year": 2026,
   "pub_date": "2026-09-26",
-  "title": "Live-cell imaging and ultrastructure expansion microscopy reveal the dynamic intracellular life cycle of the microsporidian parasite\n                  <i>Encephalitozoon intestinalis</i>",
+  "title": "Live-cell imaging and ultrastructure expansion microscopy reveal the dynamic intracellular life cycle of the microsporidian parasite Encephalitozoon intestinalis",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "encephalitozoon intestinalis",
@@ -37169,6 +37478,7 @@
   "pub_year": 2026,
   "pub_date": "2026-10-25",
   "title": "RnR-ExM: Robust Non-rigid Registration Challenge for Expansion Microscopy Volumes",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "zebrafish",
@@ -37252,6 +37562,7 @@
   "pub_year": 2026,
   "pub_date": "2026-10-14",
   "title": "Years-long stability of X10 expansion microscopy hydrogels",
+  "article_type": "research",
   "acronym": "X10",
   "organism": [
    "rat"
@@ -37397,6 +37708,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-24",
   "title": "Expansion Microscopy Reveals the Spatial Association of Therapeutic Antibody–Receptor Complexes With Cholesterol‐Rich Membrane Domains",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -37504,7 +37816,8 @@
   "first_author": "Passmore",
   "pub_year": 2026,
   "pub_date": "2026-03-20",
-  "title": "Beyond 4×: pathways to higher expansion factors in expansion microscopy",
+  "title": "Beyond 4×: pathways to higher expansion factors in expansion microscopy",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -37523,7 +37836,8 @@
   "first_author": "Zink",
   "pub_year": 2026,
   "pub_date": "2026-09-15",
-  "title": "A Genetically Encoded Marker for Imaging of Internal\n                    <i>Plasmodium</i>\n                    Membranes",
+  "title": "A Genetically Encoded Marker for Imaging of Internal Plasmodium Membranes",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -37603,6 +37917,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-09",
   "title": "Imaging cellular activity across all organs reveals body-wide circuits",
+  "article_type": "research",
   "acronym": "WB-ExM",
   "organism": [
    "danio rerio",
@@ -37750,6 +38065,7 @@
   "pub_year": 2026,
   "pub_date": "2026-11-17",
   "title": "Microscopy and super-resolution approaches for cell cycle stage-specific processes",
+  "article_type": "review",
   "acronym": "ExM",
   "organism": [
    "rat kangaroo"
@@ -37773,6 +38089,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-18",
   "title": "Identification of feeding apparatus components in a heterotrophic marine flagellate",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "diplonema papillatum"
@@ -37839,8 +38156,9 @@
   "doi_url": "https://doi.org/10.1242/jcs.264898",
   "first_author": "Aeschlimann",
   "pub_year": 2026,
-  "pub_date": "2026-08-19",
-  "title": "From the flagellum attachment zone to the tripartite attachment complex – widespread cytoskeletal engagement of\n                    <i>T. brucei</i>\n                    KMP11",
+  "pub_date": "2026-07-06",
+  "title": "From the FAZ to the TAC: Widespread cytoskeletal engagement of T. brucei KMP11",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -37953,6 +38271,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-22",
   "title": "Nucleolar reorganization on stress depends on physicochemical changes due to reduced nascent rRNA synthesis",
+  "article_type": "research",
   "acronym": "Pro-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -38149,6 +38468,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-04",
   "title": "Thrombin-dependent nanoscale architecture and fibrinolytic remodeling of hydrated fibrin clots revealed by expansion microscopy",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -38195,6 +38515,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-09",
   "title": "Hybrid solid−liquid optics enable scalable, high-resolution light-sheet microscopy across diverse immersion media",
+  "article_type": "research",
   "acronym": "ExM-SCOPE",
   "organism": [
    "mouse",
@@ -38242,7 +38563,8 @@
   "first_author": "Shimizu",
   "pub_year": 2026,
   "pub_date": "2026-06-05",
-  "title": "ROOT-ExM: Super-Resolution Imaging of Proteins in &lt;em&gt;Arabidopsis&lt;/em&gt; Roots by Expansion Microscopy",
+  "title": "ROOT-ExM: Super-Resolution Imaging of Proteins in Arabidopsis Roots by Expansion Microscopy",
+  "article_type": "protocol",
   "acronym": "ROOT-ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -38322,6 +38644,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-10",
   "title": "Label-Free and High-Throughput Quantification of Nanoparticle–Cell Interactions at the Single-Cell Level with Flow Cytometry",
+  "article_type": "research",
   "acronym": "Magnify",
   "organism": [
    "mouse"
@@ -38357,6 +38680,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-12",
   "title": "IntAct-U-ExM enables super-resolution imaging of isoform-specific actin networks across species",
+  "article_type": "research",
   "acronym": "IntAct-U-ExM",
   "organism": [
    "saccharomyces cerevisiae",
@@ -38465,7 +38789,8 @@
   "first_author": "Garde",
   "pub_year": 2026,
   "pub_date": "2026-06-15",
-  "title": "Super-resolution expansion microscopy reveals nanoscale protein domains and CO\n                  <sub>2</sub>\n                  -dependent remodeling of Chlamydomonas pyrenoid-traversing membranes",
+  "title": "Super-resolution expansion microscopy reveals nanoscale protein domains and CO 2 -dependent remodeling of Chlamydomonas pyrenoid-traversing membranes",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -38588,7 +38913,8 @@
   "first_author": "Pistorio",
   "pub_year": 2026,
   "pub_date": "2026-07-27",
-  "title": "Centriolar Protein\n                    <scp>POC5</scp>\n                    Regulates Human Adipogenesis and Cellular Senescence: Insights From a Novel Metabolic Ciliopathy",
+  "title": "Centriolar Protein POC5 Regulates Human Adipogenesis and Cellular Senescence: Insights From a Novel Metabolic Ciliopathy",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -38679,6 +39005,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-03",
   "title": "Functions of TIAM1 at the interface of centriole assembly and autolysosome cycling",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -38725,6 +39052,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-29",
   "title": "Resolving endogenous protein organization in cells with nanometer resolution",
+  "article_type": "research",
   "acronym": "dTREx",
   "organism": [
    "mouse"
@@ -38900,7 +39228,8 @@
   "first_author": "Johnson",
   "pub_year": 2026,
   "pub_date": "2026-07-28",
-  "title": "Cell cycle checkpoint activity in the malaria parasite\n                    <i>Plasmodium falciparum</i>",
+  "title": "Cell cycle checkpoint activity in the malaria parasite Plasmodium falciparum",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "plasmodium falciparum"
@@ -38957,7 +39286,8 @@
   "first_author": "Taban",
   "pub_year": 2026,
   "pub_date": "2026-05-13",
-  "title": "Single-Step Expansion\nSMLM Enables Molecular-Resolution\nImaging in Cells and Isolated Proteins",
+  "title": "Single-Step Expansion SMLM Enables Molecular-Resolution Imaging in Cells and Isolated Proteins",
+  "article_type": "research",
   "acronym": "Ex-SMLM",
   "organism": [],
   "organism_canonical": [],
@@ -39088,6 +39418,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-01",
   "title": "Thousandfold Expansion Microscopy",
+  "article_type": "preprint",
   "acronym": "1000ExM",
   "organism": [],
   "organism_canonical": [],
@@ -39141,6 +39472,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-16",
   "title": "Deciphering the Multiscale Morphology of Somatic Oncogenic Alterations in Hepatocellular Carcinoma",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -39274,7 +39606,8 @@
   "first_author": "Chanda",
   "pub_year": 2026,
   "pub_date": "2026-07-01",
-  "title": "Artificial\nIntelligence for Discovery in Life Sciences",
+  "title": "Artificial Intelligence for Discovery in Life Sciences",
+  "article_type": "review",
   "acronym": null,
   "organism": [],
   "organism_canonical": [],
@@ -39294,6 +39627,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-14",
   "title": "HiExM Enables Scalable Mapping of Organelle Morphology and Spatial Heterogeneity",
+  "article_type": "preprint",
   "acronym": "HiExM",
   "organism": [
    "human"
@@ -39428,6 +39762,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-13",
   "title": "Light-induced structural rearrangements of axitinib and their role in phototoxic responses",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -39502,7 +39837,8 @@
   "first_author": "Zhang",
   "pub_year": 2026,
   "pub_date": "2026-07-30",
-  "title": "<i>Cryptosporidium parvum</i>\n                    CpARO marks rhoptry envelope remnants associated with feeder organelle formation",
+  "title": "Cryptosporidium parvum CpARO marks rhoptry envelope remnants associated with feeder organelle formation",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum"
@@ -39582,6 +39918,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-20",
   "title": "Spatiotemporal control of cortical centrin patterning by regionalized Sfi1 family scaffolding proteins in Stentor coeruleus",
+  "article_type": "research",
   "acronym": "Magnify",
   "organism": [
    "stentor coeruleus"
@@ -39716,6 +40053,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-13",
   "title": "GIAnT: a Glutamate Imaging Analysis Toolbox",
+  "article_type": "preprint",
   "acronym": "LICONN",
   "organism": [
    "mouse"
@@ -39816,7 +40154,8 @@
   "first_author": "Chirgwin",
   "pub_year": 2026,
   "pub_date": "2026-08-12",
-  "title": "VAMP3 vesicles support host protein recruitment and\n                    <i>Plasmodium</i>\n                    liver stage development",
+  "title": "VAMP3 vesicles support host protein recruitment and Plasmodium liver stage development",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -39895,7 +40234,8 @@
   "first_author": "Asim",
   "pub_year": 2026,
   "pub_date": "2026-05-08",
-  "title": "mGluR5 in EC\n                    <sup>CCK</sup>\n                    to BLA Circuit Modulates Depressive‐Like Phenotypes through CCK Signaling",
+  "title": "mGluR5 in EC CCK to BLA Circuit Modulates Depressive‐Like Phenotypes through CCK Signaling",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -39964,6 +40304,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-08",
   "title": "Induced epileptic seizures in larval zebrafish reveal a synaptic modulation associated with the post-ictal state",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "zebrafish"
@@ -40032,6 +40373,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-21",
   "title": "3-iodotyrosine fluorescent proteins for improved expansion microscopy",
+  "article_type": "research",
   "acronym": "ProExM",
   "organism": [
    "zebrafish"
@@ -40107,10 +40449,11 @@
  {
   "doi": "10.17879/freeneuropathology-2026-9593",
   "doi_url": "https://doi.org/10.17879/freeneuropathology-2026-9593",
-  "first_author": null,
-  "pub_year": null,
+  "first_author": "McKenzie",
+  "pub_year": 2026,
   "pub_date": "2026-06-29",
-  "title": null,
+  "title": "Expansion microscopy of banked brain tissue",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -40225,6 +40568,7 @@
   "pub_year": 2026,
   "pub_date": "2026-11-17",
   "title": "Whole-bulb LSFEM enables automated reconstruction and quantitative spatial mapping of thousands of olfactory glomeruli",
+  "article_type": "preprint",
   "acronym": "LSFEM",
   "organism": [
    "mouse"
@@ -40282,6 +40626,7 @@
   "pub_year": 2026,
   "pub_date": "2026-11-06",
   "title": "Visual surfaceomics reveals the substrate-scavenging cell surface of Asgard archaea",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "prometheoarchaeum syntrophicum"
@@ -40350,6 +40695,7 @@
   "pub_year": 2026,
   "pub_date": "2026-11-02",
   "title": "Mitotic centromeres organize in repeat-subunits with specialized histone landscape and multi-domain architecture as revealed by expansion microscopy",
+  "article_type": "preprint",
   "acronym": "TREx",
   "organism": [
    "human"
@@ -40494,7 +40840,8 @@
   "first_author": "Souza-Melo",
   "pub_year": 2026,
   "pub_date": "2026-10-29",
-  "title": "Adaptation of Iterative Ultrastructure Expansion Microscopy (iU-ExM) enables high-resolution imaging of the cytoskeleton and subcellular architecture of\n                  <i>Trypanosoma cruzi</i>",
+  "title": "Adaptation of Iterative Ultrastructure Expansion Microscopy (iU-ExM) enables high-resolution imaging of the cytoskeleton and subcellular architecture of Trypanosoma cruzi",
+  "article_type": "preprint",
   "acronym": "iU-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -40552,6 +40899,7 @@
   "pub_year": 2026,
   "pub_date": "2026-10-08",
   "title": "A reversible temperature block captures pre-lysosomal intermediates of starvation-induced ERphagy",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -40729,7 +41077,8 @@
   "first_author": "Agresti",
   "pub_year": 2026,
   "pub_date": "2026-10-01",
-  "title": "Pentachloropseudilin disrupts multiple steps of the\n                  <i>Toxoplasma gondii</i>\n                  lytic cycle, consistent with predicted multi-myosin engagement",
+  "title": "Pentachloropseudilin disrupts multiple steps of the Toxoplasma gondii lytic cycle, consistent with predicted multi-myosin engagement",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -40831,7 +41180,8 @@
   "first_author": "Barnes",
   "pub_year": 2026,
   "pub_date": "2026-09-24",
-  "title": "<i>Plasmodium berghei</i>\n                  is resistant to aryl amino acetamides that inhibit\n                  <i>P. falciparum</i>\n                  growth by targeting the phospholipid transfer protein\n                  <i>Pf</i>\n                  START1",
+  "title": "Plasmodium berghei is resistant to aryl amino acetamides that inhibit P. falciparum growth by targeting the phospholipid transfer protein Pf START1",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -40955,6 +41305,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-16",
   "title": "Autonomous AI-Driven Nanoscale Spatial Mapping Reveals Novel Targets and Ternary Architectures in 5xFAD Alzheimer's Disease Model",
+  "article_type": "preprint",
   "acronym": "multiExR",
   "organism": [
    "mouse"
@@ -41012,6 +41363,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-10",
   "title": "Concanavalin A as a pan-eukaryotic nuclear envelope marker for expansion microscopy",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "chromosphaera perkinsii",
@@ -41207,6 +41559,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-10",
   "title": "The life cycle of an archaeon with multiple membranes",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "ignicoccus hospitalis",
@@ -41310,6 +41663,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-03",
   "title": "Integrated experimental tools for Trypanosoma evansi isolation, diagnosis, and ultrastructural analysis",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma evansi",
@@ -41358,6 +41712,7 @@
   "pub_year": 2026,
   "pub_date": "2026-09-01",
   "title": "Rapid repurposing of microvillar content drives a flagellate-to-amoeboid switch in the closest relative of animals",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "salpingoeca rosetta"
@@ -41459,6 +41814,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-26",
   "title": "CAPRIN1 localizes to CD63-positive MVB-like SARS-CoV-2 egress compartments and limits cytopathic effects",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "sars-cov-2"
@@ -41670,6 +42026,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-20",
   "title": "Nanoscale 3D profiling of the T cell membrane reveals CD2 enrichment at microvilli tips, positioning adhesion near TCR zones in the immunological synapse",
+  "article_type": "preprint",
   "acronym": "NanoMAP",
   "organism": [
    "mouse",
@@ -41860,7 +42217,8 @@
   "first_author": "Deore",
   "pub_year": 2026,
   "pub_date": "2026-08-19",
-  "title": "Unlocking subcellular imaging of a cnidarian photosymbiont\n                  <i>Breviolum minutum</i>\n                  , through expansion microscopy",
+  "title": "Unlocking subcellular imaging of a cnidarian photosymbiont Breviolum minutum , through expansion microscopy",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "breviolum minutum"
@@ -42006,6 +42364,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-17",
   "title": "RNA-dependent chromatin organization during development",
+  "article_type": "preprint",
   "acronym": "ChromExM",
   "organism": [
    "zebrafish"
@@ -42085,6 +42444,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-17",
   "title": "Dissection of centrosomal γ-TuRC activation pathways controlling microtubule density in interphase cells",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -42204,6 +42564,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-06",
   "title": "Structural cell biology by mega-expansion microscopy",
+  "article_type": "preprint",
   "acronym": "Mega-ExM",
   "organism": [
    "mouse",
@@ -42418,6 +42779,7 @@
   "pub_year": 2026,
   "pub_date": "2026-08-04",
   "title": "Programmable Protein Reference Standards for benchmarking sub-10 nm Fluorescence Microscopy",
+  "article_type": "preprint",
   "acronym": "TREx",
   "organism": [],
   "organism_canonical": [],
@@ -42460,6 +42822,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-16",
   "title": "ALMS1 contributes to centriole proximal architecture and stability",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -42682,6 +43045,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-13",
   "title": "From background to foreground: secondary antibodies coupled to lipophilic ATTO dyes enable high-density membrane labeling in super-resolution and expansion microscopy",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -42756,7 +43120,8 @@
   "first_author": "Ganga",
   "pub_year": 2026,
   "pub_date": "2026-07-10",
-  "title": "DCX enables branching of subpellicular microtubules in\n                  <i>Plasmodium falciparum</i>\n                  gametocytes and is required for mosquito colonisation",
+  "title": "DCX enables branching of subpellicular microtubules in Plasmodium falciparum gametocytes and is required for mosquito colonisation",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -42848,7 +43213,8 @@
   "first_author": "Zimmann",
   "pub_year": 2026,
   "pub_date": "2026-07-07",
-  "title": "<i>Trichomonas vaginalis</i>\n                  targets\n                  <i>Lactobacillus jensenii</i>\n                  via pseudopodia-independent phagocytosis and secreted lysozyme TvGH25",
+  "title": "Trichomonas vaginalis targets Lactobacillus jensenii via pseudopodia-independent phagocytosis and secreted lysozyme TvGH25",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "trichomonas vaginalis"
@@ -42905,7 +43271,8 @@
   "first_author": "Mittas",
   "pub_year": 2026,
   "pub_date": "2026-07-03",
-  "title": "Gene Supplementation of\n                  <i>MYO7A</i>\n                  or activation of\n                  <i>Myo7b</i>\n                  for treatment of Usher syndrome 1B",
+  "title": "Gene Supplementation of MYO7A or activation of Myo7b for treatment of Usher syndrome 1B",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -42985,6 +43352,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-02",
   "title": "Super-Resolution Visual ProteomEx for Hard Tissues and Clinical Samples",
+  "article_type": "preprint",
   "acronym": "microProteomEx",
   "organism": [
    "mouse",
@@ -43066,6 +43434,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-01",
   "title": "Replication stress links Geminin depletion to centrosome amplification",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -43089,6 +43458,7 @@
   "pub_year": 2026,
   "pub_date": "2026-07-01",
   "title": "Multiscale three-dimensional ultrastructural mapping of intestinal tissues and organoids",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -43212,6 +43582,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-23",
   "title": "Regulated conformational transitions in seipin define a functional ER–lipid droplet interface",
+  "article_type": "preprint",
   "acronym": "iU-ExM",
   "organism": [
    "human"
@@ -43324,6 +43695,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-16",
   "title": "Calsyntenin-1 and calsyntenin-3 coordinate TGN exit of axonal cargoes",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -43370,6 +43742,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-07",
   "title": "AKIP1 is an inner scaffold component required for centriole integrity",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -43511,6 +43884,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-04",
   "title": "Nanoscale visualization of ribonucleoprotein condensates with ultrastructure RNA expansion microscopy",
+  "article_type": "preprint",
   "acronym": "UREx",
   "organism": [
    "human",
@@ -43726,6 +44100,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-30",
   "title": "Monitoring Sphingomyelin Biosynthesis at Nanoscale Resolution by Expansion Microscopy",
+  "article_type": "preprint",
   "acronym": "4xExM",
   "organism": [
    "human",
@@ -43807,6 +44182,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-21",
   "title": "Single-disc optical visualization in photoreceptors uncovers protein architecture and compartmentalized pathology",
+  "article_type": "preprint",
   "acronym": "iU-ExM",
   "organism": [
    "rat"
@@ -43897,6 +44273,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-20",
   "title": "Two-dye-imager DNA-PAINT enables volumetric nanoscopy of expanded cells",
+  "article_type": "preprint",
   "acronym": "Ex-TDI-DNA-PAINT",
   "organism": [],
   "organism_canonical": [],
@@ -44004,7 +44381,8 @@
   "first_author": "Hervé",
   "pub_year": 2026,
   "pub_date": "2026-05-10",
-  "title": "A lipid droplet triacylglycerol lipase governs neutral lipids mobilization and differentiation of\n                  <i>Trypanosoma brucei</i>",
+  "title": "A lipid droplet triacylglycerol lipase governs neutral lipids mobilization and differentiation of Trypanosoma brucei",
+  "article_type": "preprint",
   "acronym": "Cryo-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -44106,6 +44484,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-08",
   "title": "Expansion microscopy reveals insulin granule clustering in human β-cells in type 2 diabetes",
+  "article_type": "preprint",
   "acronym": "Magnify",
   "organism": [
    "human"
@@ -44141,6 +44520,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-04",
   "title": "Density-Dependent Rearrangement of Desmoplakin in Epithelial Junctions: Insights from Expansion Microscopy",
+  "article_type": "preprint",
   "acronym": "Uni-ExM",
   "organism": [
    "dog"
@@ -44218,6 +44598,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-01",
   "title": "Local translational repression and retention of SynGAP1 during synaptic plasticity",
+  "article_type": "preprint",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -44429,6 +44810,7 @@
   "pub_year": 2026,
   "pub_date": "2026-04-30",
   "title": "Chlamydia trachomatis deploys sphingolipids for genome organisation",
+  "article_type": "preprint",
   "acronym": "8xExM",
   "organism": [
    "chlamydia trachomatis"
@@ -44541,6 +44923,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-30",
   "title": "Septin-mediated coupling of protein import and division during chloroplast evolution",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -44642,6 +45025,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-30",
   "title": "SPEx: Compartment-Resolved Proteomics via Expansion Microscopy–Guided Microdissection",
+  "article_type": "preprint",
   "acronym": "SPEx",
   "organism": [
    "human"
@@ -44719,6 +45103,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-27",
   "title": "GAPMs form a heterotrimeric complex bridging the gliding machinery and the cytoskeleton across Plasmodium species",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -44820,6 +45205,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-26",
   "title": "Fasting reverses PLN R14del-mediated cardiomyopathy through lysosomal reactivation",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "zebrafish"
@@ -44877,6 +45263,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-14",
   "title": "Unique mitochondrial carrier has a role in mitochondrial dynamics during Plasmodium falciparum host switching",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -44967,6 +45354,7 @@
   "pub_year": 2026,
   "pub_date": "2026-03-06",
   "title": "Nanoscale imaging resolves canonical topology and intracellular dynamics of SUN5/SPAG4L during mammalian spermiogenesis",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -45045,7 +45433,8 @@
   "first_author": "Villani",
   "pub_year": 2026,
   "pub_date": "2026-03-04",
-  "title": "A Protein Language Model Reveals Organellar Ca\n                  <sup>2+</sup>\n                  ATPases at Neuronal Synapses",
+  "title": "A Protein Language Model Reveals Organellar Ca 2+ ATPases at Neuronal Synapses",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -45148,7 +45537,8 @@
   "first_author": "Ling",
   "pub_year": 2026,
   "pub_date": "2026-02-25",
-  "title": "MMV687794 blocks\n                  <i>Plasmodium falciparum</i>\n                  invasion of red blood cells by targeting a Surface-associated Lipid-Interacting Rhoptry Protein,\n                  <i>Pf</i>\n                  SLIRP",
+  "title": "MMV687794 blocks Plasmodium falciparum invasion of red blood cells by targeting a Surface-associated Lipid-Interacting Rhoptry Protein, Pf SLIRP",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -45261,6 +45651,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-23",
   "title": "Nanoscale imaging of expanded cells and proteins with spontaneously blinking dyes",
+  "article_type": "preprint",
   "acronym": "Ex-SMLM",
   "organism": [
    "monkey"
@@ -45436,7 +45827,8 @@
   "first_author": "Laan",
   "pub_year": 2026,
   "pub_date": "2026-02-20",
-  "title": "Heterogeneity in cilia patterning enables multiple flow functions in Paramecium",
+  "title": "Heterogeneity in cilia patterning enables multiple flow functions within a single cell",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "paramecium tetraurelia"
@@ -45538,6 +45930,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-10",
   "title": "Latent-centric Isotropic Resolution Enhancement for Expansion Microscopy Imaging via Neural Compression and Self-supervised Learning",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "drosophila",
@@ -45562,7 +45955,8 @@
   "first_author": "Lycas",
   "pub_year": 2026,
   "pub_date": "2026-01-20",
-  "title": "Quantitative Expansion Microscopy for\n                  <i>In Situ</i>\n                  Estimation of Endogenous Target Abundance",
+  "title": "Quantitative Expansion Microscopy for In Situ Estimation of Endogenous Target Abundance",
+  "article_type": "preprint",
   "acronym": "qExM",
   "organism": [
    "human"
@@ -45774,6 +46168,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-11",
   "title": "Direct labeling of microtubule turnover reveals in-lattice repair and stabilization patterns in developing neurons",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -45864,6 +46259,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-26",
   "title": "Plasmodium falciparum aquaglyceroporin (PfAQP) orchestrates glycerol-dependent lipid metabolism, membrane biogenesis, metabolomic flux, parasite growth and stress adaptation",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -45943,6 +46339,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-25",
   "title": "In situ cryo-ET reveals restricted docking of intraflagellar transport at the base of the trypanosome flagellum",
+  "article_type": "preprint",
   "acronym": "Magnify",
   "organism": [
    "trypanosoma brucei"
@@ -45988,7 +46385,8 @@
   "first_author": "Paoletta",
   "pub_year": 2025,
   "pub_date": "2025-12-22",
-  "title": "Characterisation of Two\n                  <i>Plasmodium</i>\n                  Virulence Factors Important for Lipid Metabolism and Disease Progression\n                  <i>In Vivo</i>",
+  "title": "Characterisation of Two Plasmodium Virulence Factors Important for Lipid Metabolism and Disease Progression In Vivo",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -46134,6 +46532,7 @@
   "pub_year": 2025,
   "pub_date": "2025-12-16",
   "title": "Rab27-dependent egress of SARS-CoV-2 via secretory amphisomes",
+  "article_type": "preprint",
   "acronym": "TREx",
   "organism": [
    "human",
@@ -46249,6 +46648,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-10",
   "title": "Plasmodium falciparum Myosin F with a Rab-like tail domain localises to perinuclear membranes and associates with trafficking proteins",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -46373,6 +46773,7 @@
   "pub_year": 2025,
   "pub_date": "2025-11-07",
   "title": "An Asgard archaeon with internal membrane compartments",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "candidatus y. umbracryptum"
@@ -46440,7 +46841,8 @@
   "first_author": "Zink",
   "pub_year": 2025,
   "pub_date": "2025-10-24",
-  "title": "A genetically encoded marker for imaging membranes of\n                  <i>Plasmodium</i>",
+  "title": "A genetically encoded marker for imaging membranes of Plasmodium",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -46522,6 +46924,7 @@
   "pub_year": 2026,
   "pub_date": "2026-06-30",
   "title": "Bora, CEP192 and Cenexin regulate distinct Plk1-dependent cell and centrosome cycle transitions",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -46590,6 +46993,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-13",
   "title": "Genomic heterogeneity of NAD(P)H dehydrogenase predisposes Cryptosporidium to clofazimine resistance",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum",
@@ -46660,6 +47064,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-03",
   "title": "Apicortin defines the Plasmodium apical conoid body during transmission but is dispensable for the parasite life cycle",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -46739,6 +47144,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-28",
   "title": "Combinatorial protein barcodes enable self-correcting neuron tracing with nanoscale molecular context",
+  "article_type": "preprint",
   "acronym": "PRISM",
   "organism": [
    "mouse"
@@ -47544,6 +47950,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-26",
   "title": "Plasmodium ARK1 regulates spindle formation during atypical mitosis and forms a divergent chromosomal passenger complex",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -47691,6 +48098,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-25",
   "title": "Multiscale imaging of cytokinesis",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -48077,7 +48485,8 @@
   "first_author": "Ramón-Zamorano",
   "pub_year": 2025,
   "pub_date": "2025-09-23",
-  "title": "Protein landscape of the chromatin states in the malaria parasite\n                  <i>Plasmodium falciparum</i>",
+  "title": "Protein landscape of the chromatin states in the malaria parasite Plasmodium falciparum",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -48156,7 +48565,8 @@
   "first_author": "Tengganu",
   "pub_year": 2025,
   "pub_date": "2025-08-29",
-  "title": "Transfection of the free-living alga\n                  <i>Chromera velia</i>\n                  enables direct comparisons with its parasitic apicomplexan relative,\n                  <i>Toxoplasma gondii</i>",
+  "title": "Transfection of the free-living alga Chromera velia enables direct comparisons with its parasitic apicomplexan relative, Toxoplasma gondii",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "chromera velia",
@@ -48271,6 +48681,7 @@
   "pub_year": 2025,
   "pub_date": "2025-08-21",
   "title": "Imaging cellular activity simultaneously across all organs of a vertebrate reveals body-wide circuits",
+  "article_type": "preprint",
   "acronym": "WB-ExM",
   "organism": [
    "zebrafish",
@@ -48363,6 +48774,7 @@
   "pub_year": 2025,
   "pub_date": "2025-08-09",
   "title": "Pan-ASLM: a high-resolution and large field-of-view light sheet microscope for Expansion Microscopy",
+  "article_type": "preprint",
   "acronym": "pan-ExM",
   "organism": [
    "mouse",
@@ -48433,6 +48845,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-30",
   "title": "Scalable automated segmentation quantifies mitochondrial proteins and morphology at the nanoscale",
+  "article_type": "preprint",
   "acronym": "pan-ExM",
   "organism": [
    "mouse"
@@ -48556,6 +48969,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-22",
   "title": "Astrocytes connect specific brain regions through plastic gap junctional networks",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -48646,6 +49060,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-03",
   "title": "The Ins and Outs of Manganese: ZIP14 facilitates the efflux of excess manganese from the brain",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -48691,7 +49106,8 @@
   "first_author": "Atchou",
   "pub_year": 2025,
   "pub_date": "2025-06-27",
-  "title": "Remodeling of sporozoite microtubules during\n                  <i>Plasmodium</i>\n                  liver stage development",
+  "title": "Post-translational modifications of microtubules are crucial for malaria parasite transmission",
+  "article_type": "preprint",
   "acronym": "U-ExM / PS-ExM",
   "organism": [
    "plasmodium berghei",
@@ -48927,6 +49343,7 @@
   "pub_year": 2026,
   "pub_date": "2026-05-22",
   "title": "A multimodal adaptive optical microscope for in vivo imaging from molecules to organisms",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "human"
@@ -48995,6 +49412,7 @@
   "pub_year": 2025,
   "pub_date": "2025-09-18",
   "title": "Genetic crosses reveal genomic loci responsible for virulence in Cryptosporidium parvum infection",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum",
@@ -49054,6 +49472,7 @@
   "pub_year": 2026,
   "pub_date": "2026-01-21",
   "title": "GFP-free live neuron quantitative imaging reveals compartmentalization and growth dynamics of polyQ aggregates",
+  "article_type": "research",
   "acronym": "VISTA",
   "organism": [
    "rat"
@@ -49077,6 +49496,7 @@
   "pub_year": 2025,
   "pub_date": "2025-05-14",
   "title": "Beyond a Linear Structure: The Tubular Organization of the Tripartite Attachment Complex and the Functional Role of TAC53",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -49222,6 +49642,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-22",
   "title": "C. elegans SAS-1 ensures centriole integrity and ciliary function, and operates with SSNA-1",
+  "article_type": "research",
   "acronym": "U-Ex-STED",
   "organism": [
    "caenorhabditis elegans"
@@ -49344,7 +49765,8 @@
   "first_author": "Liffner",
   "pub_year": 2025,
   "pub_date": "2025-04-11",
-  "title": "Unlocking new understanding of\n                  <i>Plasmodium</i>\n                  sporozoite biology with expansion microscopy",
+  "title": "Unlocking new understanding of Plasmodium sporozoite biology with expansion microscopy",
+  "article_type": "preprint",
   "acronym": "MoTissU-ExM",
   "organism": [
    "plasmodium yoelii",
@@ -49498,6 +49920,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-28",
   "title": "The Golgi Rim is a Precise Tetraplex of Golgin Proteins that Can Self-Assemble into Filamentous Bands",
+  "article_type": "preprint",
   "acronym": "pan-ExM",
   "organism": [
    "human"
@@ -49555,6 +49978,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-23",
   "title": "Flagellar pocket collar biogenesis: Cytoskeletal organization and novel structures in a unicellular parasite",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -49777,6 +50201,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-20",
   "title": "Kinesin-3 KIF14 Regulates Intraflagellar Transport Dynamics in Primary Cilia",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -49800,6 +50225,7 @@
   "pub_year": 2025,
   "pub_date": "2025-04-16",
   "title": "Early α-synuclein aggregation decreases corticostriatal glutamate drive and synapse density",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -49901,6 +50327,7 @@
   "pub_year": 2025,
   "pub_date": "2025-05-20",
   "title": "A novel SUN1-ALLAN complex coordinates segregation of the bipartite MTOC across the nuclear envelope during rapid closed mitosis in Plasmodium berghei",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -50002,6 +50429,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-24",
   "title": "Single-Cell Resolution DESI Mass Spectrometry Imaging through 10-Fold Sample Expansion",
+  "article_type": "preprint",
   "acronym": "10x-DESI ExMSI",
   "organism": [
    "mouse"
@@ -50025,6 +50453,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-07",
   "title": "Genetically-encoded markers for confocal visualization of single dense core vesicles",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -50181,6 +50610,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-12",
   "title": "Astrocyte regional specialization is shaped by postnatal development",
+  "article_type": "preprint",
   "acronym": "ExR",
   "organism": [
    "mouse"
@@ -50271,6 +50701,7 @@
   "pub_year": 2025,
   "pub_date": "2025-05-06",
   "title": "Mechanisms of cortical microtubule organization in epidermal keratinocytes",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -50383,6 +50814,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-06",
   "title": "A combination of expansion microscopy and proximity labelling reveals conserved and unique asymmetric functional hubs at the trypanosome nuclear pore",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -50451,6 +50883,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-06",
   "title": "Malaria parasite HOPS/CORVET complexes are critical for endocytosis and invasion organelles function",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -50497,6 +50930,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-04",
   "title": "The A-C Linker controls centriole cohesion and duplication",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -50730,6 +51164,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-23",
   "title": "Plasmodium SEY1 is a novel druggable target that contributes to imidazolopiperazine mechanism of action",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -50808,7 +51243,8 @@
   "first_author": "Yanase",
   "pub_year": 2025,
   "pub_date": "2025-03-24",
-  "title": "Divergent\n                    <i>Plasmodium</i>\n                    kinases drive MTOC, kinetochore and axoneme organisation in male gametogenesis",
+  "title": "Divergent Plasmodium kinases drive MTOC, kinetochore and axoneme organisation in male gametogenesis",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -50873,10 +51309,11 @@
  {
   "doi": "10.1126/sciadv.aei0203",
   "doi_url": "https://doi.org/10.1126/sciadv.aei0203",
-  "first_author": null,
-  "pub_year": null,
-  "pub_date": null,
-  "title": null,
+  "first_author": "Bulumulla",
+  "pub_year": 2026,
+  "pub_date": "2026-10-02",
+  "title": "Synapse-like specializations at dopamine release sites orchestrate efficient and precise neuromodulatory signaling",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -51000,6 +51437,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-12",
   "title": "Porosome reconstitution therapy: A biologic rescue from cystic fibrosis",
+  "article_type": "preprint",
   "acronym": "Magnify",
   "organism": [
    "human"
@@ -51079,6 +51517,7 @@
   "pub_year": 2025,
   "pub_date": "2025-01",
   "title": "Ki-67 and CDK1 control the dynamic association of nuclear lipids with mitotic chromosomes",
+  "article_type": "research",
   "acronym": "TT-ExM",
   "organism": [
    "monkey"
@@ -51189,6 +51628,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-07",
   "title": "Ultrastructure expansion microscopy of axonemal dynein in islet primary cilia",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -51346,7 +51786,8 @@
   "first_author": "de Souza Cardoso",
   "pub_year": 2025,
   "pub_date": "2025-04-04",
-  "title": "PIP\n            <sub>2</sub>\n            promotes the incorporation of CD43, PSGL-1, and CD44 into nascent HIV-1 particles",
+  "title": "PIP 2 promotes the incorporation of CD43, PSGL-1, and CD44 into nascent HIV-1 particles",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -51477,6 +51918,7 @@
   "pub_year": 2024,
   "pub_date": "2024-11-29",
   "title": "Vascular FLRT2 regulates venous-mediated angiogenic expansion and CNS barriergenesis",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -51569,6 +52011,7 @@
   "pub_year": 2024,
   "pub_date": "2024-07-20",
   "title": "Condensates of synaptic vesicles and synapsin are molecular beacons for actin sequestering and polymerization",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -51659,6 +52102,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-18",
   "title": "An Omni-Mesoscope for multiscale high-throughput quantitative phase imaging of cellular dynamics and high-content molecular characterization",
+  "article_type": "research",
   "acronym": "Magnify",
   "organism": [
    "mouse"
@@ -51693,7 +52137,8 @@
   "first_author": "Arias Padilla",
   "pub_year": 2024,
   "pub_date": "2024-07-16",
-  "title": "The initiation and early development of apical-basal polarity in\n                  <i>Toxoplasma gondii</i>",
+  "title": "The initiation and early development of apical-basal polarity in Toxoplasma gondii",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "toxoplasma gondii"
@@ -51795,6 +52240,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-02",
   "title": "BOOST: a robust ten-fold expansion method on hour-scale",
+  "article_type": "research",
   "acronym": "BOOST",
   "organism": [
    "mouse",
@@ -51997,6 +52443,7 @@
   "pub_year": 2024,
   "pub_date": "2024-06-22",
   "title": "Coaching ribosome biogenesis from the nuclear periphery",
+  "article_type": "preprint",
   "acronym": "LR-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -52270,6 +52717,7 @@
   "pub_year": 2025,
   "pub_date": "2025-07-29",
   "title": "CCDC66 regulation of cytoskeleton and cilia stability is important for signaling and epithelial organization",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -52315,7 +52763,8 @@
   "first_author": "Hernandez",
   "pub_year": 2026,
   "pub_date": "2026-01-20",
-  "title": "Erythrocyte Membrane Protein 3 (\n                    <scp>EMAP3</scp>\n                    ) Is Exposed on the Surface of the\n                    <i>Plasmodium berghei</i>\n                    Infected Red Blood Cell",
+  "title": "Erythrocyte Membrane Protein 3 ( EMAP3 ) Is Exposed on the Surface of the Plasmodium berghei Infected Red Blood Cell",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -52361,7 +52810,8 @@
   "first_author": "Engelberg",
   "pub_year": 2025,
   "pub_date": "2025-09-10",
-  "title": "Co-dependent formation of the\n                    <i>Toxoplasma gondii</i>\n                    subpellicular microtubules and inner membrane skeleton",
+  "title": "Co-dependent formation of the Toxoplasma gondii subpellicular microtubules and inner membrane skeleton",
+  "article_type": "research",
   "acronym": "pan-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -52541,7 +52991,8 @@
   "first_author": "Woglar",
   "pub_year": 2024,
   "pub_date": "2024-05-23",
-  "title": "Mechanisms of axoneme and centriole elimination in\n                  <i>Naegleria gruberi</i>",
+  "title": "Mechanisms of axoneme and centriole elimination in Naegleria gruberi",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "naegleria gruberi"
@@ -52628,10 +53079,11 @@
  {
   "doi": "10.1126/science.adq2084",
   "doi_url": "https://doi.org/10.1126/science.adq2084",
-  "first_author": null,
-  "pub_year": null,
-  "pub_date": null,
-  "title": null,
+  "first_author": "Gandin",
+  "pub_year": 2025,
+  "pub_date": "2025-04-18",
+  "title": "Deep-tissue transcriptomics and subcellular imaging at high spatial resolution",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -52765,7 +53217,8 @@
   "first_author": "Bondarenko",
   "pub_year": 2024,
   "pub_date": "2024-04-25",
-  "title": "Expansion of\n                  <i>in vitro Toxoplasma gondii</i>\n                  cysts using enzymatically enhanced ultrastructure expansion microscopy",
+  "title": "Expansion of in vitro Toxoplasma gondii cysts using enzymatically enhanced ultrastructure expansion microscopy",
+  "article_type": "preprint",
   "acronym": "U-ExM+StcE",
   "organism": [
    "toxoplasma gondii",
@@ -52946,6 +53399,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-07",
   "title": "Mosquito Tissue Ultrastructure-Expansion Microscopy (MoTissU-ExM) enables ultrastructural and anatomical analysis of malaria parasites and their mosquito",
+  "article_type": "research",
   "acronym": "MoTissU-ExM",
   "organism": [
    "anopheles gambiae",
@@ -53060,6 +53514,7 @@
   "pub_year": 2025,
   "pub_date": "2025-03-11",
   "title": "A delta-tubulin/epsilon-tubulin/Ted protein complex is required for centriole architecture",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -53469,6 +53924,7 @@
   "pub_year": 2024,
   "pub_date": "2024-04-16",
   "title": "Deployment of the natural magnifier CMTKG for naked expansion microscopy of biological tissues",
+  "article_type": "preprint",
   "acronym": "Naked-ExM",
   "organism": [
    "drosophila melanogaster"
@@ -53504,6 +53960,7 @@
   "pub_year": 2024,
   "pub_date": "2024-04-13",
   "title": "Glutamylation imbalance leads to photoreceptor cell degeneration",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -53673,6 +54130,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-23",
   "title": "A disease-associated PPP2R3C-MAP3K1 phospho-regulatory module controls centrosome function",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -53748,6 +54206,7 @@
   "pub_year": 2024,
   "pub_date": "2024-03-29",
   "title": "Striated fiber assemblins build the feeding groove of an excavate flagellate",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "paratrimastix pyriformis"
@@ -53826,7 +54285,8 @@
   "first_author": "Souza",
   "pub_year": 2024,
   "pub_date": "2024-03-18",
-  "title": "Myosin A and F-Actin play a critical role in mitochondrial dynamics and inheritance in\n                  <i>Toxoplasma gondii</i>",
+  "title": "Myosin A and F-Actin play a critical role in mitochondrial dynamics and inheritance in Toxoplasma gondii",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -53907,7 +54367,8 @@
   "first_author": "Morano",
   "pub_year": 2024,
   "pub_date": "2024-03-17",
-  "title": "The dynamin-related protein Dyn2 is essential for both apicoplast and mitochondrial fission in\n                  <i>Plasmodium falciparum</i>",
+  "title": "The dynamin-related protein Dyn2 is essential for both apicoplast and mitochondrial fission in Plasmodium falciparum",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -53998,6 +54459,7 @@
   "pub_year": 2024,
   "pub_date": "2024-03-02",
   "title": "Expansion microscopy for super-resolution imaging of collagen-abundant tissues",
+  "article_type": "preprint",
   "acronym": "ColExM",
   "organism": [
    "mouse"
@@ -54077,6 +54539,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-21",
   "title": "Plant Root Expansion Microscopy (ROOT-ExM): A streamlined super resolution method for plants",
+  "article_type": "preprint",
   "acronym": "ROOT-ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -54243,7 +54706,8 @@
   "first_author": "Blauwkamp",
   "pub_year": 2024,
   "pub_date": "2024-12-19",
-  "title": "Nuclear pore complexes undergo Nup221 exchange during blood-stage asexual replication of\n                    <i>Plasmodium</i>\n                    parasites",
+  "title": "Nuclear pore complexes undergo Nup221 exchange during blood-stage asexual replication of Plasmodium parasites",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -54400,6 +54864,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-14",
   "title": "Uncovering the simple adhesive strategy of the Toxoplasma parasite for high-speed motility",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -54446,6 +54911,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-12",
   "title": "The cell cycle variant in multiciliated cells incorporates 2 centriole biogenesis cycles",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -54468,7 +54934,8 @@
   "first_author": "Zeeshan",
   "pub_year": 2024,
   "pub_date": "2024-02-05",
-  "title": "<i>Plasmodium</i>\n                  NEK1 coordinates MTOC organisation and kinetochore attachment during rapid mitosis in male gamete formation",
+  "title": "Plasmodium NEK1 coordinates MTOC organisation and kinetochore attachment during rapid mitosis in male gamete formation",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -54547,7 +55014,8 @@
   "first_author": "Rios",
   "pub_year": 2024,
   "pub_date": "2024-02-01",
-  "title": "Global Release of Translational Repression Across\n                  <i>Plasmodium’s</i>\n                  Host-to-Vector Transmission Event",
+  "title": "Global Release of Translational Repression Across Plasmodium’s Host-to-Vector Transmission Event",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium yoelii"
@@ -54660,6 +55128,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-18",
   "title": "Plasmodium RON11 triggers biogenesis of the merozoite rhoptry pair and is essential for erythrocyte invasion",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -54761,6 +55230,7 @@
   "pub_year": 2024,
   "pub_date": "2024-01-23",
   "title": "Free radical polymerization facilitated covalent conjugation enables anchoring-omitting expansion microscopy",
+  "article_type": "preprint",
   "acronym": "Ao-ExM",
   "organism": [
    "mouse"
@@ -54807,6 +55277,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-29",
   "title": "Detection of TurboID fusion proteins by fluorescent streptavidin outcompetes antibody signals and visualises targets not accessible to antibodies",
+  "article_type": "research",
   "acronym": "U-ExM / proExM",
   "organism": [
    "trypanosoma brucei"
@@ -54875,6 +55346,7 @@
   "pub_year": 2024,
   "pub_date": "2024-10-24",
   "title": "Structure, interaction and nervous connectivity of beta cell primary cilia",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -54986,7 +55458,8 @@
   "first_author": "Padilla",
   "pub_year": 2024,
   "pub_date": "2024-03-01",
-  "title": "The initiation and early development of the tubulin-containing cytoskeleton in the human parasite\n                    <i>Toxoplasma gondii</i>",
+  "title": "The initiation and early development of the tubulin-containing cytoskeleton in the human parasite Toxoplasma gondii",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "toxoplasma gondii",
@@ -55090,6 +55563,7 @@
   "pub_year": 2023,
   "pub_date": "2023-11-05",
   "title": "Microscale visualization of cellular features in adult macaque visual cortex",
+  "article_type": "preprint",
   "acronym": "proExM",
   "organism": [
    "macaca nemestrina",
@@ -55149,6 +55623,7 @@
   "pub_year": 2024,
   "pub_date": "2024-03-19",
   "title": "Fine-tuning FAM161A gene augmentation therapy to restore retinal function",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -55271,7 +55746,8 @@
   "first_author": "Ritzau-Jost",
   "pub_year": 2023,
   "pub_date": "2023-10-06",
-  "title": "LGI1 autoantibodies enhance synaptic transmission by presynaptic K\n                  <sub>v</sub>\n                  1 loss and increased action potential broadening",
+  "title": "LGI1 autoantibodies enhance synaptic transmission by presynaptic K v 1 loss and increased action potential broadening",
+  "article_type": "preprint",
   "acronym": "Ex-SIM",
   "organism": [],
   "organism_canonical": [],
@@ -55291,6 +55767,7 @@
   "pub_year": 2024,
   "pub_date": "2024-07-10",
   "title": "Disruption of Plasmodium falciparum kinetochore proteins destabilises the nexus between the centrosome equivalent and the mitotic apparatus",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -55413,7 +55890,8 @@
   "first_author": "Brunet",
   "pub_year": 2025,
   "pub_date": "2025-02-28",
-  "title": "Drosophila Alms1 proteins regulate centriolar cartwheel assembly by enabling Plk4-Ana2 amplification loop",
+  "title": "Drosophila Alms1 proteins regulate centriolar cartwheel assembly by enabling Plk4-Ana2 amplification loop",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "drosophila melanogaster",
@@ -55671,6 +56149,7 @@
   "pub_year": 2024,
   "pub_date": "2024-02-21",
   "title": "Heterogeneity of synaptic connectivity in the fly visual system",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -55738,7 +56217,8 @@
   "first_author": "Petsakou",
   "pub_year": 2023,
   "pub_date": "2023-08-15",
-  "title": "Epithelial Ca\n                  <sup>2+</sup>\n                  waves triggered by enteric neurons heal the gut",
+  "title": "Epithelial Ca 2+ waves triggered by enteric neurons heal the gut",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -55784,7 +56264,8 @@
   "first_author": "Klein",
   "pub_year": 2023,
   "pub_date": "2023-08-13",
-  "title": "Small fibre neuropathy in Fabry disease: a human-derived neuronal\n                  <i>in vitro</i>\n                  disease model",
+  "title": "Small fibre neuropathy in Fabry disease: a human-derived neuronal in vitro disease model",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -55831,6 +56312,7 @@
   "pub_year": 2024,
   "pub_date": "2024-04-15",
   "title": "Continuous endosomes form functional subdomains and orchestrate rapid membrane trafficking in trypanosomes",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "trypanosoma brucei"
@@ -55877,6 +56359,7 @@
   "pub_year": 2024,
   "pub_date": "2024-04-29",
   "title": "On-demand expansion fluorescence and photoacoustic microscopy (ExFLPAM)",
+  "article_type": "research",
   "acronym": "ExFLPAM",
   "organism": [
    "mouse"
@@ -55955,7 +56438,8 @@
   "first_author": "Rashpa",
   "pub_year": 2024,
   "pub_date": "2024-10-16",
-  "title": "A multistage\n            <i>Plasmodium</i>\n            CRL4\n            <sup>WIG1</sup>\n            ubiquitin ligase is critical for the formation of functional microtubule organization centers in microgametocytes",
+  "title": "A multistage Plasmodium CRL4 WIG1 ubiquitin ligase is critical for the formation of functional microtubule organization centers in microgametocytes",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -56024,6 +56508,7 @@
   "pub_year": 2024,
   "pub_date": "2024-09-12",
   "title": "Protofilament-specific nanopatterns of tubulin post-translational modifications regulate the mechanics of ciliary beating",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -56146,7 +56631,8 @@
   "first_author": "Hofbauer",
   "pub_year": 2024,
   "pub_date": "2024-02-27",
-  "title": "The neuropeptide pigment‐dispersing factor signals independently of Bruchpilot‐labelled active zones in daily remodelled terminals of\n                    <i>Drosophila</i>\n                    clock neurons",
+  "title": "The neuropeptide pigment‐dispersing factor signals independently of Bruchpilot‐labelled active zones in daily remodelled terminals of Drosophila clock neurons",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -56225,7 +56711,8 @@
   "first_author": "Campbell",
   "pub_year": 2023,
   "pub_date": "2023-05-24",
-  "title": "Morphogenesis in\n                  <i>Trypanosoma cruzi</i>\n                  epimastigotes proceeds via a highly asymmetric cell division",
+  "title": "Morphogenesis in Trypanosoma cruzi epimastigotes proceeds via a highly asymmetric cell division",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -56327,6 +56814,7 @@
   "pub_year": 2024,
   "pub_date": "2024-05-22",
   "title": "Life-cycle-coupled evolution of mitosis in close relatives of animals",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "sphaeroforma arctica",
@@ -56497,6 +56985,7 @@
   "pub_year": 2023,
   "pub_date": "2023-10-31",
   "title": "ER-dependent membrane repair of mycobacteria-induced vacuole damage",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "dictyostelium discoideum",
@@ -56578,6 +57067,7 @@
   "pub_year": 2025,
   "pub_date": "2025-01-30",
   "title": "Synaptic vulnerability to amyloid-β and tau pathologies differentially disrupts emotional and memory neural circuits",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -56624,6 +57114,7 @@
   "pub_year": 2025,
   "pub_date": "2025-10-03",
   "title": "Patch2MAP combines patch-clamp electrophysiology with super-resolution structural and protein imaging in identified single neurons without genetic modification",
+  "article_type": "research",
   "acronym": "Patch2MAP",
   "organism": [
    "human",
@@ -56771,6 +57262,7 @@
   "pub_year": 2023,
   "pub_date": "2023-11-07",
   "title": "Novel axonemal protein ZMYND12 interacts with TTC29 and DNAH1, and is required for male fertility and flagellum function",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -56828,6 +57320,7 @@
   "pub_year": 2024,
   "pub_date": "2024-03-05",
   "title": "Lack of CCDC146, a ubiquitous centriole and microtubule-associated protein, leads to non-syndromic male infertility in human and mouse",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -56975,6 +57468,7 @@
   "pub_year": 2023,
   "pub_date": "2023-02-21",
   "title": "Direct optical nanoscopy unveils signatures of cytokine-induced β-cell structural and functional stress",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -57087,6 +57581,7 @@
   "pub_year": 2023,
   "pub_date": "2023-02-18",
   "title": "CCDC15 localizes to the centriole inner scaffold and regulates centriole integrity and ciliogenesis",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -57254,6 +57749,7 @@
   "pub_year": 2024,
   "pub_date": "2024-07-08",
   "title": "Mechanically induced topological transition of spectrin regulates its distribution in the mammalian cell cortex",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -57357,6 +57853,7 @@
   "pub_year": 2023,
   "pub_date": "2023-09-13",
   "title": "Plasmodium ARK2 and EB1 drive unconventional spindle dynamics, during chromosome segregation in sexual transmission stages",
+  "article_type": "research",
   "acronym": "UExM",
   "organism": [
    "plasmodium berghei"
@@ -57469,6 +57966,7 @@
   "pub_year": 2023,
   "pub_date": "2023-05-22",
   "title": "Gene augmentation of LCA5-associated Leber congenital amaurosis ameliorates bulge region defects of the photoreceptor ciliary axoneme",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -57649,6 +58147,7 @@
   "pub_year": 2023,
   "pub_date": "2023-11-07",
   "title": "Analysis of CDPK1 targets identifies a trafficking adaptor complex that regulates microneme exocytosis in Toxoplasma",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -57717,6 +58216,7 @@
   "pub_year": 2022,
   "pub_date": "2022-12-02",
   "title": "Unclearing Microscopy",
+  "article_type": "preprint",
   "acronym": "Unclearing Microscopy",
   "organism": [
    "mouse"
@@ -57840,6 +58340,7 @@
   "pub_year": 2024,
   "pub_date": "2024-05-22",
   "title": "Revealing intact neuronal circuitry in centimeter-sized formalin-fixed paraffin-embedded brain",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "mouse",
@@ -57921,6 +58422,7 @@
   "pub_year": 2024,
   "pub_date": "2024-05-29",
   "title": "Axonal endoplasmic reticulum tubules control local translation via P180/RRBP1-mediated ribosome interactions",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -57978,6 +58480,7 @@
   "pub_year": 2024,
   "pub_date": "2024-08-16",
   "title": "Nuclear poly-glutamine aggregates rupture the nuclear envelope and hinder its repair",
+  "article_type": "research",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -58057,6 +58560,7 @@
   "pub_year": 2022,
   "pub_date": "2022-10-26",
   "title": "Expansion Spatial Transcriptomics",
+  "article_type": "preprint",
   "acronym": "Ex-ST",
   "organism": [
    "mouse"
@@ -58092,6 +58596,7 @@
   "pub_year": 2026,
   "pub_date": "2026-02-05",
   "title": "McIdas localizes to centrioles and controls centriole numbers through PLK4-dependent phosphorylation",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -58167,6 +58672,7 @@
   "pub_year": 2023,
   "pub_date": "2023-09-29",
   "title": "Mild replication stress causes premature centriole disengagement via a sub-critical Plk1 activity under the control of ATR-Chk1",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -58257,6 +58763,7 @@
   "pub_year": 2022,
   "pub_date": "2022-09-06",
   "title": "Cyclic Expansion Microscopy: Expanding Biological Tissue through Multiple Cycles for Ultrastructure Imaging",
+  "article_type": "preprint",
   "acronym": "Cyc-ExM",
   "organism": [
    "pig",
@@ -58383,6 +58890,7 @@
   "pub_year": 2023,
   "pub_date": "2023-04-01",
   "title": "Heat denaturation enables multicolor X10-STED microscopy",
+  "article_type": "research",
   "acronym": "X10ht",
   "organism": [
    "rat",
@@ -58870,6 +59378,7 @@
   "pub_year": 2022,
   "pub_date": "2022-08-18",
   "title": "Uncovering brain tissue architecture across scales with super-resolution light microscopy",
+  "article_type": "preprint",
   "acronym": "CATS",
   "organism": [
    "mouse"
@@ -58960,6 +59469,7 @@
   "pub_year": 2022,
   "pub_date": "2022-07-31",
   "title": "Expansion Sequencing of RNA Barcoded Neurons in the Mammalian Brain: Progress and Implications for Molecularly Annotated Connectomics",
+  "article_type": "preprint",
   "acronym": "ExBarSeq",
   "organism": [
    "mouse"
@@ -59017,6 +59527,7 @@
   "pub_year": 2022,
   "pub_date": "2022-07-22",
   "title": "Expansion microscopy of nuclear structure and dynamics in neutrophils",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -59151,6 +59662,7 @@
   "pub_year": 2022,
   "pub_date": "2022-06-19",
   "title": "A Multifunctional Anchor for Multimodal Expansion Microscopy",
+  "article_type": "preprint",
   "acronym": "uniExM",
   "organism": [
    "human",
@@ -59331,6 +59843,7 @@
   "pub_year": 2022,
   "pub_date": "2022-06-17",
   "title": "Calcineurin associates with centrosomes and regulates cilia length maintenance",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -59505,6 +60018,7 @@
   "pub_year": 2022,
   "pub_date": "2022-09-15",
   "title": "Molecular architecture of the C. elegans centriole",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "caenorhabditis elegans"
@@ -59760,6 +60274,7 @@
   "pub_year": 2022,
   "pub_date": "2022-05-21",
   "title": "The Dually Localized EF-Hand Domain-Containing Protein TgEFP1 Regulates the Lytic Cycle of Toxoplasma gondii",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -59863,6 +60378,7 @@
   "pub_year": 2022,
   "pub_date": "2022-03-27",
   "title": "A Spinal Circuit That Transmits Innocuous Cool Sensations",
+  "article_type": "preprint",
   "acronym": "MiriEx",
   "organism": [
    "mouse"
@@ -59985,7 +60501,8 @@
   "first_author": "Aeschlimann",
   "pub_year": 2022,
   "pub_date": "2022-09-26",
-  "title": "Single p197 molecules of the mitochondrial genome segregation system of\n                    <i>Trypanosoma brucei</i>\n                    determine the distance between basal body and outer membrane",
+  "title": "Single p197 molecules of the mitochondrial genome segregation system of Trypanosoma brucei determine the distance between basal body and outer membrane",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -60076,6 +60593,7 @@
   "pub_year": 2024,
   "pub_date": "2024-01-16",
   "title": "Interaction of human keratinocytes and nerve fiber terminals at the neuro-cutaneous unit",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -60231,7 +60749,8 @@
   "first_author": "Bezler",
   "pub_year": 2022,
   "pub_date": "2022-07-01",
-  "title": "Atypical and distinct microtubule radial symmetries in the centriole and the axoneme of\n                    <i>Lecudina tuzetae</i>",
+  "title": "Atypical and distinct microtubule radial symmetries in the centriole and the axoneme of Lecudina tuzetae",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "lecudina tuzetae"
@@ -60267,6 +60786,7 @@
   "pub_year": 2022,
   "pub_date": "2022-05-06",
   "title": "Super‐Resolution Vibrational Imaging Using Expansion Stimulated Raman Scattering Microscopy",
+  "article_type": "research",
   "acronym": "MAGNIFIERS",
   "organism": [
    "mouse",
@@ -60403,6 +60923,7 @@
   "pub_year": 2024,
   "pub_date": "2024-01-31",
   "title": "Improved immunostaining of nanostructures and cells in human brain specimens through expansion-mediated protein decrowding",
+  "article_type": "research",
   "acronym": "dExPath",
   "organism": [
    "human",
@@ -60594,6 +61115,7 @@
   "pub_year": 2022,
   "pub_date": "2022-10-25",
   "title": "cNap1 bridges centriole contact sites to maintain centrosome cohesion",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -60706,6 +61228,7 @@
   "pub_year": 2022,
   "pub_date": "2022-10-26",
   "title": "Rapid reconstruction of neural circuits using tissue expansion and light sheet microscopy",
+  "article_type": "research",
   "acronym": "ExLLSM",
   "organism": [
    "drosophila melanogaster"
@@ -60763,6 +61286,7 @@
   "pub_year": 2021,
   "pub_date": "2021-10-22",
   "title": "Molecular-scale 3D visualisation of the cardiac ryanodine receptor clusters and the molecular-scale fraying of dyads",
+  "article_type": "preprint",
   "acronym": "EExM",
   "organism": [
    "rat"
@@ -60852,7 +61376,8 @@
   "first_author": "van den Hoek",
   "pub_year": 2021,
   "pub_date": "2021-10-17",
-  "title": "<i>In situ</i>\n                  architecture of the ciliary base reveals the stepwise assembly of IFT trains",
+  "title": "In situ architecture of the ciliary base reveals the stepwise assembly of IFT trains",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -60943,6 +61468,7 @@
   "pub_year": 2022,
   "pub_date": "2022-04-14",
   "title": "Long-range migration of centrioles to the apical surface of the olfactory epithelium",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -61099,6 +61625,7 @@
   "pub_year": 2021,
   "pub_date": "2021-11-08",
   "title": "Inhibition of LRRK2 kinase activity promotes anterograde axonal transport and presynaptic targeting of α-synuclein",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -61178,6 +61705,7 @@
   "pub_year": 2021,
   "pub_date": "2021-08-28",
   "title": "The connecting cilium inner scaffold provides a structural foundation to maintain photoreceptor integrity",
+  "article_type": "preprint",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -61215,6 +61743,7 @@
   "pub_year": 2022,
   "pub_date": "2022-02-01",
   "title": "ExSTED microscopy reveals contrasting functions of dopamine and somatostatin CSF-c neurons along the lamprey central canal",
+  "article_type": "research",
   "acronym": "ExSTED",
   "organism": [
    "lampetra fluviatilis"
@@ -61360,6 +61889,7 @@
   "pub_year": 2022,
   "pub_date": "2022-03-23",
   "title": "Evolutionary conservation of centriole rotational asymmetry in the human centrosome",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -61617,6 +62147,7 @@
   "pub_year": 2022,
   "pub_date": "2022-09-07",
   "title": "The evolutionary conserved proteins CEP90, FOPNL, and OFD1 recruit centriolar distal appendage proteins to initiate their assembly",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "paramecium tetraurelia",
@@ -61742,6 +62273,7 @@
   "pub_year": 2022,
   "pub_date": "2022-01-07",
   "title": "SARS-CoV-2 nucleocapsid protein adheres to replication organelles before viral assembly at the Golgi/ERGIC and lysosome-mediated egress",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "sars-cov-2"
@@ -61799,6 +62331,7 @@
   "pub_year": 2021,
   "pub_date": "2021-06-02",
   "title": "PLK1 inhibition selectively kills ARID1A deficient cells through uncoupling of oxygen consumption from ATP production",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -61841,6 +62374,7 @@
   "pub_year": 2022,
   "pub_date": "2022-02-17",
   "title": "Simple methods for quantifying super-resolved cortical actin",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -61894,6 +62428,7 @@
   "pub_year": 2021,
   "pub_date": "2021-04-26",
   "title": "Super-resolution microscopy informs on the molecular architecture of alpha-synuclein inclusions in model systems and in the human brain",
+  "article_type": "preprint",
   "acronym": "X10",
   "organism": [
    "human",
@@ -62096,6 +62631,7 @@
   "pub_year": 2021,
   "pub_date": "2021-10-26",
   "title": "Revisiting the Role of Toxoplasma gondii ERK7 in the Maintenance and Stability of the Apical Complex",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -62177,6 +62713,7 @@
   "pub_year": 2021,
   "pub_date": "2021-09-17",
   "title": "An extended DNA-free intranuclear compartment organizes centrosome microtubules in malaria parasites",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -62311,6 +62848,7 @@
   "pub_year": 2021,
   "pub_date": "2021-07-27",
   "title": "Quantitative mapping of dense microtubule arrays in mammalian neurons",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -62434,6 +62972,7 @@
   "pub_year": 2021,
   "pub_date": "2021-02-17",
   "title": "Mapping densely packed GPIIb/IIIa receptors in murine blood platelets with expansion microscopy",
+  "article_type": "preprint",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -62513,6 +63052,7 @@
   "pub_year": 2021,
   "pub_date": "2021-01-27",
   "title": "PICASSO: Ultra-multiplexed fluorescence imaging of biomolecules through single-round imaging and blind source unmixing",
+  "article_type": "preprint",
   "acronym": "Protein-retention expansion microscopy",
   "organism": [
    "mouse"
@@ -62536,6 +63076,7 @@
   "pub_year": 2021,
   "pub_date": "2021-10-15",
   "title": "Sub-centrosomal mapping identifies augmin-γTuRC as part of a centriole-stabilizing scaffold",
+  "article_type": "research",
   "acronym": "ExM, U-ExM",
   "organism": [
    "human"
@@ -62812,7 +63353,8 @@
   "first_author": "Zhang",
   "pub_year": 2022,
   "pub_date": "2022-06-06",
-  "title": "Vasopressin acts as a synapse organizer in limbic regions by boosting\n                    <scp>PSD95</scp>\n                    and\n                    <scp>GluA1</scp>\n                    expression",
+  "title": "Vasopressin acts as a synapse organizer in limbic regions by boosting PSD95 and GluA1 expression",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -62881,6 +63423,7 @@
   "pub_year": 2020,
   "pub_date": "2020-08-30",
   "title": "Expansion Revealing: Decrowding Proteins to Unmask Invisible Brain Nanostructures",
+  "article_type": "preprint",
   "acronym": "ExR",
   "organism": [
    "mouse"
@@ -63059,6 +63602,7 @@
   "pub_year": 2021,
   "pub_date": "2021-01-19",
   "title": "Highly redundant neuropeptide volume co-transmission underlying episodic activation of the GnRH neuron dendron",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -63171,6 +63715,7 @@
   "pub_year": 2020,
   "pub_date": "2020-06-28",
   "title": "Peptide ligands of the cardiac ryanodine receptor as super-resolution imaging probes",
+  "article_type": "preprint",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -63249,7 +63794,8 @@
   "first_author": "Amodeo",
   "pub_year": 2021,
   "pub_date": "2021-03-08",
-  "title": "Characterization of the novel mitochondrial genome segregation factor TAP110 in\n                    <i>Trypanosoma brucei</i>",
+  "title": "Characterization of the novel mitochondrial genome segregation factor TAP110 in Trypanosoma brucei",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -63362,6 +63908,7 @@
   "pub_year": 2021,
   "pub_date": "2021-06-11",
   "title": "Polarized endosome dynamics engage cytoplasmic Par-3 that recruits dynein during asymmetric cell division",
+  "article_type": "research",
   "acronym": "LR-ExM",
   "organism": [
    "zebrafish"
@@ -63507,6 +64054,7 @@
   "pub_year": 2020,
   "pub_date": "2020-08-14",
   "title": "Combining sample expansion and light sheet microscopy for the volumetric imaging of virus-infected cells with super-resolution",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -63587,6 +64135,7 @@
   "pub_year": 2024,
   "pub_date": "2024-04-05",
   "title": "Post-transcriptional splicing can occur in a slow-moving zone around the gene",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -63651,6 +64200,7 @@
   "pub_year": 2020,
   "pub_date": "2020-05-07",
   "title": "Essential function of the alveolin network in the subpellicular microtubules and conoid assembly in Toxoplasma gondii",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -63796,6 +64346,7 @@
   "pub_year": 2020,
   "pub_date": "2020-09-18",
   "title": "WDR90 is a centriolar microtubule wall protein important for centriole architecture integrity",
+  "article_type": "research",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -63980,98 +64531,13 @@
   ]
  },
  {
-  "doi": null,
-  "doi_url": null,
-  "first_author": null,
-  "pub_year": null,
-  "pub_date": null,
-  "title": null,
-  "acronym": "ExM",
-  "organism": [],
-  "organism_canonical": [],
-  "biomolecule": [],
-  "expansion_factor": "~3.2x; ~3.3x",
-  "homogenization_class": "enzymatic",
-  "homogenization_evidence": "incubated in 2-3 mL of proteinase K (New England Biolabs) diluted to 8 U/mL in digestion buffer (50 mM Tris (pH 8), 1 mM EDTA, 0.5% TritonX-100, 0.8 M guanidine HCl) for 12 h at RT",
-  "expansion_strategy": "single_shot",
-  "expansion_strategy_raw": null,
-  "summary": "The paper introduces TRITON, trivalent linkers that combine a targeting group, a fluorophore or DNA barcode, and an acryloyl anchor, so small-molecule labels are grafted directly into the ExM hydrogel. In HeLa cells, TRITON-phalloidin labeled F-actin (~3.2x expansion, ~125 nm resolution) and TRITON-DSPE labeled lipid membranes (~3.3x, ~76 nm). DNA-conjugated secondary antibodies allowed alpha-tubulin to be read out after expansion with a Cy5-labeled oligo.",
-  "antibodies_and_dyes": [
-   {
-    "name": "mouse anti α-tubulin",
-    "target": "α-tubulin",
-    "species": "mouse",
-    "manufacturer": "Abcam",
-    "catalog_number": "ab7291",
-    "antibody_type": "primary",
-    "labeling_stage": "pre_expansion",
-    "dilution": "2 µg/mL",
-    "rrid": null
-   },
-   {
-    "name": "Donkey Anti-Mouse IgG (DNA-conjugated)",
-    "target": "mouse IgG",
-    "species": "donkey",
-    "manufacturer": "Abcam",
-    "catalog_number": "ab6707",
-    "antibody_type": "secondary",
-    "labeling_stage": "pre_expansion",
-    "dilution": "10 µg/mL or 1:100",
-    "rrid": null
-   },
-   {
-    "name": "TRITON phalloidin-Rhodamine B linker",
-    "target": "F-actin",
-    "species": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "dye",
-    "labeling_stage": "pre_expansion",
-    "dilution": "0.25 µM",
-    "rrid": null
-   },
-   {
-    "name": "TRITON Pacific Blue-DSPE lipid linker",
-    "target": "phospholipid membranes",
-    "species": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "dye",
-    "labeling_stage": "pre_expansion",
-    "dilution": "50 µM",
-    "rrid": null
-   },
-   {
-    "name": "Cy5 readout oligo",
-    "target": "DNA docking strand on secondary antibody",
-    "species": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "dye",
-    "labeling_stage": "post_expansion",
-    "dilution": "100 nM",
-    "rrid": null
-   },
-   {
-    "name": "DAPI",
-    "target": "DNA",
-    "species": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "dye",
-    "labeling_stage": "post_expansion",
-    "dilution": "1 µg/mL",
-    "rrid": null
-   }
-  ]
- },
- {
   "doi": "10.1038/s41598-019-53704-2",
   "doi_url": "https://doi.org/10.1038/s41598-019-53704-2",
   "first_author": "Kao",
   "pub_year": 2019,
   "pub_date": "2019-11-20",
   "title": "Transcriptional Activation of Arabidopsis Zygotes Is Required for Initial Cell Divisions",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -64184,6 +64650,7 @@
   "pub_year": 2019,
   "pub_date": "2019-08-19",
   "title": "Immuno-SABER enables highly multiplexed and amplified protein imaging in tissues",
+  "article_type": "research",
   "acronym": "Expansion-SABER",
   "organism": [
    "mouse"
@@ -64340,6 +64807,7 @@
   "pub_year": 2019,
   "pub_date": "2019-05-28",
   "title": "Measuring expansion from macro‐ to nanoscale using NPC as intrinsic reporter",
+  "article_type": "research",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -64415,6 +64883,7 @@
   "pub_year": 2019,
   "pub_date": "2019-01-18",
   "title": "Cortical column and whole-brain imaging with molecular contrast and nanoscale resolution",
+  "article_type": "research",
   "acronym": "ExLLSM",
   "organism": [
    "mouse",
@@ -64542,6 +65011,7 @@
   "pub_year": 2019,
   "pub_date": "2019-05-17",
   "title": "Local protein synthesis is a ubiquitous feature of neuronal pre- and postsynaptic compartments",
+  "article_type": "research",
   "acronym": "proExM",
   "organism": [
    "mouse",
@@ -64755,6 +65225,7 @@
   "pub_year": 2017,
   "pub_date": "2017-11-21",
   "title": "Exponential fluorescent amplification of individual RNAs using clampFISH probes",
+  "article_type": "preprint",
   "acronym": "clampFISH",
   "organism": [
    "human"
