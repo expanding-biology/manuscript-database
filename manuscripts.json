@@ -19726,6 +19726,94 @@
     "labeling_stage": "post_expansion",
     "dilution": "100 nM",
     "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against egfp mRNA",
+    "target": "egfp mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against mouse parvalbumin mRNA",
+    "target": "mouse parvalbumin mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against unc-25 mRNA",
+    "target": "unc-25 mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against cho-1 mRNA",
+    "target": "cho-1 mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against tph-1 mRNA",
+    "target": "tph-1 mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against eat-4 mRNA",
+    "target": "eat-4 mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against cat-2 mRNA",
+    "target": "cat-2 mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "HCR v3.0 probe set against rab-3 mRNA",
+    "target": "rab-3 mRNA",
+    "species": null,
+    "manufacturer": "Molecular Technologies",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
    }
   ]
  },
@@ -27813,8 +27901,8 @@
    "proteins"
   ],
   "expansion_factor": "~4.2 (estimated from gel expansion, 12 to 50.4 mm)",
-  "homogenization_class": "both",
-  "homogenization_evidence": "we applied heat denaturation for 5 min at 96 °C in denaturation buffer containing SDS ... We performed an enzymatic digestion of nuclei using proteinase K",
+  "homogenization_class": null,
+  "homogenization_evidence": null,
   "expansion_strategy": "single_shot",
   "expansion_strategy_raw": "the gel was expanded in distilled water until the expansion reached the maximum possible size of ~50.4 mm (~4.2 times expansion)",
   "summary": "An ExM protocol based on U-ExM expands isolated barley root-tip nuclei ~4.2-fold, reaching a resolution of ~50-60 nm by widefield and ~25-35 nm by SIM. Chromatin domains invisible in unexpanded nuclei are detected, but SIM shows that chromatin ultrastructure is only partially preserved and most tested fixation and denaturation/digestion conditions failed to keep it. Centromere repeats (FISH) and CENH3 (immunolabelling) were localized in expanded nuclei at the correct positions, although their ultrastructural arrangement was impaired.",
@@ -32082,8 +32170,12 @@
   "title": "Metalens for passive generation of a droplet Bessel beam",
   "article_type": "research",
   "acronym": "iExM",
-  "organism": [],
-  "organism_canonical": [],
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
   "biomolecule": [],
   "expansion_factor": "4.5–5-fold after the first round; ~20-fold final (gel thickness 100 µm to ~2 mm)",
   "homogenization_class": "heat",
