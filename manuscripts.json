@@ -65257,148 +65257,6 @@
   ]
  },
  {
-  "doi": "10.1101/2024.02.01.577866",
-  "doi_url": "https://doi.org/10.1101/2024.02.01.577866",
-  "first_author": "Rios",
-  "pub_year": 2024,
-  "pub_date": "2024-02-01",
-  "title": "Global Release of Translational Repression Across Plasmodium’s Host-to-Vector Transmission Event",
-  "authors": [
-   "Kelly T. Rios",
-   "James P. McGee",
-   "Aswathy Sebastian",
-   "Robert L. Moritz",
-   "Marina Feric",
-   "Sabrina Absalon",
-   "Kristian E. Swearingen",
-   "Scott E. Lindner"
-  ],
-  "article_type": "preprint",
-  "acronym": "U-ExM",
-  "organism": [
-   "plasmodium yoelii"
-  ],
-  "organism_canonical": [
-   "Plasmodium yoelii"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [
-   "Confocal",
-   "SIM"
-  ],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": "single_shot",
-  "expansion_strategy_raw": "subjected to ultrastructure expansion microscopy (U-ExM) as previously described",
-  "summary": "Plasmodium yoelii female gametocytes expressing PyDOZI::GFP were imaged by ultrastructure expansion microscopy (U-ExM) and SIM to cross-validate TurboID proximity proteomics of the DOZI/CITH/ALBA translational repression complex. U-ExM showed extensive colocalization of DOZI with CITH, PABP1 and ALBA4 in cytosolic puncta. The broader study used RNA-seq and DIA-MS proteomics to show that nearly 200 transcripts are released from translational repression after fertilization.",
-  "antibodies_and_dyes": [
-   {
-    "name": "chicken anti-GFP IgY fraction",
-    "target": "GFP (PyDOZI::GFP)",
-    "species": "chicken",
-    "target_canonical": "GFP",
-    "label_category": null,
-    "manufacturer": "Aves Labs",
-    "catalog_number": "GFP-1010",
-    "antibody_type": "primary",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:1000",
-    "rrid": null
-   },
-   {
-    "name": "rabbit polyclonal anti-PyCITH antisera (custom)",
-    "target": "PyCITH",
-    "species": "rabbit",
-    "target_canonical": "PyCITH",
-    "label_category": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "primary",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:5000",
-    "rrid": null
-   },
-   {
-    "name": "rabbit polyclonal anti-PyPABP1 antisera (custom)",
-    "target": "PyPABP1",
-    "species": "rabbit",
-    "target_canonical": "PyPABP1",
-    "label_category": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "primary",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:5000",
-    "rrid": null
-   },
-   {
-    "name": "rabbit polyclonal anti-PyALBA4 antisera (custom)",
-    "target": "PyALBA4",
-    "species": "rabbit",
-    "target_canonical": "PyALBA4",
-    "label_category": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "primary",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:5000",
-    "rrid": null
-   },
-   {
-    "name": "anti-chicken IgY Alexa Fluor 488",
-    "target": "chicken IgY",
-    "species": null,
-    "target_canonical": "chicken IgY",
-    "label_category": null,
-    "manufacturer": "Thermo",
-    "catalog_number": "A11039",
-    "antibody_type": "secondary",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:500",
-    "rrid": null
-   },
-   {
-    "name": "anti-rabbit IgG Alexa Fluor 568",
-    "target": "rabbit IgG",
-    "species": null,
-    "target_canonical": "rabbit IgG",
-    "label_category": null,
-    "manufacturer": "Thermo",
-    "catalog_number": "A11011",
-    "antibody_type": "secondary",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:500",
-    "rrid": null
-   },
-   {
-    "name": "Sytox Deep Red",
-    "target": "nucleic acids",
-    "species": null,
-    "target_canonical": "nucleic acids",
-    "label_category": "DNA / nuclear stain",
-    "manufacturer": "Thermo",
-    "catalog_number": "S11380",
-    "antibody_type": "dye",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:1000",
-    "rrid": null
-   },
-   {
-    "name": "NHS-Ester Alexa Fluor 405",
-    "target": "proteins (total protein)",
-    "species": null,
-    "target_canonical": "proteins",
-    "label_category": "Pan-protein stain (NHS ester etc.)",
-    "manufacturer": "Thermo",
-    "catalog_number": "30000",
-    "antibody_type": "dye",
-    "labeling_stage": "post_expansion",
-    "dilution": "1:250",
-    "rrid": null
-   }
-  ]
- },
- {
   "doi": "10.1371/journal.pbio.3002801",
   "doi_url": "https://doi.org/10.1371/journal.pbio.3002801",
   "first_author": "Anaguano",
@@ -66873,87 +66731,6 @@
     "antibody_type": "secondary",
     "labeling_stage": "pre_expansion",
     "dilution": "1:1000",
-    "rrid": null
-   }
-  ]
- },
- {
-  "doi": "10.1101/2023.08.09.552621",
-  "doi_url": "https://doi.org/10.1101/2023.08.09.552621",
-  "first_author": "Klein",
-  "pub_year": 2023,
-  "pub_date": "2023-08-13",
-  "title": "Small fibre neuropathy in Fabry disease: a human-derived neuronal in vitro disease model",
-  "authors": [
-   "Thomas Klein",
-   "Julia Grüner",
-   "Maximilian Breyer",
-   "Jan Schlegel",
-   "Nicole Michelle Schottmann",
-   "Lukas Hofmann",
-   "Kevin Gauss",
-   "Rebecca Mease",
-   "Christoph Erbacher",
-   "Laura Finke",
-   "Alexandra Klein",
-   "Katharina Klug",
-   "Franziska Karl-Schöller",
-   "Bettina Vignolo",
-   "Sebastian Reinhard",
-   "Tamara Schneider",
-   "Katharina Günther",
-   "Julian Fink",
-   "Jan Dudek",
-   "Christoph Maack",
-   "Eva Klopocki",
-   "Jürgen Seibel",
-   "Frank Edenhofer",
-   "Erhard Wischmeyer",
-   "Markus Sauer",
-   "Nurcan Üçeyler"
-  ],
-  "article_type": "preprint",
-  "acronym": "ExM",
-  "organism": [
-   "human"
-  ],
-  "organism_canonical": [
-   "Homo sapiens"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [
-   "SIM"
-  ],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": null,
-  "expansion_strategy_raw": null,
-  "summary": "Patient-derived iPSC from three Fabry disease patients, a healthy control and a CRISPR/Cas9 isogenic GLA-deficient line were differentiated into sensory neurons as an in vitro model of Fabry small fibre neuropathy. Expansion microscopy and structured illumination microscopy with LAMP1 co-labelling showed intra-lysosomal Gb3 accumulations in Fabry iPSC and dense Gb3 deposits in Fabry sensory neurons. Fabry neurons also showed a hyperpolarizing shift in sodium channel steady-state inactivation, elevated Ca2+ levels at 37°C that rose further at 39°C, thinner neurites, and mitochondrial trafficking jams at sphingolipid accumulations.",
-  "antibodies_and_dyes": [
-   {
-    "name": "anti-LAMP1",
-    "target": "LAMP1",
-    "species": null,
-    "target_canonical": "LAMP1",
-    "label_category": null,
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "primary",
-    "labeling_stage": null,
-    "dilution": null,
-    "rrid": null
-   },
-   {
-    "name": "Nuclear Orange (NucO)",
-    "target": "nuclei (DNA)",
-    "species": null,
-    "target_canonical": "nuclei",
-    "label_category": "DNA / nuclear stain",
-    "manufacturer": null,
-    "catalog_number": null,
-    "antibody_type": "dye",
-    "labeling_stage": null,
-    "dilution": null,
     "rrid": null
    }
   ]
@@ -103316,6 +103093,4734 @@
     "catalog_number": null,
     "antibody_type": "dye",
     "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.3389/fendo.2018.00379",
+  "doi_url": "https://doi.org/10.3389/fendo.2018.00379",
+  "first_author": "Siegerist",
+  "pub_year": 2018,
+  "pub_date": "2018-07-11",
+  "title": "Novel Microscopic Techniques for Podocyte Research",
+  "authors": [
+   "Florian Siegerist",
+   "Karlhans Endlich",
+   "Nicole Endlich"
+  ],
+  "article_type": "review",
+  "acronym": "ExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": null,
+  "expansion_strategy_raw": null,
+  "summary": "Review of microscopy techniques for podocyte research (multiphoton, 3D-SIM, STED, localization microscopy, volume electron microscopy, light-sheet and atomic force microscopy) that includes a dedicated section on expansion microscopy. It discusses published ExM, ExM combined with STED, U-ExM and ExPath work, including the use of ExPath on archived renal biopsy sections to assess podocyte foot process effacement. The authors' own data are multiphoton, 3D-SIM and dSTORM images; no expansion experiments are performed.",
+  "antibodies_and_dyes": []
+ },
+ {
+  "doi": "10.1038/s41467-023-37342-x",
+  "doi_url": "https://doi.org/10.1038/s41467-023-37342-x",
+  "first_author": "Chang",
+  "pub_year": 2023,
+  "pub_date": "2023-03-27",
+  "title": "Single-molecule localization microscopy reveals the ultrastructural constitution of distal appendages in expanded mammalian centrioles",
+  "authors": [
+   "Ting-Jui Ben Chang",
+   "Jimmy Ching-Cheng Hsu",
+   "T. Tony Yang"
+  ],
+  "article_type": "research",
+  "acronym": "Ex-dSTORM",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": "3.92",
+  "imaging_modalities": [
+   "SMLM (STORM / PALM / PAINT)"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "Detached hydrogels were incubated in fresh denaturation buffer at 95 °C for 1.5 h.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "we could obtain nearly 4-fold linear expansion after re-embedding",
+  "summary": "Human RPE-1 cells were expanded with a U-ExM-based protocol, re-embedded in a neutral acrylamide gel and imaged by two-colour dSTORM (Ex-dSTORM) with in situ drift correction using an ATP synthase marker and a Dy654/CF568 dye pair chosen for low crosstalk. The workflow mapped distal appendage proteins relative to microtubule triplets, showing that C2CD3, MNR, CEP90, OFD1 and ODF2 form a distinct arrangement at the appendage base. ODF2 loss disturbed the nine-fold symmetry of distal appendages without abolishing them.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-ATP synthase",
+    "target": "ATP synthase",
+    "species": null,
+    "target_canonical": "ATP synthase",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": "ab109867",
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 647 anti-mouse",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A31571",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 647 anti-rabbit",
+    "target": "rabbit IgG",
+    "species": null,
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A31573",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 647 anti-rat",
+    "target": "rat IgG",
+    "species": null,
+    "target_canonical": "rat IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A21247",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 647 anti-goat",
+    "target": "goat IgG",
+    "species": null,
+    "target_canonical": "goat IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A-21447",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Atto 647N anti-mouse",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "50185-1ML-F",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "CF568 anti-rabbit",
+    "target": "rabbit IgG",
+    "species": null,
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Biotium",
+    "catalog_number": "20098",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "CF568 anti-rat",
+    "target": "rat IgG",
+    "species": null,
+    "target_canonical": "rat IgG",
+    "label_category": null,
+    "manufacturer": "Biotium",
+    "catalog_number": "20092",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "CF568 anti-mouse",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Biotium",
+    "catalog_number": "20105",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 anti-mouse",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "A21202",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Dy654-conjugated anti-mouse IgG (custom)",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch",
+    "catalog_number": "715-005-151",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Dy654-conjugated anti-rabbit IgG (custom)",
+    "target": "rabbit IgG",
+    "species": null,
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch",
+    "catalog_number": "711-005-152",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Dy654-conjugated anti-rat IgG (custom)",
+    "target": "rat IgG",
+    "species": null,
+    "target_canonical": "rat IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch",
+    "catalog_number": "712-005-153",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Dy654 NHS ester",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "Dyomics",
+    "catalog_number": "654-01",
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1091/mbc.E22-06-0222",
+  "doi_url": "https://doi.org/10.1091/mbc.E22-06-0222",
+  "first_author": "McCoy",
+  "pub_year": 2023,
+  "pub_date": "2023-06-01",
+  "title": "ULK4 and Fused/STK36 interact to mediate assembly of a motile flagellum",
+  "authors": [
+   "Ciaran J. McCoy",
+   "Humbeline Paupelin-Vaucelle",
+   "Peter Gorilak",
+   "Tom Beneke",
+   "Vladimir Varga",
+   "Eva Gluenz"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": "about 4.7-fold",
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "After denaturation (60 min at 95°C in denaturation buffer composed of 50 mM Tris, 200 mM NaCl, and 200 mM SDS in ddH 2 O; pH 9.0)",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The specimen preparation was based on the U-ExM protocol",
+  "summary": "Study of the ULK-family proteins ULK4 and Fused/STK36 in flagellum assembly in Leishmania mexicana, with localization of ULK4 in mouse motile cilia. Cultured mouse ependymal cells expressing Flag-HA-mNeonGreen-tagged MmULK4 were expanded about 4.7-fold with a modified U-ExM protocol and stained post-expansion for acetylated tubulin and the HA tag. Expansion showed tagged ULK4 juxtaposed distal to one end of centrioles and at the tips of a subset of long axonemes.",
+  "antibodies_and_dyes": [
+   {
+    "name": "C3B9",
+    "target": "acetylated tubulin",
+    "species": "mouse",
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:10",
+    "rrid": null
+   },
+   {
+    "name": "anti-HA tag antibody",
+    "target": "HA tag",
+    "species": null,
+    "target_canonical": "HA tag",
+    "label_category": null,
+    "manufacturer": "Cell Signaling Technology",
+    "catalog_number": "3724S",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 anti-mouse",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": "A11001",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 555 anti-rabbit",
+    "target": "rabbit IgG",
+    "species": null,
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": "A21428",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-023-37454-4",
+  "doi_url": "https://doi.org/10.1038/s41467-023-37454-4",
+  "first_author": "Baden",
+  "pub_year": 2023,
+  "pub_date": "2023-04-06",
+  "title": "Glucocerebrosidase is imported into mitochondria and preserves complex I integrity and energy metabolism",
+  "authors": [
+   "Pascale Baden",
+   "Maria Jose Perez",
+   "Hariam Raji",
+   "Federico Bertoli",
+   "Stefanie Kalb",
+   "María Illescas",
+   "Fokion Spanos",
+   "Claudio Giuliano",
+   "Alessandra Maria Calogero",
+   "Marvin Oldrati",
+   "Hannah Hebestreit",
+   "Graziella Cappelletti",
+   "Kathrin Brockmann",
+   "Thomas Gasser",
+   "Anthony H. V. Schapira",
+   "Cristina Ugalde",
+   "Michela Deleidi"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "Gel digestion was performed overnight in digestion buffer (0.5% (w/v) Triton X-100, 0.2% (v/v) EDTA 0.5 M, pH 8, 5% (v/v) Tris-Cl 1 M, pH 8, 4.67% (w/v) NaCl, and 8 U/ml proteinase K)",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The gel was expanded in water for 1 h",
+  "summary": "T-Rex HEK cells overexpressing wild-type or mutant GCase, iPSC-derived neurons and human midbrain organoid sections were immunostained, anchored with Acryloyl-X SE, gelled, digested with proteinase K and expanded for confocal imaging. ExM of TOM20/GCase supported mitochondrial localization of GCase, and LONP1/GCase colocalization was increased in L444P-GCase cells, neurons and organoids compared with controls. ExM is a supporting method in a study showing GCase is imported into mitochondria and maintains complex I integrity.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-TOM20",
+    "target": "TOM20",
+    "species": null,
+    "target_canonical": "TOM20",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-GCase",
+    "target": "GCase",
+    "species": null,
+    "target_canonical": "GCase",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-LONP1",
+    "target": "LONP1",
+    "species": null,
+    "target_canonical": "LONP1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor secondary antibody",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "nuclei",
+    "species": null,
+    "target_canonical": "nuclei",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1 μM",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41592-023-01863-6",
+  "doi_url": "https://doi.org/10.1038/s41592-023-01863-6",
+  "first_author": "Aggarwal",
+  "pub_year": 2023,
+  "pub_date": "2023-05-04",
+  "title": "Glutamate indicators with improved activation kinetics and localization for imaging synaptic transmission",
+  "authors": [
+   "Abhi Aggarwal",
+   "Rui Liu",
+   "Yang Chen",
+   "Amelia J. Ralowicz",
+   "Samuel J. Bergerson",
+   "Filip Tomaska",
+   "Boaz Mohar",
+   "Timothy L. Hanson",
+   "Jeremy P. Hasseman",
+   "Daniel Reep",
+   "Getahun Tsegaye",
+   "Pantong Yao",
+   "Xiang Ji",
+   "Marinus Kloos",
+   "Deepika Walpita",
+   "Ronak Patel",
+   "Manuel A. Mohr",
+   "Paul W. Tillberg",
+   "Loren L. Looger",
+   "Jonathan S. Marvin",
+   "Michael B. Hoppa",
+   "Arthur Konnerth",
+   "David Kleinfeld",
+   "Eric R. Schreiter",
+   "Kaspar Podgorski"
+  ],
+  "article_type": "research",
+  "acronym": "TREx",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "gels were expanded in purified water (Millipore Milli-Q) for 1 h",
+  "summary": "The paper engineers the glutamate indicator iGluSnFR3 with improved kinetics, signal-to-noise ratio and membrane-display constructs. Mouse cortex expressing iGluSnFR3.v857 in PDGFR, GPI or SGZ backbones was expanded with a protease-free variant of TREx and immunolabelled for GFP, Bassoon and Homer1 to assess nanoscopic localization. Postsynaptic localization of the indicator was increased for the GPI and SGZ constructs relative to PDGFR.",
+  "antibodies_and_dyes": [
+   {
+    "name": "mouse anti-Bassoon",
+    "target": "Bassoon",
+    "species": "mouse",
+    "target_canonical": "Bassoon",
+    "label_category": null,
+    "manufacturer": "abcam",
+    "catalog_number": "ab82958",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "rabbit anti-Homer",
+    "target": "Homer",
+    "species": "rabbit",
+    "target_canonical": "Homer",
+    "label_category": null,
+    "manufacturer": "abcam",
+    "catalog_number": "ab97593",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "chicken anti-GFP",
+    "target": "GFP",
+    "species": "chicken",
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "abcam",
+    "catalog_number": "ab13970",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "goat anti-mouse AF594",
+    "target": "mouse IgG",
+    "species": "goat",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": "A-11012",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "goat anti-rabbit Atto 647N",
+    "target": "rabbit IgG",
+    "species": "goat",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Sigma Aldrich",
+    "catalog_number": "40839-1ML-F",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "goat anti-chicken AF 488",
+    "target": "chicken IgY",
+    "species": "goat",
+    "target_canonical": "chicken IgY",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": "A-11039",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1083/jcb.202208065",
+  "doi_url": "https://doi.org/10.1083/jcb.202208065",
+  "first_author": "Rouaud",
+  "pub_year": 2023,
+  "pub_date": "2023-05-19",
+  "title": "Cingulin and paracingulin tether myosins-2 to junctions to mechanoregulate the plasma membrane",
+  "authors": [
+   "Florian Rouaud",
+   "Wenmao Huang",
+   "Arielle Flinois",
+   "Kunalika Jain",
+   "Ekaterina Vasileva",
+   "Thomas Di Mattia",
+   "Marine Mauperin",
+   "David A.D. Parry",
+   "Vera Dugina",
+   "Christine Chaponnier",
+   "Isabelle Méan",
+   "Sylvie Montessuit",
+   "Annick Mutero-Maeda",
+   "Jie Yan",
+   "Sandra Citi"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "ultra-expansion IF microscopy (U-ExM",
+  "summary": "WT and CGNL1-KO Eph4 mouse mammary epithelial cells, fixed in cold methanol, were expanded by U-ExM following Gambarotto et al. (2019) and labelled for PLEKHA7, E-cadherin, NM2A and ZO-1. U-ExM showed that loss of paracingulin (CGNL1) fragments the adherens-junction PLEKHA7/E-cadherin labelling into discrete puncta, with inter-puncta distances similar to those measured in conventional confocal images. ExM is a supporting method in a study showing that cingulin and paracingulin tether myosin-2 isoforms to junctions.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-NM2A",
+    "target": "NM2A",
+    "species": null,
+    "target_canonical": "NM2A",
+    "label_category": null,
+    "manufacturer": "BioLegend",
+    "catalog_number": "909801",
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-PLEKHA7",
+    "target": "PLEKHA7",
+    "species": null,
+    "target_canonical": "PLEKHA7",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-E-cadherin",
+    "target": "E-cadherin",
+    "species": null,
+    "target_canonical": "E-cadherin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-ZO-1",
+    "target": "ZO-1",
+    "species": null,
+    "target_canonical": "ZO1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-023-39435-z",
+  "doi_url": "https://doi.org/10.1038/s41467-023-39435-z",
+  "first_author": "Morano",
+  "pub_year": 2023,
+  "pub_date": "2023-07-03",
+  "title": "A PPP-type pseudophosphatase is required for the maintenance of basal complex integrity in Plasmodium falciparum",
+  "authors": [
+   "Alexander A. Morano",
+   "Rachel M. Rudlaff",
+   "Jeffrey D. Dvorin"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "plasmodium falciparum"
+  ],
+  "organism_canonical": [
+   "Plasmodium falciparum"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "gels were allowed to expand overnight before imaging",
+  "summary": "Plasmodium falciparum schizonts (PfPPP8-smV5; PfCINCH-smMyc line) were expanded by U-ExM and stained with NHS-ester, anti-Myc and anti-V5 to visualize the basal complex. U-ExM showed that the basal complex of PfPPP8-deficient schizonts is extensively fragmented, with breaks too small to resolve by conventional immunofluorescence, and a U-ExM time course showed PfPPP8 is depleted from the basal complex during contraction. PfPPP8 is characterized as a PPP-type pseudophosphatase required for basal complex integrity.",
+  "antibodies_and_dyes": [
+   {
+    "name": "mouse anti-Myc clone 9E10",
+    "target": "Myc tag",
+    "species": "mouse",
+    "target_canonical": "myc tag",
+    "label_category": null,
+    "manufacturer": "Bio-Rad",
+    "catalog_number": "MCA2200GA",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "rabbit anti-Myc",
+    "target": "Myc tag",
+    "species": "rabbit",
+    "target_canonical": "myc tag",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "C3956",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "mouse anti-V5",
+    "target": "V5 tag",
+    "species": "mouse",
+    "target_canonical": "V5 tag",
+    "label_category": null,
+    "manufacturer": "Bio-Rad",
+    "catalog_number": "MCA1360",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "NHS-Ester AlexaFluor 405",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "NHS-Ester 647",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "Hoechst",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:5000",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.15252/embr.202256724",
+  "doi_url": "https://doi.org/10.15252/embr.202256724",
+  "first_author": "Rodríguez‐Real",
+  "pub_year": 2023,
+  "pub_date": "2023-09-04",
+  "title": "Centriolar subdistal appendages promote double‐strand break repair through homologous recombination",
+  "authors": [
+   "Guillermo Rodríguez‐Real",
+   "Andrés Domínguez‐Calvo",
+   "Rosario Prados‐Carvajal",
+   "Aleix Bayona‐Feliú",
+   "Sonia Gomes‐Pereira",
+   "Fernando R Balestra",
+   "Pablo Huertas"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Ultrastructure expansion microscopy was performed as described by (Gambarotto et al , 2019 )",
+  "summary": "U2OS cells expressing GFP, GFP-CEP170 wild type, S637A or S637D were expanded by U-ExM and co-immunostained for CEP170 or GFP together with alpha and beta tubulin. The phospho-mutant versions of CEP170 localized to the subdistal appendages and the proximal side of the centriole like the wild-type protein. The paper otherwise shows that centrosomes, subdistal appendages and CEP170 promote DNA end resection and homologous recombination.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-CEP170",
+    "target": "CEP170",
+    "species": null,
+    "target_canonical": "CEP170",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-GFP",
+    "target": "GFP",
+    "species": null,
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-alpha tubulin",
+    "target": "alpha tubulin",
+    "species": null,
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-beta tubulin",
+    "target": "beta tubulin",
+    "species": null,
+    "target_canonical": "β-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.3389/fcell.2023.1243299",
+  "doi_url": "https://doi.org/10.3389/fcell.2023.1243299",
+  "first_author": "Yildiz",
+  "pub_year": 2023,
+  "pub_date": "2023-09-06",
+  "title": "Shank3 related muscular hypotonia is accompanied by increased intracellular calcium concentrations and ion channel dysregulation in striated muscle tissue",
+  "authors": [
+   "Berra Yildiz",
+   "Lisa Schiedt",
+   "Medhanie Mulaw",
+   "Jürgen Bockmann",
+   "Sarah Jesse",
+   "Anne-Kathrin Lutz",
+   "Tobias M. Boeckers"
+  ],
+  "article_type": "research",
+  "acronym": "TREx",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "incubated in digestion buffer (50 mM Tris-BASE, 200 mM NaCl, 200 mM SDS in ddH2O) for 4 h at 80°C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The TREx procedure was applied to enlarge the 9 µm thick human muscle sections",
+  "summary": "Study of skeletal muscle in Shank3Δ11(−/−) mice, Phelan-McDermid syndrome patient biopsies and SHANK3-knockdown C2C12 myotubes, reporting enlarged sarcoplasmic reticulum, increased intracellular calcium and dysregulated ion-channel and calcium-handling proteins. TREx was applied to 9 µm human muscle sections from control and patient samples (acryloyl X-SE anchoring, SDS denaturation at 80°C) with post-gelation immunostaining for SHANK3, DHPR, CSQ, RyR and PTK6 and confocal imaging. Expansion microscopy is a supporting method alongside electron microscopy, RNA sequencing, immunohistochemistry and western blotting.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-SHANK3",
+    "target": "SHANK3",
+    "species": "rabbit",
+    "target_canonical": "Shank3",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-DHPR",
+    "target": "DHPR",
+    "species": "mouse",
+    "target_canonical": "DHPR",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-CSQ",
+    "target": "calsequestrin (CSQ)",
+    "species": "mouse",
+    "target_canonical": "calsequestrin",
+    "label_category": null,
+    "manufacturer": "Sigma",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-RyR",
+    "target": "RyR",
+    "species": "mouse",
+    "target_canonical": "RyR",
+    "label_category": null,
+    "manufacturer": "ENZO",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-PTK6",
+    "target": "PTK6",
+    "species": "mouse",
+    "target_canonical": "PTK6",
+    "label_category": null,
+    "manufacturer": "Santa cruz",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 donkey anti-rabbit",
+    "target": "rabbit IgG",
+    "species": "donkey",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch Laboratories",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 594 donkey anti-rabbit",
+    "target": "rabbit IgG",
+    "species": "donkey",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch Laboratories",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 donkey anti-mouse",
+    "target": "mouse IgG",
+    "species": "donkey",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch Laboratories",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 594 donkey anti-mouse",
+    "target": "mouse IgG",
+    "species": "donkey",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch Laboratories",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Roth",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:50.000",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41592-023-02005-8",
+  "doi_url": "https://doi.org/10.1038/s41592-023-02005-8",
+  "first_author": "Eom",
+  "pub_year": 2023,
+  "pub_date": "2023-09-18",
+  "title": "Statistically unbiased prediction enables accurate denoising of voltage imaging data",
+  "authors": [
+   "Minho Eom",
+   "Seungjae Han",
+   "Pojeong Park",
+   "Gyuri Kim",
+   "Eun-Seo Cho",
+   "Jueun Sim",
+   "Kang-Han Lee",
+   "Seonghoon Kim",
+   "He Tian",
+   "Urs L. Böhm",
+   "Eric Lowet",
+   "Hua-an Tseng",
+   "Jieun Choi",
+   "Stephani Edwina Lucia",
+   "Seung Hyun Ryu",
+   "Márton Rózsa",
+   "Sunghoe Chang",
+   "Pilhan Kim",
+   "Xue Han",
+   "Kiryl D. Piatkevich",
+   "Myunghwan Choi",
+   "Cheol-Hee Kim",
+   "Adam E. Cohen",
+   "Jae-Byum Chang",
+   "Young-Gyu Yoon"
+  ],
+  "article_type": "research",
+  "acronym": "whole-body ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": "4.1-fold",
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Following a 4.1-fold expansion of the embryo slices in the hydrogel",
+  "summary": "The paper presents SUPPORT, a self-supervised denoising method for voltage imaging and other microscopy data. As one structural-imaging test case, 500 µm slices of E15.5 mouse embryos were stained with Alexa Fluor 488 NHS-ester and expanded 4.1-fold following a previously described whole-body ExM protocol, then imaged by spinning disk confocal microscopy and denoised with SUPPORT.",
+  "antibodies_and_dyes": [
+   {
+    "name": "Alexa Fluor 488 NHS-ester",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41556-023-01238-1",
+  "doi_url": "https://doi.org/10.1038/s41556-023-01238-1",
+  "first_author": "Zhang",
+  "pub_year": 2023,
+  "pub_date": "2023-09-28",
+  "title": "Curved adhesions mediate cell attachment to soft matrix fibres in three dimensions",
+  "authors": [
+   "Wei Zhang",
+   "Chih-Hao Lu",
+   "Melissa L. Nakamoto",
+   "Ching-Ting Tsai",
+   "Anish R. Roy",
+   "Christina E. Lee",
+   "Yang Yang",
+   "Zeinab Jahed",
+   "Xiao Li",
+   "Bianxiao Cui"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "incubated in a 1:100 dilution of proteinase K in digestion buffer (50 mM Tris HCl (pH 8), 1 mM EDTA, 0.5% Triton X-100, 1 M NaCl) for 7 h at 37 °C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Hydrogels were then soaked twice in water for 30 min and then incubated overnight in water at 4 °C",
+  "summary": "Immunostained cells grown on vitronectin-coated nanopillar chips were anchored with AcX, gelled in a sodium acrylate/acrylamide hydrogel, digested with proteinase K and expanded in water to image the cell-nanopillar interface. Expansion microscopy showed that integrin β5 and the clathrin adaptor AP2 were not spatially correlated along nanopillars, supporting that curvature-dependent, integrin αvβ5-mediated curved adhesions are distinct from clathrin-containing adhesions. Expansion microscopy was one supporting method in a study otherwise based on conventional fluorescence, confocal and single-molecule imaging.",
+  "antibodies_and_dyes": []
+ },
+ {
+  "doi": "10.1242/jcs.260506",
+  "doi_url": "https://doi.org/10.1242/jcs.260506",
+  "first_author": "Anaguano",
+  "pub_year": 2023,
+  "pub_date": "2023-10-18",
+  "title": "Time-resolved proximity biotinylation implicates a porin protein in export of transmembrane malaria parasite effectors",
+  "authors": [
+   "David Anaguano",
+   "Watcharatip Dedkhad",
+   "Carrie F. Brooks",
+   "David W. Cobb",
+   "Vasant Muralidharan"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "plasmodium falciparum"
+  ],
+  "organism_canonical": [
+   "Plasmodium falciparum"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "transferred to 1.5 ml tubes with the denaturing buffer for 90-min incubation at 95°C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Ultrastructure expansion microscopy (U-ExM) was performed as described previously",
+  "summary": "Time-resolved TurboID proximity biotinylation of the exported membrane protein SBP1 in Plasmodium falciparum identified two membrane-associated pre-export interactors, VAC and GAPM1, which are essential for asexual growth. U-ExM with NHS-ester staining on 4-h ring-stage parasites showed that GAPM1 and VAC colocalize with the parasitophorous vacuole lumen marker RAP1 at the host-parasite interface.",
+  "antibodies_and_dyes": [
+   {
+    "name": "rat-anti-HA 3F10",
+    "target": "HA tag",
+    "species": "rat",
+    "target_canonical": "HA tag",
+    "label_category": null,
+    "manufacturer": "Roche",
+    "catalog_number": "12158167001",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:50",
+    "rrid": null
+   },
+   {
+    "name": "mouse-anti-RAP1 2.29",
+    "target": "RAP1",
+    "species": "mouse",
+    "target_canonical": "RAP1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488-conjugated secondary antibody",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Life Technologies",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 546-conjugated secondary antibody",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Life Technologies",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "NHS-ester 405",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1002/advs.202302830",
+  "doi_url": "https://doi.org/10.1002/advs.202302830",
+  "first_author": "Song",
+  "pub_year": 2023,
+  "pub_date": "2023-10-18",
+  "title": "Metallization of Targeted Protein Assemblies in Cell‐Derived Extracellular Matrix by Antibody‐Guided Biotemplating",
+  "authors": [
+   "Chang Woo Song",
+   "Jaewan Ahn",
+   "Insung Yong",
+   "Nakhyun Kim",
+   "Chan E Park",
+   "Sein Kim",
+   "Sung‐Yoon Chung",
+   "Pilnam Kim",
+   "Il‐Doo Kim",
+   "Jae‐Byum Chang"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "the gel was digested by proteinase K (800 units mL −1 )",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The digested gels were washed in D.I. multiple times until they were fully expanded",
+  "summary": "The paper metalizes fibronectin assemblies in decellularized NIH/3T3 fibroblast extracellular matrix by antibody-guided biotemplating (nanogold-seeded Au, Pt and Pd growth) for hydrogen evolution and hydrogen sensing. As a supporting experiment, immunostained 100 µm mouse brain slices were anchored with AcX, embedded in a sodium acrylate/acrylamide gel, digested with proteinase K and expanded in water for multicolor volumetric imaging of neurite protein structures (Figure S22). Antibodies are listed only in supplementary Table S4, and no expansion factor or resolution is reported in the text.",
+  "antibodies_and_dyes": []
+ },
+ {
+  "doi": "10.1128/mbio.02254-23",
+  "doi_url": "https://doi.org/10.1128/mbio.02254-23",
+  "first_author": "Yang",
+  "pub_year": 2023,
+  "pub_date": "2023-12-19",
+  "title": "The protein phosphatase PPKL is a key regulator of daughter parasite development in Toxoplasma gondii",
+  "authors": [
+   "Chunlin Yang",
+   "Emma H. Doud",
+   "Emily Sampson",
+   "Gustavo Arrizabalaga"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "toxoplasma gondii"
+  ],
+  "organism_canonical": [
+   "Toxoplasma gondii"
+  ],
+  "expansion_factor": "expanded in volume by approximately 100-fold",
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "U-ExM was performed with intracellular and extracellular parasites as previously described",
+  "summary": "Intracellular and extracellular Toxoplasma gondii tachyzoites were expanded by U-ExM and stained with NHS-ester, anti-HA, anti-acetylated tubulin and DRAQ5 to localize the plant-like phosphatase PPKL. PPKL was found at the preconoidal region of mother and nascent daughter parasites, on daughter cortical cytoskeleton and later at the basal complex ring; U-ExM of PPKL-depleted parasites showed wider gaps between cortical microtubules. PPKL depletion blocks daughter parasite formation, and phosphoproteomics implicates SPM1 and Crk1.",
+  "antibodies_and_dyes": [
+   {
+    "name": "rabbit anti-HA",
+    "target": "HA tag",
+    "species": "rabbit",
+    "target_canonical": "HA tag",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "anti-centrin 1",
+    "target": "centrin 1",
+    "species": null,
+    "target_canonical": "centrin1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "mouse anti-acetylated tubulin",
+    "target": "acetylated tubulin",
+    "species": "mouse",
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 405 NHS-ester",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 594",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "DRAQ5 Fluorescent Probe",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1371/journal.ppat.1011867",
+  "doi_url": "https://doi.org/10.1371/journal.ppat.1011867",
+  "first_author": "Silva",
+  "pub_year": 2023,
+  "pub_date": "2023-12-11",
+  "title": "Functional and biochemical characterization of the Toxoplasma gondii succinate dehydrogenase complex",
+  "authors": [
+   "Mariana F. Silva",
+   "Kiera Douglas",
+   "Sofia Sandalli",
+   "Andrew E. Maclean",
+   "Lilach Sheiner"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "toxoplasma gondii"
+  ],
+  "organism_canonical": [
+   "Toxoplasma gondii"
+  ],
+  "expansion_factor": "3x",
+  "imaging_modalities": [
+   "SIM"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "The gels were denatured at 85°C for 90 min.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Expansion factor was 3x and was determined after the first round of expansion",
+  "summary": "Toxoplasma gondii tachyzoites grown in a fibroblast monolayer were expanded by U-ExM (3x, 85°C denaturation) and imaged by structured illumination to localize SDHB-HA and SDH15-Ty relative to the outer mitochondrial membrane protein TOM40. The signals indicated that SDH15 and SDHB lie in a different mitochondrial compartment from TOM40. The study validates five lineage-specific subunits of the Toxoplasma succinate dehydrogenase complex as required for complex assembly, activity and parasite growth.",
+  "antibodies_and_dyes": [
+   {
+    "name": "rat anti-HA",
+    "target": "HA tag",
+    "species": "rat",
+    "target_canonical": "HA tag",
+    "label_category": null,
+    "manufacturer": "Sigma, Merck",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "mouse anti-Ty",
+    "target": "Ty tag",
+    "species": "mouse",
+    "target_canonical": "Ty tag",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "rabbit anti-TOM40",
+    "target": "TOM40",
+    "species": "rabbit",
+    "target_canonical": "TOM40",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor Goat anti-mouse 488",
+    "target": "mouse IgG",
+    "species": "goat",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": "A11029",
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor Goat anti-Rat 594",
+    "target": "rat IgG",
+    "species": "goat",
+    "target_canonical": "rat IgG",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488-conjugated goat anti-rabbit-IgG",
+    "target": "rabbit IgG",
+    "species": "goat",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:250",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1126/sciadv.adj1205",
+  "doi_url": "https://doi.org/10.1126/sciadv.adj1205",
+  "first_author": "Pal",
+  "pub_year": 2023,
+  "pub_date": "2023-12-15",
+  "title": "Parkinson’s VPS35[D620N] mutation induces LRRK2-mediated lysosomal association of RILPL1 and TMEM55B",
+  "authors": [
+   "Prosenjit Pal",
+   "Matthew Taylor",
+   "Pui Yiu Lam",
+   "Francesca Tonelli",
+   "Chloe A. Hecht",
+   "Pawel Lis",
+   "Raja S. Nirujogi",
+   "Toan K. Phung",
+   "Wondwossen M. Yeshaw",
+   "Ebsy Jaimon",
+   "Rotimi Fasimoye",
+   "Emily A. Dickie",
+   "Melanie Wightman",
+   "Thomas Macartney",
+   "Suzanne R. Pfeffer",
+   "Dario R. Alessi"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": null,
+  "expansion_strategy_raw": null,
+  "summary": "This study shows that the Parkinson's VPS35[D620N] mutation drives LRRK2-dependent recruitment of the phospho-Rab effector RILPL1 to lysosomes, where it binds the lysosomal membrane protein TMEM55B. Expansion microscopy was used in one figure panel on LRRK2[R1441C] mouse embryonic fibroblasts to visualize endogenous TMEM55B together with transfected Myc-RILPL1; the expansion protocol itself is given only by reference.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-Myc antibody",
+    "target": "Myc tag (Myc-RILPL1)",
+    "species": null,
+    "target_canonical": "myc tag",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-TMEM55B antibody",
+    "target": "TMEM55B",
+    "species": null,
+    "target_canonical": "TMEM55B",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-023-44631-y",
+  "doi_url": "https://doi.org/10.1038/s41467-023-44631-y",
+  "first_author": "Dos Santos Pacheco",
+  "pub_year": 2024,
+  "pub_date": "2024-01-09",
+  "title": "Sustained rhoptry docking and discharge requires Toxoplasma gondii intraconoidal microtubule-associated proteins",
+  "authors": [
+   "Nicolas Dos Santos Pacheco",
+   "Albert Tell i Puig",
+   "Amandine Guérin",
+   "Matthew Martinez",
+   "Bohumil Maco",
+   "Nicolò Tosetti",
+   "Estefanía Delgado-Betancourt",
+   "Matteo Lunghi",
+   "Boris Striepen",
+   "Yi-Wei Chang",
+   "Dominique Soldati-Favre"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "toxoplasma gondii"
+  ],
+  "organism_canonical": [
+   "Toxoplasma gondii"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "incubated for 1 h 30 min at 95 °C in denaturation buffer (200 mM SDS, 200 mM NaCl, 50 mM Tris in water, pH 9)",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Gels were then expanded overnight in successive baths of water",
+  "summary": "Toxoplasma gondii tachyzoites (intracellular in HFF and extracellular) were expanded by U-ExM to localize the HA-tagged intraconoidal microtubule-associated proteins ICMAP1, ICMAP2 and the two ICMAP3 isoforms relative to tubulin, combined with cryo-ET and FIB-SEM. ICMAP2 depletion dissociates the intraconoidal microtubules and disperses microtubule-associated vesicles and rhoptries, while ICMAP3 isoforms control ICMT length and docking of the two rhoptries at the apical vesicle. The ICMTs thus scaffold the discharge of multiple rhoptries.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-acetylated tubulin antibody",
+    "target": "acetylated tubulin",
+    "species": null,
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-α- and β-tubulin antibodies",
+    "target": "α- and β-tubulin",
+    "species": null,
+    "target_canonical": "α- and β-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1083/jcb.202307147",
+  "doi_url": "https://doi.org/10.1083/jcb.202307147",
+  "first_author": "Hoque",
+  "pub_year": 2024,
+  "pub_date": "2024-01-10",
+  "title": "The Cby3/ciBAR1 complex positions the annulus along the sperm flagellum during spermiogenesis",
+  "authors": [
+   "Mohammed Hoque",
+   "Feng-Qian Li",
+   "William David Weber",
+   "Jun Jie Chen",
+   "Eunice N. Kim",
+   "Pao-Lin Kuo",
+   "Pablo E. Visconti",
+   "Ken-Ichi Takemaru"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": "3.67-fold",
+  "imaging_modalities": [
+   "SIM",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "incubated in denaturation buffer (200 mM SDS, 200 mM NaCl, and 50 mM Tris in water, pH 6.8) in 1.5-ml tubes for 10 min at 65°C and then for 90 min at 95°C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Testis sections were isotropically expanded 3.67-fold in each dimension",
+  "summary": "Mouse testis cryosections were expanded 3.67-fold by U-ExM and imaged by SIM (with MSSR processing) to localize Cby3, ciBAR1, CEP83 and SEPT4 at the sperm flagellar base and annulus. Cby3 and ciBAR1 colocalize in a ninefold symmetric pattern near the distal appendages, close to the curved membranes of the flagellar pocket and proximal to the SEPT4 annulus ring. Knockout of Cby3 or ciBAR1 causes the annulus to overshoot the midpiece/principal piece junction, giving male fertility defects.",
+  "antibodies_and_dyes": [
+   {
+    "name": "Cby3 antibody",
+    "target": "Cby3",
+    "species": null,
+    "target_canonical": "Cby3",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "ciBAR1 antibody",
+    "target": "ciBAR1",
+    "species": null,
+    "target_canonical": "ciBAR1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "SEPT4 antibody",
+    "target": "SEPT4",
+    "species": null,
+    "target_canonical": "SEPT4",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "CEP83 antibody",
+    "target": "CEP83",
+    "species": null,
+    "target_canonical": "CEP83",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "0.05%",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-024-44958-0",
+  "doi_url": "https://doi.org/10.1038/s41467-024-44958-0",
+  "first_author": "Murigneux",
+  "pub_year": 2024,
+  "pub_date": "2024-01-20",
+  "title": "Proteomic analysis of SARS-CoV-2 particles unveils a key role of G3BP proteins in viral assembly",
+  "authors": [
+   "Emilie Murigneux",
+   "Laurent Softic",
+   "Corentin Aubé",
+   "Carmen Grandi",
+   "Delphine Judith",
+   "Johanna Bruce",
+   "Morgane Le Gall",
+   "François Guillonneau",
+   "Alain Schmitt",
+   "Vincent Parissi",
+   "Clarisse Berlioz-Torrent",
+   "Laurent Meertens",
+   "Maike M. K. Hansen",
+   "Sarah Gallois-Montbrun"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "human",
+   "sars-cov-2"
+  ],
+  "organism_canonical": [
+   "Homo sapiens",
+   "Severe acute respiratory syndrome coronavirus 2"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "incubated overnight at RT in a digestion buffer containing Proteinase K (8 U/ml)",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "expanded three times in mQH 2 O, each time for 20 min",
+  "summary": "SARS-CoV-2-infected A549-ACE2 cells were immunostained, anchored with Acryloyl-X SE, gelled, digested with proteinase K and expanded for spinning disk confocal imaging. Expansion microscopy resolved doughnut-shaped nucleocapsid (N) structures in which G3BP1, spike and the ERGIC marker ERGIC3 accumulate, while dsRNA lies nearby but rarely colocalizes. The paper is primarily a proteomic study of virions showing that G3BP1/2 are incorporated into virions and favor virion production.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-N",
+    "target": "SARS-CoV-2 nucleocapsid (N)",
+    "species": null,
+    "target_canonical": "SARS-CoV-2 nucleocapsid",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-G3BP1",
+    "target": "G3BP1",
+    "species": null,
+    "target_canonical": "G3BP1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-S",
+    "target": "SARS-CoV-2 spike (S)",
+    "species": null,
+    "target_canonical": "SARS-CoV-2 spike",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-ERGIC3",
+    "target": "ERGIC3",
+    "species": null,
+    "target_canonical": "ERGIC3",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-dsRNA",
+    "target": "dsRNA",
+    "species": null,
+    "target_canonical": "dsRNA",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1016/j.neuron.2023.12.014",
+  "doi_url": "https://doi.org/10.1016/j.neuron.2023.12.014",
+  "first_author": "Sanfilippo",
+  "pub_year": 2024,
+  "pub_date": "2024-01-22",
+  "title": "Mapping of multiple neurotransmitter receptor subtypes and distinct protein complexes to the connectome",
+  "authors": [
+   "Piero Sanfilippo",
+   "Alexander J. Kim",
+   "Anuradha Bhukel",
+   "Juyoun Yoo",
+   "Pegah S. Mirshahidi",
+   "Vijaya Pandey",
+   "Harry Bevir",
+   "Ashley Yuen",
+   "Parmis S. Mirshahidi",
+   "Peiyi Guo",
+   "Hong-Sheng Li",
+   "James A. Wohlschlegel",
+   "Yoshinori Aso",
+   "S. Lawrence Zipursky"
+  ],
+  "article_type": "research",
+  "acronym": "proExM",
+  "organism": [
+   "drosophila melanogaster"
+  ],
+  "organism_canonical": [
+   "Drosophila melanogaster"
+  ],
+  "expansion_factor": "~4.65x",
+  "imaging_modalities": [
+   "Light-sheet",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "Gels were incubated with proteinase K (NEB, Cat# P8107S) diluted 1:100 (v/v) in proK digestion buffer with shaking overnight at room temperature",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "All samples were processed using a protein retention ExM protocol with minor modifications",
+  "summary": "Adult and developing Drosophila melanogaster brains carrying epitope-tagged endogenous neurotransmitter receptor subunits were immunostained, expanded ~4.65x with a protein-retention ExM protocol (AcX anchoring, proteinase K digestion) and imaged by lattice light-sheet (ExLLSM) or commercial light-sheet microscopy (ExLSM). Tagged receptor subunits localized adjacent to presynaptic Brp, and ExLSM showed GluClα and the transmembrane protein Mmd together at synapses between Mi9 axon terminals and the distal domain of T4 dendrites.",
+  "antibodies_and_dyes": [
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "D9542",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "nc82",
+    "target": "Brp",
+    "species": null,
+    "target_canonical": "Brp",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-Mmd",
+    "target": "Mmd",
+    "species": "rabbit",
+    "target_canonical": "Mmd",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Fab goat anti-rabbit IgG Fc SeTau647",
+    "target": "rabbit IgG Fc",
+    "species": "goat",
+    "target_canonical": "rabbit IgG Fc",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch",
+    "catalog_number": "111-007-008",
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": "AB_2632459"
+   }
+  ]
+ },
+ {
+  "doi": "10.1016/j.heliyon.2024.e26393",
+  "doi_url": "https://doi.org/10.1016/j.heliyon.2024.e26393",
+  "first_author": "Dubey",
+  "pub_year": 2024,
+  "pub_date": "2024-02-17",
+  "title": "Disrupted nuclear import of cell cycle proteins in Huntington's/PolyQ disease causes neurodevelopment defects in cellular and Drosophila model",
+  "authors": [
+   "Sandeep Kumar Dubey",
+   "Thomas E. Lloyd",
+   "Madhu G. Tapadia"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "drosophila"
+  ],
+  "organism_canonical": [
+   "Drosophila"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "submerged in the Digestion Buffer with fresh Proteinase K (1:100) for 12 h",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Brains were processed for Expansion Microscopy after immunostaining",
+  "summary": "Immunostained Drosophila larval brains were expanded with an AcX-anchoring, proteinase K-digestion expansion microscopy protocol and imaged by confocal microscopy to examine nuclear pore complexes (MAB414, Nup214) in neurons expressing PolyQ repeats. Nucleoporin localization was disrupted and reduced in PolyQ-expressing neurons, consistent with the paper's finding that mHtt/PolyQ aggregates impair nuclear import of the cell cycle proteins Cyclin E, E2F and PCNA. Expansion microscopy is one supporting method (Fig. 4D); no expansion factor or resolution is reported.",
+  "antibodies_and_dyes": [
+   {
+    "name": "Anti-NPC antibody [Mab414]",
+    "target": "FG-nucleoporins",
+    "species": null,
+    "target_canonical": "FG-nucleoporins",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-Nup214",
+    "target": "Nup214",
+    "species": "guinea pig",
+    "target_canonical": "Nup214",
+    "label_category": null,
+    "manufacturer": "Prof. Christos Samakovlis, Stockholm",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Molecular Probe",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1 mg/mL",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.7554/eLife.94694",
+  "doi_url": "https://doi.org/10.7554/eLife.94694",
+  "first_author": "Grzonka",
+  "pub_year": 2024,
+  "pub_date": "2024-02-26",
+  "title": "Mouse SAS-6 is required for centriole formation in embryos and integrity in embryonic stem cells",
+  "authors": [
+   "Marta Grzonka",
+   "Hisham Bazzi"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "denaturation buffer 200 mM sodium dodecyl sulfate (SDS; AppliChem), 200 mM NaCl and 50 mM Tris in H 2 O (pH 9) for 1.5 hr at 95 °C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Sample expansion was performed as described in Gambarotto et al., 2019",
+  "summary": "U-ExM was applied to methanol-fixed mouse embryonic stem cells and cryo-sections of mouse embryos to visualize centrioles with tubulin and centriolar protein immunostaining. Sass6-mutant embryos had only rare single centrioles (Sass6 em4/em4) or none (Sass6 em5/em5), whereas Sass6-deficient mESCs still formed centrioles that were often structurally abnormal, with reduced STIL, CEP135 and CEP164 localization, while POC5 still lined the abnormal centrioles and centriolar threads. The SAS-6-independent centriole formation in mESCs depended on PLK4 activity.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-Ac-TUB",
+    "target": "acetylated tubulin",
+    "species": null,
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "T6793",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:500)",
+    "rrid": null
+   },
+   {
+    "name": "anti-α-TUB",
+    "target": "α-tubulin",
+    "species": null,
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "T6074",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:500)",
+    "rrid": null
+   },
+   {
+    "name": "anti-β-TUB",
+    "target": "β-tubulin",
+    "species": null,
+    "target_canonical": "β-tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "T8328",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:200)",
+    "rrid": null
+   },
+   {
+    "name": "anti-CEP97",
+    "target": "CEP97",
+    "species": null,
+    "target_canonical": "CEP97",
+    "label_category": null,
+    "manufacturer": "Proteintech",
+    "catalog_number": "22050–1-AP",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:50)",
+    "rrid": null
+   },
+   {
+    "name": "anti-CEP135",
+    "target": "CEP135",
+    "species": null,
+    "target_canonical": "CEP135",
+    "label_category": null,
+    "manufacturer": "Proteintech",
+    "catalog_number": "24428–1-AP",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:200)",
+    "rrid": null
+   },
+   {
+    "name": "anti-CEP164",
+    "target": "CEP164",
+    "species": null,
+    "target_canonical": "CEP164",
+    "label_category": null,
+    "manufacturer": "Proteintech",
+    "catalog_number": "22227–1-AP",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:500)",
+    "rrid": null
+   },
+   {
+    "name": "anti-CP110",
+    "target": "CP110",
+    "species": null,
+    "target_canonical": "CP110",
+    "label_category": null,
+    "manufacturer": "Proteintech",
+    "catalog_number": "12780–1-AP",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:250)",
+    "rrid": null
+   },
+   {
+    "name": "anti-POC5",
+    "target": "POC5",
+    "species": null,
+    "target_canonical": "POC5",
+    "label_category": null,
+    "manufacturer": "Bethyl Laboratories",
+    "catalog_number": "A303-341A",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:250)",
+    "rrid": null
+   },
+   {
+    "name": "anti-STIL",
+    "target": "STIL",
+    "species": null,
+    "target_canonical": "STIL",
+    "label_category": null,
+    "manufacturer": "Bethyl Laboratories",
+    "catalog_number": "A302-441A",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM (1:200)",
+    "rrid": null
+   },
+   {
+    "name": "anti-GFP",
+    "target": "GFP",
+    "species": null,
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488, 568, or 647 conjugates",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Life Technologies",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "U-ExM 1:400",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.26508/lsa.202402668",
+  "doi_url": "https://doi.org/10.26508/lsa.202402668",
+  "first_author": "Grossmann",
+  "pub_year": 2024,
+  "pub_date": "2024-03-15",
+  "title": "CRL4DCAF1ubiquitin ligase regulates PLK4 protein levels to prevent premature centriole duplication",
+  "authors": [
+   "Josina Grossmann",
+   "Anne-Sophie Kratz",
+   "Alina Kordonsky",
+   "Gali Prag",
+   "Ingrid Hoffmann"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "Gels were transferred to 1.5-ml microcentrifuge tubes filled with denaturation buffer and incubated for 90 min at 95°C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Expansion microscopy was performed according to the previously published protocol by Gambarotto et al (2019)",
+  "summary": "This study identifies the CRL4 DCAF1 E3 ubiquitin ligase as a regulator of PLK4 protein levels in the G2 phase, acting independently of SCF β-TrCP. U-ExM of G2-arrested HeLa tet-on shDCAF1 cells stained for acetylated tubulin was used to image centrioles and quantify centriole disengagement, showing that DCAF1 knockdown causes premature centriole disengagement in G2.",
+  "antibodies_and_dyes": [
+   {
+    "name": "α-acetylated tubulin",
+    "target": "acetylated tubulin",
+    "species": null,
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "T7451",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.7554/eLife.89958",
+  "doi_url": "https://doi.org/10.7554/eLife.89958",
+  "first_author": "Laporte",
+  "pub_year": 2024,
+  "pub_date": "2024-03-25",
+  "title": "A stable microtubule bundle formed through an orchestrated multistep process controls quiescence exit",
+  "authors": [
+   "Damien Laporte",
+   "Aurelie Massoni-Laporte",
+   "Charles Lefranc",
+   "Jim Dompierre",
+   "David Mauboules",
+   "Emmanuel T Nsamba",
+   "Anne Royou",
+   "Lihi Gal",
+   "Maya Schuldiner",
+   "Mohan L Gupta",
+   "Isabelle Sagot"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "saccharomyces cerevisiae"
+  ],
+  "organism_canonical": [
+   "Saccharomyces cerevisiae"
+  ],
+  "expansion_factor": "between 4× and 4.2×",
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "Fresh proteinase K at 8 units/ml was then added and samples incubated at 37°C for 30 min",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "gels were removed and placed in 10 ml Petri dishes filled with ddH 2 O for expansion",
+  "summary": "Study of the multistep, Aurora B-dependent assembly and kinesin-8-dependent disassembly of the stable quiescent-cell nuclear microtubule (Q-nMT) bundle in Saccharomyces cerevisiae. Expansion microscopy (glutaraldehyde anchoring, sodium acrylate/acrylamide gel, proteinase K digestion, gels expanded between 4× and 4.2×) was applied to pre-labelled spheroplasts of 4-day-old cells as a supporting method, showing Tub3-3GFP embedded in the bundle and Dad2-GFP localisation relative to α-tubulin.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-GFP",
+    "target": "GFP",
+    "species": "mouse",
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "Roche",
+    "catalog_number": "11814460001",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:50",
+    "rrid": null
+   },
+   {
+    "name": "anti-α-tubulin YOL1/34",
+    "target": "α-tubulin",
+    "species": "rat",
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": "Ab6161",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "goat anti-mouse Alexa Fluor 488",
+    "target": "mouse IgG",
+    "species": "goat",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A11029",
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "donkey anti-rat Alexa Fluor555",
+    "target": "rat IgG",
+    "species": "donkey",
+    "target_canonical": "rat IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A21434",
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": "1 μg/mL",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1128/mbio.02850-23",
+  "doi_url": "https://doi.org/10.1128/mbio.02850-23",
+  "first_author": "Gurung",
+  "pub_year": 2024,
+  "pub_date": "2024-05-08",
+  "title": "PfCAP-H is essential for assembly of condensin I complex and karyokinesis during asexual proliferation of Plasmodium falciparum",
+  "authors": [
+   "Pratima Gurung",
+   "James P. McGee",
+   "Jeffrey D. Dvorin"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "plasmodium falciparum"
+  ],
+  "organism_canonical": [
+   "Plasmodium falciparum"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "The detached gel was then incubated with 1.5 mL denaturation buffer in a microcentrifuge tube for 90 mins at 95°C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Ultrastructure Expansion Microscopy",
+  "summary": "Asexual blood-stage Plasmodium falciparum parasites carrying an inducible PfCAP-H knockout were expanded by U-ExM and imaged by Airyscan with NHS-ester, SYTOX and antibodies to tagged PfCAP-H, PfCAP-G, tubulin, centrin and PfGAP45. PfCAP-H localizes to mitotic nuclei with peak signal at the metaphase plate and is required for PfCAP-G localization to mitotic chromosomes. Without PfCAP-H, spindles form and centrosomes duplicate but stay clustered over an unsegmented nuclear mass, so karyokinesis fails while cytokinesis proceeds.",
+  "antibodies_and_dyes": [
+   {
+    "name": "mouse anti-V5 (clone SV5-Pk2)",
+    "target": "V5 tag (smV5-tagged PfCAP-H)",
+    "species": "mouse",
+    "target_canonical": "V5 tag",
+    "label_category": null,
+    "manufacturer": "Bio-Rad",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "rat anti-hemagglutinin (HA, clone 3F10)",
+    "target": "HA tag (smHA-tagged PfCAP-G)",
+    "species": "rat",
+    "target_canonical": "HA tag",
+    "label_category": null,
+    "manufacturer": "Sigma",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "mouse anti-tubulin (clone B-5-1-2)",
+    "target": "tubulin",
+    "species": "mouse",
+    "target_canonical": "tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "mouse anti-Centrin (CrCen clone 20H5)",
+    "target": "centrin",
+    "species": "mouse",
+    "target_canonical": "centrin",
+    "label_category": null,
+    "manufacturer": "EMD Millipore",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "rabbit anti-PfGAP45",
+    "target": "PfGAP45",
+    "species": "rabbit",
+    "target_canonical": "PfGAP45",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:2500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 405 NHS-Ester",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "Thermo Fisher",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250",
+    "rrid": null
+   },
+   {
+    "name": "SYTOX Deep Red Nucleic Acid Stain",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Thermo Fisher",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1093/braincomms/fcae095",
+  "doi_url": "https://doi.org/10.1093/braincomms/fcae095",
+  "first_author": "Klein",
+  "pub_year": 2024,
+  "pub_date": "2024-04-03",
+  "title": "Small fibre neuropathy in Fabry disease: a human-derived neuronal in vitro disease model and pilot data",
+  "authors": [
+   "Thomas Klein",
+   "Julia Grüner",
+   "Maximilian Breyer",
+   "Jan Schlegel",
+   "Nicole Michelle Schottmann",
+   "Lukas Hofmann",
+   "Kevin Gauss",
+   "Rebecca Mease",
+   "Christoph Erbacher",
+   "Laura Finke",
+   "Alexandra Klein",
+   "Katharina Klug",
+   "Franziska Karl-Schöller",
+   "Bettina Vignolo",
+   "Sebastian Reinhard",
+   "Tamara Schneider",
+   "Katharina Günther",
+   "Julian Fink",
+   "Jan Dudek",
+   "Christoph Maack",
+   "Eva Klopocki",
+   "Jürgen Seibel",
+   "Frank Edenhofer",
+   "Erhard Wischmeyer",
+   "Markus Sauer",
+   "Nurcan Üçeyler"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": null,
+  "expansion_strategy_raw": null,
+  "summary": "Patient-derived human iPSCs and iPSC-derived sensory neurons from Fabry disease patients, a healthy control and an isogenic GLA-edited line were examined, with expansion microscopy performed following published protocols to localize globotriaosylceramide (Gb3) relative to LAMP1-labelled lysosomes. Expanded Fabry iPSCs and sensory neurons showed intra-lysosomal Gb3 accumulations that were absent in control cells. The study further reports altered sodium channel inactivation, heat-induced calcium increases, thinner neurites and mitochondrial changes in Fabry neurons.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-LAMP1 antibody",
+    "target": "LAMP1",
+    "species": null,
+    "target_canonical": "LAMP1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Nuclear orange (NucO)",
+    "target": "nuclei",
+    "species": null,
+    "target_canonical": "nuclei",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41380-024-02559-9",
+  "doi_url": "https://doi.org/10.1038/s41380-024-02559-9",
+  "first_author": "Delling",
+  "pub_year": 2024,
+  "pub_date": "2024-04-22",
+  "title": "Combined expansion and STED microscopy reveals altered fingerprints of postsynaptic nanostructure across brain regions in ASD-related SHANK3-deficiency",
+  "authors": [
+   "Jan Philipp Delling",
+   "Helen Friedericke Bauer",
+   "Susanne Gerlach-Arbeiter",
+   "Michael Schön",
+   "Christian Jacob",
+   "Jan Wagner",
+   "Maria Teresa Pedro",
+   "Bernd Knöll",
+   "Tobias M. Boeckers"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "mouse",
+   "human"
+  ],
+  "organism_canonical": [
+   "Mus musculus",
+   "Homo sapiens"
+  ],
+  "expansion_factor": "approximately tenfold",
+  "imaging_modalities": [
+   "Confocal",
+   "STED"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "All gels were then incubated in an Eppendorf tube filled with 1.0 mL of fresh denaturation buffer for 4 h at 80 °C in a Thermo-Block.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "single-step ten-fold ExM protocol",
+  "summary": "Archival mouse brain slices (wild type and ex11|SH3 SHANK3-knockout) and human temporal-pole tissue were expanded with a single-step tenfold ExM protocol using Acryloyl X-SE anchoring, SDS heat denaturation and post-denaturation immunolabeling, and imaged by confocal and STED microscopy (ExM-STED). Postsynaptic DLG4 scaffold shapes formed brain-region- and genotype-specific profiles, with SHANK3-deficient mice showing more small, spherical scaffolds in sensory cortex. ExM-STED showed altered size, density, spacing and colocalization of HOMER1, DLG4 and BSN subsynaptic particles in the knockout.",
+  "antibodies_and_dyes": [
+   {
+    "name": "NHS ester BODIPY-FL",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "ThermoFisher",
+    "catalog_number": "D2184",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "20 μM",
+    "rrid": null
+   },
+   {
+    "name": "NHS ester Atto647N",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "Sigma",
+    "catalog_number": "18373",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "20 μM",
+    "rrid": null
+   },
+   {
+    "name": "DLG4 antibody",
+    "target": "DLG4",
+    "species": null,
+    "target_canonical": "DLG4",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "HOMER1 antibody",
+    "target": "HOMER1",
+    "species": null,
+    "target_canonical": "Homer1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "BSN antibody",
+    "target": "BSN",
+    "species": null,
+    "target_canonical": "BSN",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "SHANK3 antibody",
+    "target": "SHANK3",
+    "species": null,
+    "target_canonical": "Shank3",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Abberior STAR ORANGE",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Abberior",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Abberior STAR RED",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Abberior",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41589-024-01603-7",
+  "doi_url": "https://doi.org/10.1038/s41589-024-01603-7",
+  "first_author": "Kim",
+  "pub_year": 2024,
+  "pub_date": "2024-04-24",
+  "title": "Molecular recording of calcium signals via calcium-dependent proximity labeling",
+  "authors": [
+   "J. Wren Kim",
+   "Adeline J. H. Yong",
+   "Erin E. Aisenberg",
+   "Joseph H. Lobel",
+   "Wei Wang",
+   "Ted M. Dawson",
+   "Valina L. Dawson",
+   "Ruixuan Gao",
+   "Yuh Nung Jan",
+   "Helen S. Bateup",
+   "Nicholas T. Ingolia"
+  ],
+  "article_type": "research",
+  "acronym": "proExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": "~4.5×",
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "immersed in Proteinase K digestion solution (0.5 % (w/v) Triton X-100, 1 mM EDTA, 50 mM Tris pH 8, 1 M NaCl, 8 U/mL Proteinase K (NEB)) and incubated overnight at RT",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "expanded the cells by ~4.5× using the protein retention ExM (proExM) method",
+  "summary": "The paper presents Cal-ID, a calcium-dependent biotin ligase for proximity labeling of calcium signaling microdomains, used in HEK293T cells, mouse primary neurons and mouse brain. HEK293T cells expressing ER membrane-targeted Cal-ID-ERM were labeled after serum replenishment, stained, and expanded ~4.5× with proExM (AcX anchoring, proteinase K digestion). Expanded cells showed biotinylation hotspots of ER calcium release overlapping or adjacent to V5-tagged Cal-ID-ERM and around clusters of IP3 receptors.",
+  "antibodies_and_dyes": [
+   {
+    "name": "streptavidin",
+    "target": "biotinylated proteins",
+    "species": null,
+    "target_canonical": "biotinylated proteins",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-V5",
+    "target": "V5 tag",
+    "species": null,
+    "target_canonical": "V5 tag",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-IP3 receptor",
+    "target": "IP3 receptor",
+    "species": null,
+    "target_canonical": "IP3 receptor",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-024-47244-1",
+  "doi_url": "https://doi.org/10.1038/s41467-024-47244-1",
+  "first_author": "Liu",
+  "pub_year": 2024,
+  "pub_date": "2024-04-25",
+  "title": "Numb positively regulates Hedgehog signaling at the ciliary pocket",
+  "authors": [
+   "Xiaoliang Liu",
+   "Patricia T. Yam",
+   "Sabrina Schlienger",
+   "Eva Cai",
+   "Jingyi Zhang",
+   "Wei-Ju Chen",
+   "Oscar Torres Gutierrez",
+   "Vanesa Jimenez Amilburu",
+   "Vasanth Ramamurthy",
+   "Alice Y. Ting",
+   "Tess C. Branon",
+   "Michel Cayouette",
+   "Risako Gen",
+   "Tessa Marks",
+   "Jennifer H. Kong",
+   "Frédéric Charron",
+   "Xuecai Ge"
+  ],
+  "article_type": "research",
+  "acronym": "proExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "The gel was then digested with proteinase K (NEB, cat. no. P8107S) at a final concentration of 8 U/ml in digestion buffer",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The gelation and proteinase digestion steps were similar to the proExM protocol by Tillberg et al.",
+  "summary": "NIH3T3 cells co-transfected with Numb-mCherry and EHD1-GFP were expanded with a modified proExM protocol (AcX anchoring, proteinase K digestion, secondary antibody staining after digestion) and imaged by Airyscan confocal microscopy. Numb overlapped with the ciliary pocket marker EHD1 at the lower part of the cilium flanking the axoneme, supporting Numb localization to the ciliary pocket. The wider study identifies Numb by TurboID ciliary proteomics as an endocytic adaptor that promotes Ptch1 exit from the cilium and positively regulates Hedgehog signaling.",
+  "antibodies_and_dyes": []
+ },
+ {
+  "doi": "10.1083/jcb.202311104",
+  "doi_url": "https://doi.org/10.1083/jcb.202311104",
+  "first_author": "Ruehle",
+  "pub_year": 2024,
+  "pub_date": "2024-05-14",
+  "title": "Poc1 bridges basal body inner junctions to promote triplet microtubule integrity and connections",
+  "authors": [
+   "Marisa D. Ruehle",
+   "Sam Li",
+   "David A. Agard",
+   "Chad G. Pearson"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "tetrahymena thermophila"
+  ],
+  "organism_canonical": [
+   "Tetrahymena thermophila"
+  ],
+  "expansion_factor": "2.5 to 3.75 fold",
+  "imaging_modalities": [
+   "Confocal",
+   "SIM",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "1.5 ml of denaturation buffer (200 mM SDS, 200 mM NaCl, 50 mM Tris in water, pH 9) was added. The tubes were incubated at 95°C for 1.5 h.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "the gels were expanded twice in 50 ml conical vials with double distilled water, then overnight in 50 ml of ddH 2 O",
+  "summary": "Tetrahymena thermophila cells were expanded by U-ExM and imaged by SIM (U-ExM-SIM) to localize GFP:Poc1 and Poc16:GFP within basal bodies and to score triplet microtubule defects with tubulin staining, alongside cryo-electron tomography of isolated basal bodies. Poc1 localizes to the triplet microtubule inner junctions, and poc1Δ basal bodies show malformation and fracture through the core region under elevated ciliary force. Expansion factors ranged from 2.5 to 3.75 fold, measured from basal body diameter.",
+  "antibodies_and_dyes": [
+   {
+    "name": "Anti-GFP",
+    "target": "GFP",
+    "species": "rabbit",
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "Torrey Pines Scientific",
+    "catalog_number": "TP401 071519",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100 for UExM",
+    "rrid": "RRID:AB_10013661"
+   },
+   {
+    "name": "12G10",
+    "target": "alpha-tubulin",
+    "species": "mouse",
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": "Developmental Studies Hybridoma Bank, University of Iowa",
+    "catalog_number": "12G10 anti-alpha-tubulin",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:100 for UExM",
+    "rrid": "RRID:AB_1157911"
+   },
+   {
+    "name": "6-11-B1",
+    "target": "acetylated tubulin",
+    "species": "mouse",
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": "EMD Millipore",
+    "catalog_number": "MABT868",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250 for UExM",
+    "rrid": "RRID:AB_2819178"
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-024-49002-9",
+  "doi_url": "https://doi.org/10.1038/s41467-024-49002-9",
+  "first_author": "Guan",
+  "pub_year": 2024,
+  "pub_date": "2024-06-01",
+  "title": "An axonemal intron splicing program sustains Plasmodium male development",
+  "authors": [
+   "Jiepeng Guan",
+   "Peijia Wu",
+   "Xiaoli Mo",
+   "Xiaolong Zhang",
+   "Wenqi Liang",
+   "Xiaoming Zhang",
+   "Lubin Jiang",
+   "Jian Li",
+   "Huiting Cui",
+   "Jing Yuan"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "plasmodium yoelii"
+  ],
+  "organism_canonical": [
+   "Plasmodium yoelii"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "The gels were denatured in 1.5 ml Eppendorf tubes with denaturation buffer at 95 °C for 30 min",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "incubated with ddH 2 O at room temperature for the second round of expansion",
+  "summary": "Plasmodium yoelii male gametocytes were expanded by U-ExM and stained post-expansion for α-tubulin to visualize axonemes at 8 min post-activation. In parasites lacking the male-specific RNA-binding protein RBPm1, axonemes lost their bundled organization compared with wild type. The study shows RBPm1 drives splicing of introns in a group of 26 axonemal genes required for axoneme assembly and male gametogenesis.",
+  "antibodies_and_dyes": [
+   {
+    "name": "mouse anti-α-Tubulin",
+    "target": "α-tubulin",
+    "species": "mouse",
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "T6199",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 555 goat anti-mouse IgG",
+    "target": "mouse IgG",
+    "species": "goat",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "A-21422",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1186/s12915-024-01928-8",
+  "doi_url": "https://doi.org/10.1186/s12915-024-01928-8",
+  "first_author": "Makki",
+  "pub_year": 2024,
+  "pub_date": "2024-06-03",
+  "title": "A hybrid TIM complex mediates protein import into hydrogenosomes of Trichomonas vaginalis",
+  "authors": [
+   "Abhijith Makki",
+   "Sami Kereïche",
+   "Tien Le",
+   "Jitka Kučerová",
+   "Petr Rada",
+   "Vojtěch Žárský",
+   "Ivan Hrdý",
+   "Jan Tachezy"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "trichomonas vaginalis"
+  ],
+  "organism_canonical": [
+   "Trichomonas vaginalis"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": null,
+  "expansion_strategy_raw": null,
+  "summary": "Expansion microscopy was adapted for Trichomonas vaginalis cells co-expressing epitope-tagged TvTim22 and Tim44, with NHS-ester ATTO 550 for overall cell structure, as one method in a study of the hydrogenosomal inner membrane translocase. TvTim22 appeared as a ring of discrete clusters on hydrogenosomal membranes, with Tim44 on the matrix side mainly at TvTim22 patches. The paper reports a hybrid TIM22-TIM23 complex mediating protein import into hydrogenosomes.",
+  "antibodies_and_dyes": [
+   {
+    "name": "mouse α-HA",
+    "target": "HA tag",
+    "species": "mouse",
+    "target_canonical": "HA tag",
+    "label_category": null,
+    "manufacturer": "ExBio",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "rabbit monoclonal α-V5",
+    "target": "V5 tag",
+    "species": "rabbit",
+    "target_canonical": "V5 tag",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 donkey α-mouse",
+    "target": "mouse IgG",
+    "species": "donkey",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 647 donkey α-rabbit",
+    "target": "rabbit IgG",
+    "species": "donkey",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "NHS-ester ATTO 550",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "ATTO-TEC",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": "1 μg/mL in PBS for 2 h",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1098/rsif.2023.0641",
+  "doi_url": "https://doi.org/10.1098/rsif.2023.0641",
+  "first_author": "Saldanha",
+  "pub_year": 2024,
+  "pub_date": "2024-06-05",
+  "title": "Vimentin supports cell polarization by enhancing centrosome function and microtubule acetylation",
+  "authors": [
+   "Renita Saldanha",
+   "Minh Tri Ho Thanh",
+   "Nikhila Krishnan",
+   "Heidi Hehnly",
+   "Alison Patteson"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "The gel punches were then digested with digestion buffer overnight (0.5% Triton-X, 0.03% EDTA, 1 M Tris–HCl, pH 8, 11.7% sodium chloride and 1 U ml −1 of proteinase K)",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "allowed to expand in water overnight at 4°C",
+  "summary": "Wild-type and vimentin-null mouse embryonic fibroblasts were expanded with a proteinase K-based expansion microscopy protocol (acrylamide/sodium acrylate gel, staining before gelation and again after digestion) and imaged by confocal microscopy for vimentin and centrin. Two distinct centrioles with nearby vimentin accumulation were resolved in wild-type cells but not in most vimentin-null cells. Together with non-expanded imaging, the paper concludes that vimentin supports centrosome structure, microtubule regrowth and acetylation, and centrosome repositioning during wound closure.",
+  "antibodies_and_dyes": [
+   {
+    "name": "rabbit anti-vimentin antibody",
+    "target": "vimentin",
+    "species": "rabbit",
+    "target_canonical": "vimentin",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "both",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "centrin mouse antibody",
+    "target": "centrin",
+    "species": "mouse",
+    "target_canonical": "centrin",
+    "label_category": null,
+    "manufacturer": "EMD Millipore",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "both",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "anti-rabbit Alexa Fluor 555",
+    "target": "rabbit IgG",
+    "species": null,
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "both",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "anti-mouse Alexa Fluor 488",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "both",
+    "dilution": "1:1000",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-024-49384-w",
+  "doi_url": "https://doi.org/10.1038/s41467-024-49384-w",
+  "first_author": "Chan",
+  "pub_year": 2024,
+  "pub_date": "2024-06-12",
+  "title": "Gel-assisted mass spectrometry imaging enables sub-micrometer spatial lipidomics",
+  "authors": [
+   "Yat Ho Chan",
+   "Koralege C. Pathmasiri",
+   "Dominick Pierre-Jacques",
+   "Maddison C. Hibbard",
+   "Nannan Tao",
+   "Joshua L. Fischer",
+   "Ethan Yang",
+   "Stephanie M. Cologna",
+   "Ruixuan Gao"
+  ],
+  "article_type": "research",
+  "acronym": "GAMSI",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": "~3-6-fold",
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "The gelled brain slices were homogenized in a trypsin (20233, Thermo Fisher) digestion buffer [0.025-0.25% (w/v) in 1x PBS] at 37 °C for 2-4 days",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "placed in an excess volume of 0.5x PBS for 20 min and then in purified water three times for 20 min each time until the samples were fully expanded",
+  "summary": "Mouse brain slices were anchored with Acryloyl-X, embedded in a sodium acrylate/acrylamide hydrogel, homogenized with trypsin without surfactants and expanded ~3-6-fold before MALDI mass spectrometry imaging (GAMSI). Expansion increased the spatial resolution of lipid MALDI-MSI in proportion to the expansion factor, reaching a sub-micrometer effective pixel size (~880 nm), without changes to the instrument hardware or analysis pipeline. Lipid imaging was followed on the same sample by protein imaging with photocleavable mass-tags for myelin basic protein and synapsin I.",
+  "antibodies_and_dyes": [
+   {
+    "name": "rabbit anti-calbindin",
+    "target": "calbindin",
+    "species": "rabbit",
+    "target_canonical": "calbindin",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher",
+    "catalog_number": "PA1-931",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "rabbit anti-NF-200",
+    "target": "NF-200",
+    "species": "rabbit",
+    "target_canonical": "NF-200",
+    "label_category": null,
+    "manufacturer": "Millipore Sigma",
+    "catalog_number": "N4142-.2 ML",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:100",
+    "rrid": null
+   },
+   {
+    "name": "goat Alexa Fluor 568-conjugated anti-rabbit antibody",
+    "target": "rabbit IgG",
+    "species": "goat",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Thermo Fisher",
+    "catalog_number": "A11011",
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "PC-MT myelin basic protein (MBP)",
+    "target": "myelin basic protein",
+    "species": null,
+    "target_canonical": "myelin basic protein",
+    "label_category": null,
+    "manufacturer": "AmberGen, Inc.",
+    "catalog_number": "AP1001200",
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "2.5 μg/mL",
+    "rrid": null
+   },
+   {
+    "name": "PC-MT Synapsin I (SYN-I)",
+    "target": "Synapsin I",
+    "species": null,
+    "target_canonical": "Synapsin I",
+    "label_category": null,
+    "manufacturer": "AmberGen, Inc.",
+    "catalog_number": "AP1001204",
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "2.5 μg/mL",
+    "rrid": null
+   },
+   {
+    "name": "HCS LipidTOX Red Phospholipidosis Detection Reagent",
+    "target": "phospholipids",
+    "species": null,
+    "target_canonical": "phospholipids",
+    "label_category": "Membrane / lipid",
+    "manufacturer": "Thermo Fisher",
+    "catalog_number": "H34351",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "100 ng/mL",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-024-50041-5",
+  "doi_url": "https://doi.org/10.1038/s41467-024-50041-5",
+  "first_author": "Ben-Hur",
+  "pub_year": 2024,
+  "pub_date": "2024-07-08",
+  "title": "Egg multivesicular bodies elicit an LC3-associated phagocytosis-like pathway to degrade paternal mitochondria after fertilization",
+  "authors": [
+   "Sharon Ben-Hur",
+   "Shoshana Sernik",
+   "Sara Afar",
+   "Alina Kolpakova",
+   "Yoav Politi",
+   "Liron Gal",
+   "Anat Florentin",
+   "Ofra Golani",
+   "Ehud Sivan",
+   "Nili Dezorella",
+   "David Morgenstern",
+   "Shmuel Pietrokovski",
+   "Eyal Schejter",
+   "Keren Yacobi-Sharon",
+   "Eli Arama"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "drosophila melanogaster"
+  ],
+  "organism_canonical": [
+   "Drosophila melanogaster"
+  ],
+  "expansion_factor": "approximately four times",
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "digested in 8 U/ml proteinase K solution in digestion buffer (40 mM Tris, pH 8, 1 mM EDTA, 0.5% Triton, 0.8 M guanidine HCl) for 1 h at 37 °C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "placed in double distilled water for expansion",
+  "summary": "Drosophila early fertilized eggs were immunostained, anchored with MA-NHS, gelled, digested with proteinase K and expanded approximately four times to image the sperm flagellum after fertilization. Expansion microscopy showed Rubicon-positive flagellum vesicular sheaths enwrapping the paternal mitochondrial derivative and sperm plasma membrane, with the axoneme confined in a separate narrow vesicular tube. The study concludes that egg multivesicular bodies trigger an LC3-associated phagocytosis-like pathway that eliminates paternal mitochondria.",
+  "antibodies_and_dyes": [
+   {
+    "name": "biotin Anti-GFP antibody",
+    "target": "GFP",
+    "species": null,
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": "ab6658",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:100 (antibody concentrations doubled for expansion microscopy)",
+    "rrid": null
+   },
+   {
+    "name": "Anti-RFP",
+    "target": "RFP",
+    "species": null,
+    "target_canonical": "RFP",
+    "label_category": null,
+    "manufacturer": "ROCKLAND",
+    "catalog_number": "600-401-379",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:100 (antibody concentrations doubled for expansion microscopy)",
+    "rrid": null
+   },
+   {
+    "name": "anti-pan polyglycylated Tubulin antibody, clone AXO 49",
+    "target": "polyglycylated tubulin",
+    "species": null,
+    "target_canonical": "polyglycylated tubulin",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "MABS276",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:5000 (antibody concentrations doubled for expansion microscopy)",
+    "rrid": null
+   },
+   {
+    "name": "Anti-Mouse-IgG-Atto-647N",
+    "target": "mouse IgG",
+    "species": null,
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Sigma-Aldrich",
+    "catalog_number": "50185",
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:10",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s44319-024-00209-3",
+  "doi_url": "https://doi.org/10.1038/s44319-024-00209-3",
+  "first_author": "Read",
+  "pub_year": 2024,
+  "pub_date": "2024-07-18",
+  "title": "The actin binding protein profilin 1 localizes inside mitochondria and is critical for their function",
+  "authors": [
+   "Tracy-Ann Read",
+   "Bruno A Cisterna",
+   "Kristen Skruber",
+   "Samah Ahmadieh",
+   "Tatiana M Liu",
+   "Josefine A Vitriol",
+   "Yang Shi",
+   "Joseph B Black",
+   "Mitchell T Butler",
+   "Halli L Lindamood",
+   "Austin EYT Lefebvre",
+   "Alena Cherezova",
+   "Daria V Ilatovskaya",
+   "James E Bear",
+   "Neal L Weintraub",
+   "Eric A Vitriol"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "incubated for 3 h at RT in Proteinase K digestion buffer",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Sample preparation for 4X expansion microscopy was performed using methods and reagents previously published",
+  "summary": "PFN1 knockout CAD cells expressing GFP-PFN1 and the mitochondrial marker 4xmts-mScarlet were processed with a proteinase K-based expansion microscopy protocol and imaged by confocal microscopy. GFP-PFN1 was found inside closed 4xmts-mScarlet-labelled boundaries, supporting a localization of profilin 1 inside mitochondria. Expansion microscopy is one supporting experiment in a study showing that PFN1 loss causes mitochondrial dysfunction and upregulated mitophagy.",
+  "antibodies_and_dyes": []
+ },
+ {
+  "doi": "10.1038/s41556-024-01485-w",
+  "doi_url": "https://doi.org/10.1038/s41556-024-01485-w",
+  "first_author": "Helsen",
+  "pub_year": 2024,
+  "pub_date": "2024-08-08",
+  "title": "Spindle architecture constrains karyotype evolution",
+  "authors": [
+   "Jana Helsen",
+   "Md Hashim Reza",
+   "Ricardo Carvalho",
+   "Gavin Sherlock",
+   "Gautam Dey"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "saccharomyces cerevisiae"
+  ],
+  "organism_canonical": [
+   "Saccharomyces cerevisiae"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "the gel was transferred to denaturation buffer (50 mM Tris, pH 9.0, 200 mM NaCl and 200 mM SDS, pH 9.0) and incubated at 95 °C for 1.5 h",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Following denaturation, the gel was expanded with three subsequent washes with water",
+  "summary": "Budding yeast strains with successively fused chromosomes were used to test how the mitotic machinery responds to karyotype changes; U-ExM with NHS-ester pan-labelling and tubulin immunostaining was performed on fixed, Zymolyase-treated yeast cells as one of several methods. Cells with fewer than five centromeres lack enough kinetochore-microtubule attachments to counter outward spindle forces, triggering the spindle assembly checkpoint and prolonging metaphase.",
+  "antibodies_and_dyes": [
+   {
+    "name": "DyLight 594 NHS ester",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "46412",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "YL1/2 anti-α-tubulin",
+    "target": "α-tubulin",
+    "species": "rat",
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:25",
+    "rrid": null
+   },
+   {
+    "name": "goat anti-mouse-IgG coupled to Alexa Fluor 488",
+    "target": "mouse IgG",
+    "species": "goat",
+    "target_canonical": "mouse IgG",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": "A11029",
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41556-024-01480-1",
+  "doi_url": "https://doi.org/10.1038/s41556-024-01480-1",
+  "first_author": "Kim",
+  "pub_year": 2024,
+  "pub_date": "2024-08-08",
+  "title": "TorsinA is essential for neuronal nuclear pore complex localization and maturation",
+  "authors": [
+   "Sumin Kim",
+   "Sébastien Phan",
+   "Hung Tri Tran",
+   "Thomas R. Shaw",
+   "Sarah H. Shahmoradian",
+   "Mark H. Ellisman",
+   "Sarah L. Veatch",
+   "Sami J. Barmada",
+   "Samuel S. Pappas",
+   "William T. Dauer"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": "Approximately 4x",
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "digested with proteinase-K as in the U-ExM protocol",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Approximately 4x expansion was estimated based on the width of the expanded gel",
+  "summary": "DIV10 wild-type and torsinA-knockout mouse primary cortical neurons were immunostained for Nup210 and Lamin A/C, anchored with MA-NHS, embedded in a U-ExM gelling solution, digested with proteinase K and expanded approximately 4x for confocal imaging. Expansion microscopy was one supporting method alongside SIM, dSTORM and electron microscopy in a study showing that torsinA is required for normal localization and timely maturation of nascent neuronal nuclear pore complexes, without affecting total NPC density.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-Nup210",
+    "target": "Nup210",
+    "species": null,
+    "target_canonical": "Nup210",
+    "label_category": null,
+    "manufacturer": "Bethyl Laboratories",
+    "catalog_number": "A301-795A",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-LaminA/C",
+    "target": "Lamin A/C",
+    "species": null,
+    "target_canonical": "lamin A/C",
+    "label_category": null,
+    "manufacturer": "Cell Signaling",
+    "catalog_number": "4777",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1371/journal.pbio.3002745",
+  "doi_url": "https://doi.org/10.1371/journal.pbio.3002745",
+  "first_author": "Ben Chaabene",
+  "pub_year": 2024,
+  "pub_date": "2024-08-13",
+  "title": "Toxoplasma gondii rhoptry discharge factor 3 is essential for invasion and microtubule-associated vesicle biogenesis",
+  "authors": [
+   "Rouaa Ben Chaabene",
+   "Matthew Martinez",
+   "Alessandro Bonavoglia",
+   "Bohumil Maco",
+   "Yi-Wei Chang",
+   "Gaëlle Lentini",
+   "Dominique Soldati-Favre"
+  ],
+  "article_type": "research",
+  "acronym": "cryo-ExM",
+  "organism": [
+   "toxoplasma gondii"
+  ],
+  "organism_canonical": [
+   "Toxoplasma gondii"
+  ],
+  "expansion_factor": "4",
+  "imaging_modalities": [
+   "Confocal",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "Gels were then denatured at 95°C during 1 h 30 with denaturation buffer (200 mM SDS; 200 mM NaCl; 50 mM Tris-Base, pH 9)",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "We then rehydrate the sample using ethanol mixed with water and proceed to the U-ExM protocol",
+  "summary": "Extracellular Toxoplasma gondii tachyzoites expressing RDF3-3Ty were cryofixed and expanded with the U-ExM protocol (cryo-expansion microscopy, expansion factor 4) to refine the localization of rhoptry discharge factor 3 (RDF3). In expanded parasites RDF3 appeared as punctate, dispersed signal at the rhoptry bulb, distinct from the luminal bulb protein ROP5, with no signal detected at the rhoptry tip. Together with cryo-electron tomography and functional assays, the study shows RDF3 is essential for rhoptry discharge and invasion and affects microtubule-associated vesicle morphology.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-ROP5",
+    "target": "ROP5",
+    "species": null,
+    "target_canonical": "ROP5",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1371/journal.pbio.3002791",
+  "doi_url": "https://doi.org/10.1371/journal.pbio.3002791",
+  "first_author": "Khelifa",
+  "pub_year": 2024,
+  "pub_date": "2024-09-10",
+  "title": "PP1 phosphatase controls both daughter cell formation and amylopectin levels in Toxoplasma gondii",
+  "authors": [
+   "Asma Sarah Khelifa",
+   "Maanasa Bhaskaran",
+   "Tom Boissavy",
+   "Thomas Mouveaux",
+   "Tatiana Araujo Silva",
+   "Cerina Chhuon",
+   "Marcia Attias",
+   "Ida Chiara Guerrera",
+   "Wanderley De Souza",
+   "David Dauvillee",
+   "Emmanuel Roger",
+   "Mathieu Gissot"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "toxoplasma gondii",
+   "human"
+  ],
+  "organism_canonical": [
+   "Toxoplasma gondii",
+   "Homo sapiens"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "Post-gelation, the gels were denatured at 95°C for 1.5 h.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The denatured gels were then expanded by incubating overnight in double-distilled H2O (ddH2O)",
+  "summary": "Toxoplasma gondii tachyzoites of an auxin-inducible TgPP1 knockdown strain, grown in human foreskin fibroblasts, were expanded by U-ExM (95°C denaturation) and stained post-gelation for IMC3, IMC17-myc, acetylated tubulin, Nuf2 and DNA. Expansion imaging supported defects in daughter-cell inner membrane complex formation and nuclear segregation, with more parasites in metaphase, after TgPP1 depletion. The study as a whole shows that TgPP1 regulates daughter cell formation and amylopectin levels through dephosphorylation of target proteins.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-TgIMC3",
+    "target": "TgIMC3",
+    "species": null,
+    "target_canonical": "TgIMC3",
+    "label_category": null,
+    "manufacturer": "provided by Prof. Gubbels, Boston College",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "acetylated α-tubulin",
+    "target": "acetylated α-tubulin",
+    "species": null,
+    "target_canonical": "acetylated α-tubulin",
+    "label_category": null,
+    "manufacturer": "Santa Cruz Biotechnology",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-Myc",
+    "target": "Myc tag",
+    "species": null,
+    "target_canonical": "myc tag",
+    "label_category": null,
+    "manufacturer": "abcam",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "anti-TgNuf2",
+    "target": "TgNuf2",
+    "species": null,
+    "target_canonical": "TgNuf2",
+    "label_category": null,
+    "manufacturer": "provided by Prof. Gubbels, Boston College",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.7554/eLife.96821",
+  "doi_url": "https://doi.org/10.7554/eLife.96821",
+  "first_author": "Kang",
+  "pub_year": 2024,
+  "pub_date": "2024-12-13",
+  "title": "Amoeboid cells undergo durotaxis with soft end polarized NMIIA",
+  "authors": [
+   "Chenlu Kang",
+   "Pengcheng Chen",
+   "Xin Yi",
+   "Dong Li",
+   "Yiping Hu",
+   "Yihong Yang",
+   "Huaqing Cai",
+   "Bo Li",
+   "Congying Wu"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "denatured in denaturation buffer (50 mM Tris-BASE, 200 mM NaCl, and 200 mM SDS, pH=9.0) for 20 min at 90 °C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "U-ExM procedure was performed as described by Gambarotto et al., 2021",
+  "summary": "This study shows that amoeboid cells (T cells, neutrophils, Dictyostelium) durotax on stiffness-gradient polyacrylamide gels under confinement, with non-muscle myosin IIA polarized towards the soft side. U-ExM was used as a supporting method on mouse CD4+ naïve T cells fixed on gradient gels and stained for the focal adhesion marker paxillin, which showed diffuse signal rather than plaque-like adhesions.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-Paxillin",
+    "target": "paxillin",
+    "species": null,
+    "target_canonical": "paxillin",
+    "label_category": null,
+    "manufacturer": "BD Biosciences",
+    "catalog_number": "AB_39952",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488-conjugated secondary antibody",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1371/journal.ppat.1012810",
+  "doi_url": "https://doi.org/10.1371/journal.ppat.1012810",
+  "first_author": "Bhaskaran",
+  "pub_year": 2024,
+  "pub_date": "2024-12-30",
+  "title": "Cascading expression of ApiAP2 transcription factors controls daughter cell assembly in Toxoplasma gondii",
+  "authors": [
+   "Maanasa Bhaskaran",
+   "Venkat Mudiyam",
+   "Thomas Mouveaux",
+   "Emmanuel Roger",
+   "Mathieu Gissot"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "toxoplasma gondii"
+  ],
+  "organism_canonical": [
+   "Toxoplasma gondii"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "The gels were then denatured at 95°C for 1.5 hours.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "gels were incubated in double-distilled H2O (ddH2O) overnight to allow for expansion",
+  "summary": "Toxoplasma gondii tachyzoites of an auxin-inducible TgAP2XII-9 knockdown strain grown in HFF monolayers were expanded by U-ExM (formaldehyde/acrylamide anchoring, 95°C denaturation) and stained post-expansion for TgIMC3 and acetylated α-tubulin with DAPI. After 6 hours of TgAP2XII-9 depletion, expansion microscopy showed a formed cytoskeleton but deformed inner membrane complex, parasites with multiple nuclei, and daughter parasites lacking a nucleus, supporting a role for this ApiAP2 transcription factor in daughter cell assembly after budding initiation.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-TgIMC3",
+    "target": "TgIMC3",
+    "species": null,
+    "target_canonical": "TgIMC3",
+    "label_category": null,
+    "manufacturer": "gift from Prof. Gubbels, Boston College",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "acetylated α-tubulin",
+    "target": "acetylated α-tubulin",
+    "species": null,
+    "target_canonical": "acetylated α-tubulin",
+    "label_category": null,
+    "manufacturer": "Santa Cruz Biotechnology",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:200",
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-024-55267-x",
+  "doi_url": "https://doi.org/10.1038/s41467-024-55267-x",
+  "first_author": "Guo",
+  "pub_year": 2025,
+  "pub_date": "2025-01-02",
+  "title": "Deep learning-based aberration compensation improves contrast and resolution in fluorescence microscopy",
+  "authors": [
+   "Min Guo",
+   "Yicong Wu",
+   "Chad M. Hobson",
+   "Yijun Su",
+   "Shuhao Qian",
+   "Eric Krueger",
+   "Ryan Christensen",
+   "Grant Kroeschell",
+   "Johnny Bui",
+   "Matthew Chaw",
+   "Lixia Zhang",
+   "Jiamin Liu",
+   "Xuekai Hou",
+   "Xiaofei Han",
+   "Zhiye Lu",
+   "Xuefei Ma",
+   "Alexander Zhovmer",
+   "Christian Combs",
+   "Mark Moyle",
+   "Eviatar Yemini",
+   "Huafeng Liu",
+   "Zhiyi Liu",
+   "Alexandre Benedetto",
+   "Patrick La Riviere",
+   "Daniel Colón-Ramos",
+   "Hari Shroff"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "caenorhabditis elegans"
+  ],
+  "organism_canonical": [
+   "Caenorhabditis elegans"
+  ],
+  "expansion_factor": "~3.3–3.7 fold",
+  "imaging_modalities": [
+   "Light-sheet"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "digested with 0.2 mg/mL Proteinase K (Thermo Fisher Scientific, Cat# AM2548) in digestion buffer",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "Digested embryos were expanded ~3.3–3.7 fold in distilled water",
+  "summary": "The paper introduces DeAbe, a deep learning strategy that compensates for optical aberrations in fluorescence microscopy volumes by training networks on synthetically aberrated shallow-side images. As one of several test datasets, C. elegans embryos with GFP-labeled neurites and DAPI-stained nuclei were expanded ~3.3–3.7 fold (MA-NHS anchoring, acrylamide/sodium acrylate gel, proteinase K digestion) and imaged by diSPIM, and these volumes were used in a multi-step restoration pipeline that includes a network trained on the expanded-embryo data.",
+  "antibodies_and_dyes": [
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Thermo Fisher Scientific",
+    "catalog_number": "D1306",
+    "antibody_type": "dye",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1 μL/mL",
+    "rrid": null
+   },
+   {
+    "name": "anti-GFP primary antibody",
+    "target": "GFP",
+    "species": null,
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": "ab290",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1 μg/mL",
+    "rrid": null
+   },
+   {
+    "name": "donkey-anti-rabbit-biotin secondary antibody",
+    "target": "rabbit IgG",
+    "species": "donkey",
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Jackson ImmunoResearch",
+    "catalog_number": "711-067-003",
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1 μg/mL",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 Streptavidin",
+    "target": "biotin",
+    "species": null,
+    "target_canonical": "biotin",
+    "label_category": "Tag ligand / click / biotin",
+    "manufacturer": "Jackson ImmunoResearch",
+    "catalog_number": "016-540-084",
+    "antibody_type": "dye",
+    "labeling_stage": "pre_expansion",
+    "dilution": "2 μg/mL",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1371/journal.ppat.1012823",
+  "doi_url": "https://doi.org/10.1371/journal.ppat.1012823",
+  "first_author": "Rios",
+  "pub_year": 2025,
+  "pub_date": "2025-01-08",
+  "title": "Widespread release of translational repression across Plasmodium’s host-to-vector transmission event",
+  "authors": [
+   "Kelly T. Rios",
+   "James P. McGee",
+   "Aswathy Sebastian",
+   "Sanjaya Aththawala Gedara",
+   "Robert L. Moritz",
+   "Marina Feric",
+   "Sabrina Absalon",
+   "Kristian E. Swearingen",
+   "Scott E. Lindner"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "plasmodium yoelii"
+  ],
+  "organism_canonical": [
+   "Plasmodium yoelii"
+  ],
+  "expansion_factor": "~4.2-fold",
+  "imaging_modalities": [
+   "Confocal",
+   "SIM"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "expanded them ~4.2-fold to achieve ~50 nm effective resolution",
+  "summary": "Plasmodium yoelii female gametocytes and zygotes expressing PyDOZI::GFP were expanded ~4.2-fold by U-ExM and imaged by Airyscan to assess colocalization of DOZI with CITH, PABP1 and ALBA4. U-ExM and SIM showed extensive colocalization of these 5' and 3' end-binding proteins in both stages, cross-validating TurboID proximity proteomics. The paper's main body is comparative transcriptomics and DIA-MS proteomics documenting the release of translational repression of ~200 transcripts after fertilization.",
+  "antibodies_and_dyes": [
+   {
+    "name": "chicken anti-GFP IgY fraction",
+    "target": "GFP (PyDOZI::GFP)",
+    "species": "chicken",
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "Aves Labs",
+    "catalog_number": "GFP-1010",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "custom rabbit polyclonal antisera against PyCITH",
+    "target": "PyCITH",
+    "species": "rabbit",
+    "target_canonical": "PyCITH",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:5000",
+    "rrid": null
+   },
+   {
+    "name": "custom rabbit polyclonal antisera against PyPABP1",
+    "target": "PyPABP1",
+    "species": "rabbit",
+    "target_canonical": "PyPABP1",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:5000",
+    "rrid": null
+   },
+   {
+    "name": "custom rabbit polyclonal antisera against PyALBA4",
+    "target": "PyALBA4",
+    "species": "rabbit",
+    "target_canonical": "PyALBA4",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:5000",
+    "rrid": null
+   },
+   {
+    "name": "anti-chicken IgY AF488",
+    "target": "chicken IgY",
+    "species": null,
+    "target_canonical": "chicken IgY",
+    "label_category": null,
+    "manufacturer": "Thermo",
+    "catalog_number": "A11039",
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "anti-rabbit IgG AF568",
+    "target": "rabbit IgG",
+    "species": null,
+    "target_canonical": "rabbit IgG",
+    "label_category": null,
+    "manufacturer": "Thermo",
+    "catalog_number": "A11011",
+    "antibody_type": "secondary",
+    "labeling_stage": null,
+    "dilution": "1:500",
+    "rrid": null
+   },
+   {
+    "name": "Sytox Deep Red",
+    "target": "nucleic acids",
+    "species": null,
+    "target_canonical": "nucleic acids",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Thermo",
+    "catalog_number": "S11380",
+    "antibody_type": "dye",
+    "labeling_stage": null,
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "NHS Ester AF405",
+    "target": "total protein",
+    "species": null,
+    "target_canonical": "total protein",
+    "label_category": "Pan-protein stain (NHS ester etc.)",
+    "manufacturer": "Thermo",
+    "catalog_number": "30000",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:250",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-024-85024-5",
+  "doi_url": "https://doi.org/10.1038/s41598-024-85024-5",
+  "first_author": "Rakovskaya",
+  "pub_year": 2025,
+  "pub_date": "2025-01-08",
+  "title": "Hippocampal dendritic spines store-operated calcium entry and endoplasmic reticulum content is dynamic microtubule dependent",
+  "authors": [
+   "Anastasiya Rakovskaya",
+   "Ekaterina Volkova",
+   "Ilya Bezprozvanny",
+   "Ekaterina Pchitskaya"
+  ],
+  "article_type": "research",
+  "acronym": "proExM",
+  "organism": [],
+  "organism_canonical": [],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "Digestion solution containing proteinase K (8U/mL, Sigma, #p2308-1g) was applied to gels and allowed to digest for 16h at room temperature.",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "the gel was washed twice for 10min with npH2O to fully expand the gel at room temperature",
+  "summary": "HEK-293T cells expressing fluorescently tagged STIM1, STIM2 or mutants unable to bind EB proteins were immunostained against the tags, anchored with Acryloyl-X, gelled, digested with proteinase K and expanded to analyse STIM cluster size by confocal microscopy. Disrupting the interaction with dynamic microtubules had opposite effects on the two homologues: it restricted STIM2 clustering and store-operated calcium entry but enhanced them for STIM1. In non-expanded hippocampal neurons the EB-binding-deficient STIM2 mutant was excluded from dendritic spines and reduced spine ER content.",
+  "antibodies_and_dyes": [
+   {
+    "name": "polyclonal rabbit anti-GFP",
+    "target": "GFP",
+    "species": "rabbit",
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "monoclonal rabbit anti-mCherry",
+    "target": "mCherry",
+    "species": "rabbit",
+    "target_canonical": "mCherry",
+    "label_category": null,
+    "manufacturer": "Abcam",
+    "catalog_number": "#ab213511",
+    "antibody_type": "primary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 488 secondary antibody",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   },
+   {
+    "name": "Alexa Fluor 564 secondary antibody",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": null,
+    "manufacturer": "Invitrogen",
+    "catalog_number": null,
+    "antibody_type": "secondary",
+    "labeling_stage": "pre_expansion",
+    "dilution": "1:1000",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1073/pnas.2415296122",
+  "doi_url": "https://doi.org/10.1073/pnas.2415296122",
+  "first_author": "Corrales",
+  "pub_year": 2025,
+  "pub_date": "2025-01-14",
+  "title": "Tubulin detyrosination shapes Leishmania cytoskeletal architecture and virulence",
+  "authors": [
+   "Rosa Milagros Corrales",
+   "Jeremy Vincent",
+   "Lucien Crobu",
+   "Rachel Neish",
+   "Binita Nepal",
+   "Julien Espeut",
+   "Grégoire Pasquier",
+   "Ghislain Gillard",
+   "Chantal Cazevieille",
+   "Jeremy C. Mottram",
+   "Dawn M. Wetzel",
+   "Yvon Sterkers",
+   "Krzysztof Rogowski",
+   "Maude F. Lévêque"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "leishmania mexicana"
+  ],
+  "organism_canonical": [
+   "Leishmania mexicana"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": null,
+  "expansion_strategy_raw": null,
+  "summary": "Leishmania mexicana promastigotes were expanded with U-ExM and imaged by Airyscan confocal microscopy to map tyrosinated and detyrosinated α- and β-tubulin across the subpellicular corset, flagellum, basal bodies, microtubule quartet and mitotic spindle. Detyrosinated β-tubulin on the mitotic spindle was detected mostly with expansion microscopy rather than conventional immunofluorescence. The study identifies LmVASH as the sole tubulin detyrosinase, whose loss reduces proliferation in macrophages and pathogenicity in mice.",
+  "antibodies_and_dyes": [
+   {
+    "name": "YL1/2",
+    "target": "tyrosinated α-tubulin",
+    "species": null,
+    "target_canonical": "tyrosinated α-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Tb αΔ1",
+    "target": "detyrosinated α-tubulin",
+    "species": null,
+    "target_canonical": "detyrosinated-alpha-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "β1Δ1",
+    "target": "detyrosinated β-tubulin",
+    "species": null,
+    "target_canonical": "detyrosinated β-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "βtyr",
+    "target": "tyrosinated β-tubulin",
+    "species": "rabbit",
+    "target_canonical": "tyrosinated β-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": null,
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1007/s00018-025-05583-2",
+  "doi_url": "https://doi.org/10.1007/s00018-025-05583-2",
+  "first_author": "Chen",
+  "pub_year": 2025,
+  "pub_date": "2025-01-24",
+  "title": "CFAP65 is essential for C2a projection integrity in axonemes: implications for organ-specific ciliary dysfunction and infertility",
+  "authors": [
+   "Jinyi Chen",
+   "Chuan Ren",
+   "Shuqin Zhao",
+   "Huan Wu",
+   "Jiaxiong Wang",
+   "Yue Dong",
+   "Siyu Liu",
+   "Yun Pan",
+   "Zhuang Xiao",
+   "Shenmin Yang",
+   "Jintao Zhang",
+   "Mingxi Liu"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Mus musculus"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "transferred into 1.5 ml microcentrifuge tube filled with denaturation buffer and incubated for 90 min at 95 °C",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "After three washes with PBS-Tween20 0.1%, gels were placed in ddH2O for second round of expansion",
+  "summary": "Mouse epididymal spermatozoa were expanded with U-ExM and stained post-expansion for CFAP65, CFAP70, acetylated tubulin, the doublet-microtubule marker DRC1 and the central-apparatus marker SPAG16. CFAP65 and CFAP70 localized to the central apparatus of the flagellar axoneme, supporting, together with knockout mouse, patient, TEM and IP-MS data, that CFAP65 is a component of the C2a projection.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-CFAP65",
+    "target": "CFAP65",
+    "species": "mouse",
+    "target_canonical": "CFAP65",
+    "label_category": null,
+    "manufacturer": "self-prepared",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-CFAP70",
+    "target": "CFAP70",
+    "species": "mouse",
+    "target_canonical": "CFAP70",
+    "label_category": null,
+    "manufacturer": "self-prepared",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-Ac-Tub",
+    "target": "acetylated tubulin",
+    "species": null,
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-DRC1",
+    "target": "DRC1",
+    "species": "mouse",
+    "target_canonical": "DRC1",
+    "label_category": null,
+    "manufacturer": "self-prepared",
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-SPAG16",
+    "target": "SPAG16",
+    "species": "rabbit",
+    "target_canonical": "SPAG16",
+    "label_category": null,
+    "manufacturer": "Proteintech",
+    "catalog_number": "16883-1-AP",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1126/science.adr0932",
+  "doi_url": "https://doi.org/10.1126/science.adr0932",
+  "first_author": "Sarfatis",
+  "pub_year": 2025,
+  "pub_date": "2025-01-24",
+  "title": "Highly multiplexed spatial transcriptomics in bacteria",
+  "authors": [
+   "Ari Sarfatis",
+   "Yuanyou Wang",
+   "Nana Twumasi-Ankrah",
+   "Jeffrey R. Moffitt"
+  ],
+  "article_type": "research",
+  "acronym": "bacterial-MERFISH",
+  "organism": [
+   "escherichia coli",
+   "bacteroides thetaiotaomicron",
+   "mouse"
+  ],
+  "organism_canonical": [
+   "Escherichia coli",
+   "Bacteroides thetaiotaomicron",
+   "Mus musculus"
+  ],
+  "expansion_factor": "3.7±0.8-fold linear (~50-fold volumetric); 11.1±2.2-fold linear (~1,400-fold volumetric)",
+  "imaging_modalities": [],
+  "homogenization_class": "enzymatic",
+  "homogenization_evidence": "covered with 4 mL protease digestion buffer (8 U/mL proteinase K [New England Biolabs, P8107S] in 50 mM Tris",
+  "expansion_strategy": "both",
+  "expansion_strategy_raw": "To perform a second round of expansion to produce 1000X-expanded samples, 50X-expanded samples were taken after the formation of the stabilization gel",
+  "summary": "Bacterial-MERFISH combines a bacteria-optimized expansion toolbox (cell wall digestion with mutanolysin, TREx-recipe gels, proteinase K digestion, stabilization gels and an optional second expansion round) with MERFISH to resolve the dense bacterial transcriptome. It profiled 97, 1,057 or 1,930 operons in single E. coli cells and 159 operons of B. thetaiotaomicron in mouse colon sections. The measurements revealed a heterogeneous response to a glucose-xylose shift, subcellular RNA organization in E. coli, and micron-scale tuning of B. theta gene expression in the colon.",
+  "antibodies_and_dyes": [
+   {
+    "name": "5'-acrydite Eub388-based rRNA probe (RA83-RA48)",
+    "target": "16S rRNA",
+    "species": null,
+    "target_canonical": "16S rRNA",
+    "label_category": null,
+    "manufacturer": "IDT",
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "pre_expansion",
+    "dilution": "8 μM",
+    "rrid": null
+   },
+   {
+    "name": "MERFISH encoding probes (97-, 1,057- and 1,930-operon E. coli libraries)",
+    "target": "E. coli mRNA (97, 1,057 or 1,930 operons)",
+    "species": null,
+    "target_canonical": "E. coli mRNA",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": "10 μM (97-operon library) or 100 μM (1,057- or 1,930-operon libraries)",
+    "rrid": null
+   },
+   {
+    "name": "MERFISH encoding probes (159-operon B. theta library)",
+    "target": "B. theta mRNA (159 operons)",
+    "species": null,
+    "target_canonical": "B. theta mRNA",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": null,
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Fluorescently labeled readout probes (Alexa488, Cy5 or Alexa750, disulfide-linked)",
+    "target": null,
+    "species": null,
+    "target_canonical": null,
+    "label_category": "Nucleic-acid probe (FISH / HCR)",
+    "manufacturer": "Bio-Synthesis",
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "3 nM (first round) or 6 nM (MERFISH flow rounds)",
+    "rrid": null
+   },
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": "Thermo",
+    "catalog_number": "D1306",
+    "antibody_type": "dye",
+    "labeling_stage": "post_expansion",
+    "dilution": "8 μg/mL",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1038/s44318-024-00350-8",
+  "doi_url": "https://doi.org/10.1038/s44318-024-00350-8",
+  "first_author": "Ito",
+  "pub_year": 2025,
+  "pub_date": "2025-02-04",
+  "title": "Multimodal mechanisms of human centriole engagement and disengagement",
+  "authors": [
+   "Kei K Ito",
+   "Kasuga Takumi",
+   "Kyohei Matsuhashi",
+   "Hirokazu Sakamoto",
+   "Kaho Nagai",
+   "Masamitsu Fukuyama",
+   "Shohei Yamamoto",
+   "Takumi Chinen",
+   "Shoji Hata",
+   "Daiju Kitagawa"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "STED"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "incubated in the denaturation buffer (200 mM SDS, 200 mM NaCl, 50 mM Tris pH 9) and boiled at 95 °C for 90 min",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "The U-ExM protocol was performed as described previously (Gambarotto et al, 2021 )",
+  "summary": "HeLa cells were expanded with U-ExM (post-expansion antibody labelling of tubulin, acetylated tubulin and SASS6) and imaged by confocal microscopy, alongside STED, to follow mother-daughter centriole pairs through the cell cycle. The study identifies three mechanisms maintaining centriole engagement (the cartwheel, the torus and the pericentriolar material), with the torus establishing orthogonal engagement. Cartwheel- and torus-mediated engagement is released progressively through daughter centriole blooming and distancing, and blocking these transitions prevents disengagement and centriole-to-centrosome conversion in G1.",
+  "antibodies_and_dyes": [
+   {
+    "name": "Mouse anti-SASS6",
+    "target": "SASS6",
+    "species": "mouse",
+    "target_canonical": "SASS6",
+    "label_category": null,
+    "manufacturer": "Santa Cruz",
+    "catalog_number": "Sc-81431",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Guinea Pig anti-β-tubulin",
+    "target": "β-tubulin",
+    "species": "guinea pig",
+    "target_canonical": "β-tubulin",
+    "label_category": null,
+    "manufacturer": "ABCD Antibodies",
+    "catalog_number": "AA344",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-α-tubulin",
+    "target": "α-tubulin",
+    "species": null,
+    "target_canonical": "α-tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "anti-acetylated tubulin",
+    "target": "acetylated tubulin",
+    "species": null,
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   },
+   {
+    "name": "Mouse anti-γ-tubulin",
+    "target": "γ-tubulin",
+    "species": "mouse",
+    "target_canonical": "γ-tubulin",
+    "label_category": null,
+    "manufacturer": "Merck",
+    "catalog_number": "T5192",
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1186/s12964-025-02072-8",
+  "doi_url": "https://doi.org/10.1186/s12964-025-02072-8",
+  "first_author": "Benk Vysloužil",
+  "pub_year": 2025,
+  "pub_date": "2025-02-10",
+  "title": "Tau-tubulin kinase 2 restrains microtubule-depolymerizer KIF2A to support primary cilia growth",
+  "authors": [
+   "David Benk Vysloužil",
+   "Ondřej Bernatík",
+   "Eva Lánská",
+   "Tereza Renzová",
+   "Lucia Binó",
+   "Andrea Lacigová",
+   "Tereza Drahošová",
+   "Zdeněk Lánský",
+   "Lukáš Čajánek"
+  ],
+  "article_type": "research",
+  "acronym": "ExM",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": null,
+  "imaging_modalities": [
+   "Confocal",
+   "Electron microscopy"
+  ],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "The gels were then incubated in denaturation buffer at 95 °C for 2 h",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "let to expand for 1 h in ddH 2 O at room temperature",
+  "summary": "hTERT RPE-1 cells expressing TTBK2 or GFP-KIF2A constructs were fixed in paraformaldehyde/acrylamide, embedded in a sodium acrylate/acrylamide gel, denatured in SDS at 95 °C, expanded in water and labelled post-expansion for ARL13B, acetylated tubulin and GFP, then imaged by Airyscan. Expansion microscopy showed that cilia formed with truncated TTBK2 have a shorter axoneme or only an ARL13B-positive vesicle docked to the mother centriole, and that GFP-KIF2A forms ring-like structures near the mother centriole distal end with a faint axonemal signal. The paper concludes that TTBK2 phosphorylation restrains the microtubule depolymerizer KIF2A to support cilia elongation.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-ARL13B",
+    "target": "ARL13B",
+    "species": null,
+    "target_canonical": "ARL13B",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:50",
+    "rrid": null
+   },
+   {
+    "name": "anti-acetylated tubulin (AcTUB)",
+    "target": "acetylated tubulin",
+    "species": null,
+    "target_canonical": "acetylated tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:50",
+    "rrid": null
+   },
+   {
+    "name": "anti-GFP",
+    "target": "GFP (GFP-KIF2A)",
+    "species": null,
+    "target_canonical": "GFP",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": "1:50",
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1091/mbc.E24-12-0571",
+  "doi_url": "https://doi.org/10.1091/mbc.E24-12-0571",
+  "first_author": "Boudreau",
+  "pub_year": 2025,
+  "pub_date": "2025-04-01",
+  "title": "The cell biology and genome of Stentor pyriformis, a giant cell that embeds symbiotic algae in a microtubule meshwork",
+  "authors": [
+   "Vincent Boudreau",
+   "Ashley R. Albright",
+   "Ben T. Larson",
+   "Therese M. Gerbich",
+   "Tanner Fadero",
+   "Victoria Yan",
+   "Aviva Lucas-DeMott",
+   "Jay Yung",
+   "Solène L.Y. Moulin",
+   "Carlos Patiño Descovich",
+   "Mark M Slabodnick",
+   "Adrien Burlacot",
+   "Jeremy R. Wang",
+   "Krishna K Niyogi",
+   "Wallace F. Marshall"
+  ],
+  "article_type": "research",
+  "acronym": "U-ExM",
+  "organism": [
+   "stentor pyriformis"
+  ],
+  "organism_canonical": [
+   "Stentor pyriformis"
+  ],
+  "expansion_factor": "between 4.0× and 4.5×",
+  "imaging_modalities": [],
+  "homogenization_class": "heat",
+  "homogenization_evidence": "moved into a 2 ml Eppendorf centrifuge tube filled with fresh denaturation buffer, and incubated at 95°C for 30 min",
+  "expansion_strategy": "single_shot",
+  "expansion_strategy_raw": "We used the U-ExM expansion microscopy protocol",
+  "summary": "Stentor pyriformis cells, giant mixotrophic ciliates harbouring Chlorella variabilis endosymbionts, were expanded with the U-ExM protocol (formaldehyde/acrylamide fixation, SDS denaturation at 95°C, post-expansion anti-tubulin labelling), with gels expanding between 4.0× and 4.5×. Expansion imaging showed that the microtubule \"baskets\" surrounding the algae at the host cortex have no obvious regular structure and appear as a meshwork of microtubules with gaps where the algae sit. The paper otherwise covers the cell biology, photosynthesis, phototaxis and genome of S. pyriformis.",
+  "antibodies_and_dyes": [
+   {
+    "name": "anti-tubulin antibody",
+    "target": "tubulin",
+    "species": null,
+    "target_canonical": "tubulin",
+    "label_category": null,
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "primary",
+    "labeling_stage": "post_expansion",
+    "dilution": null,
+    "rrid": null
+   }
+  ]
+ },
+ {
+  "doi": "10.1261/rna.079801.123",
+  "doi_url": "https://doi.org/10.1261/rna.079801.123",
+  "first_author": "Danino-Levi",
+  "pub_year": 2024,
+  "pub_date": "2024-04-04",
+  "title": "Computational analysis of super-resolved in situ sequencing data reveals genes modified by immune–tumor contact events",
+  "authors": [
+   "Michal Danino-Levi",
+   "Tal Goldberg",
+   "Maya Keter",
+   "Nikol Akselrod",
+   "Noa Shprach-Buaron",
+   "Modi Safra",
+   "Gonen Singer",
+   "Shahar Alon"
+  ],
+  "article_type": "research",
+  "acronym": "ExSeq",
+  "organism": [
+   "human"
+  ],
+  "organism_canonical": [
+   "Homo sapiens"
+  ],
+  "expansion_factor": "3.3×",
+  "imaging_modalities": [],
+  "homogenization_class": null,
+  "homogenization_evidence": null,
+  "expansion_strategy": null,
+  "expansion_strategy_raw": null,
+  "summary": "A targeted expansion sequencing (ExSeq) data set of 297 genes from a human breast cancer liver-metastasis core biopsy, acquired with 3.3× physical expansion and originally described in Alon et al. (2021), was analysed computationally. A segmentation pipeline, InSituSeg, uses DAPI staining and RNA read locations to segment cell bodies in 3D, and differential expression, tree-based machine learning and cNMF were used to find genes whose expression differs in immune cells proximal to tumor cells. An order of magnitude more proximity-triggered genes were found in CD8 T cells than in CD4 T cells.",
+  "antibodies_and_dyes": [
+   {
+    "name": "DAPI",
+    "target": "DNA",
+    "species": null,
+    "target_canonical": "DNA",
+    "label_category": "DNA / nuclear stain",
+    "manufacturer": null,
+    "catalog_number": null,
+    "antibody_type": "dye",
+    "labeling_stage": null,
     "dilution": null,
     "rrid": null
    }
