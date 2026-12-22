@@ -80788,34 +80788,6 @@
   ]
  },
  {
-  "doi": "10.1371/journal.pbio.3001672",
-  "doi_url": "https://doi.org/10.1371/journal.pbio.3001672",
-  "first_author": "Faber",
-  "pub_year": 2022,
-  "pub_date": "2022-06-17",
-  "title": "A defective structural zipper in photoreceptors causes inherited blindness",
-  "authors": [
-   "Siebren Faber",
-   "Ronald Roepman"
-  ],
-  "article_type": "research",
-  "acronym": "U-ExM",
-  "organism": [
-   "mouse"
-  ],
-  "organism_canonical": [
-   "Mus musculus"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": null,
-  "expansion_strategy_raw": null,
-  "summary": "Commentary (PLOS Biology primer) on the study by Mercey and colleagues, who applied ultrastructure expansion microscopy (U-ExM) to retina tissue for the first time while preserving the retinal cell layers. The primer summarises that U-ExM located CENTRIN, POC5 and FAM161A at an inner scaffold of the photoreceptor connecting cilium, CEP290 and SPATA7 outside the microtubule doublets with 9-fold symmetry, and LCA5 in a distal bulge region. In FAM161A mutant mice the inner scaffold is lost, the microtubule doublets spread and the outer segment collapses.",
-  "antibodies_and_dyes": []
- },
- {
   "doi": "10.1016/j.xpro.2022.101507",
   "doi_url": "https://doi.org/10.1016/j.xpro.2022.101507",
   "first_author": "Bissen",
@@ -87956,34 +87928,6 @@
   ]
  },
  {
-  "doi": "10.1021/acscentsci.4c01836",
-  "doi_url": "https://doi.org/10.1021/acscentsci.4c01836",
-  "first_author": "Kofsky",
-  "pub_year": 2024,
-  "pub_date": "2024-11-25",
-  "title": "Zooming in on the Glycome: Visualizing Glycans at the Nanoscale Level through Expansion Microscopy",
-  "authors": [
-   "Joshua M. Kofsky",
-   "Chantelle J. Capicciotti"
-  ],
-  "article_type": "research",
-  "acronym": "ExM",
-  "organism": [
-   "c. elegans"
-  ],
-  "organism_canonical": [
-   "Caenorhabditis elegans"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": null,
-  "expansion_strategy_raw": null,
-  "summary": "Commentary in ACS Central Science on a study by Kuo, Colville, Sorkin et al. (Alabi and Paszek labs), not original experimental work. The highlighted study combined metabolic incorporation of azide-functionalized sugars (ManNAz, GalNAz) with trifunctional oligothioetheramide ExM linkers (click handle, reporter, gel tether) that anchor labelled glycans directly to the expansion matrix. It resolved glycans on membrane ultrastructures of cultured breast cancer cells, together with Mucin-1 protein, and O-glycosylation patterns in C. elegans larvae.",
-  "antibodies_and_dyes": []
- },
- {
   "doi": "10.1016/j.actbio.2024.11.044",
   "doi_url": "https://doi.org/10.1016/j.actbio.2024.11.044",
   "first_author": "Chang",
@@ -88667,35 +88611,6 @@
   ]
  },
  {
-  "doi": "10.1093/plcell/koaf002",
-  "doi_url": "https://doi.org/10.1093/plcell/koaf002",
-  "first_author": "Chakraborty",
-  "pub_year": 2025,
-  "pub_date": "2025-01-23",
-  "title": "Super-califragilisticexpialidocious-resolution microscopy: How expansion microscopy can be applied to plants",
-  "authors": [
-   "Sonhita Chakraborty"
-  ],
-  "article_type": "research",
-  "acronym": "PlantEx",
-  "organism": [
-   "arabidopsis"
-  ],
-  "organism_canonical": [
-   "Arabidopsis"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [
-   "STED"
-  ],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": null,
-  "expansion_strategy_raw": null,
-  "summary": "Short commentary in The Plant Cell on PlantEx (Gallei et al. 2024), an expansion microscopy approach for Arabidopsis roots that overcomes the cell wall by cell wall-digesting enzymes followed by proteinase K. It describes the original study's findings: separation of COPI-coated vesicles from the trans-Golgi network in lateral root cap cells, compatibility with STED, and NHS-ester protein-density labelling. No new data were generated in this article.",
-  "antibodies_and_dyes": []
- },
- {
   "doi": "10.1371/journal.pbio.3003024",
   "doi_url": "https://doi.org/10.1371/journal.pbio.3003024",
   "first_author": "Gabiatti",
@@ -88847,37 +88762,6 @@
     "rrid": null
    }
   ]
- },
- {
-  "doi": "10.1128/msphere.00043-25",
-  "doi_url": "https://doi.org/10.1128/msphere.00043-25",
-  "first_author": "Liffner",
-  "pub_year": 2025,
-  "pub_date": "2025-03-25",
-  "title": "mSphere of Influence: The ever-expanding universe of parasite cell biology",
-  "authors": [
-   "Benjamin Liffner"
-  ],
-  "article_type": "research",
-  "acronym": "U-ExM",
-  "organism": [
-   "plasmodium falciparum",
-   "plasmodium berghei",
-   "plasmodium yoelii"
-  ],
-  "organism_canonical": [
-   "Plasmodium falciparum",
-   "Plasmodium berghei",
-   "Plasmodium yoelii"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": null,
-  "expansion_strategy_raw": null,
-  "summary": "Commentary (mSphere of Influence) in which the author reflects on two papers that shaped his work: a FIB-SEM study of Plasmodium falciparum cytokinesis (Rudlaff et al. 2020) and the first application of ultrastructure expansion microscopy (U-ExM) to malaria parasites (Bertiaux et al. 2021), which identified a conoid in ookinetes and used NHS ester protein staining. It notes that U-ExM has since been used in at least 40 malaria studies across P. falciparum, P. berghei and P. yoelii and nearly every lifecycle stage. No original expansion experiments or reagents are reported.",
-  "antibodies_and_dyes": []
  },
  {
   "doi": "10.1007/s00436-025-08466-4",
@@ -89214,36 +89098,6 @@
     "rrid": null
    }
   ]
- },
- {
-  "doi": "10.1093/plcell/koaf078",
-  "doi_url": "https://doi.org/10.1093/plcell/koaf078",
-  "first_author": "Arribas-Hernández",
-  "pub_year": 2025,
-  "pub_date": "2025-04-02",
-  "title": "Like Alice in Wonderland, ROOT-ExM enlarges root tips for a closer look",
-  "authors": [
-   "Laura Arribas-Hernández"
-  ],
-  "article_type": "research",
-  "acronym": "ROOT-ExM",
-  "organism": [
-   "arabidopsis"
-  ],
-  "organism_canonical": [
-   "Arabidopsis"
-  ],
-  "expansion_factor": null,
-  "imaging_modalities": [
-   "Light-sheet",
-   "STED"
-  ],
-  "homogenization_class": null,
-  "homogenization_evidence": null,
-  "expansion_strategy": null,
-  "expansion_strategy_raw": null,
-  "summary": "In Brief commentary in The Plant Cell highlighting ROOT-ExM (Grison et al. 2025), an expansion microscopy method for Arabidopsis root tips that combines mild cell wall digestion, overnight acrylamide/bisacrylamide incubation, gelation and proteinase K digestion to expand the tissue with minimal distortion. The commentary summarizes the labelling approaches of the highlighted study (YFP-tagged proteins, dyes, immunofluorescence, NHS-ester pan-labelling), its combination with STED and lattice light sheet microscopy, and its limitations (lignified walls, aldehyde fixation). No new data were generated.",
-  "antibodies_and_dyes": []
  },
  {
   "doi": "10.1098/rsob.240361",
