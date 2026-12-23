@@ -27,6 +27,7 @@
    "Paul W. Tillberg"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "EASI-FISH",
   "organism": [
    "mouse"
@@ -240,6 +241,7 @@
    "Sung‐Yon Kim"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ZOOM",
   "organism": [
    "mouse",
@@ -577,6 +579,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Magnify",
   "organism": [
    "mouse",
@@ -1024,6 +1027,7 @@
    "Edward S Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExFISH",
   "organism": [
    "mouse",
@@ -1130,6 +1134,7 @@
    "Lukas C. Kapitein"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -1407,6 +1412,7 @@
    "Johann G. Danzl"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "LICONN",
   "organism": [
    "mouse"
@@ -1737,6 +1743,7 @@
    "Joerg Bewersdorf"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "pan-ExM",
   "organism": [
    "human"
@@ -1981,6 +1988,7 @@
    "Paul W Tillberg"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TREx",
   "organism": [
    "mouse",
@@ -2289,6 +2297,7 @@
    "Johann G Danzl"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PlantEx",
   "organism": [
    "arabidopsis thaliana"
@@ -2575,6 +2584,7 @@
    "Bo Wang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "μExM",
   "organism": [
    "lactobacillus plantarum",
@@ -2693,6 +2703,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "escherichia coli"
@@ -2756,6 +2767,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "mExM",
   "organism": [
    "mouse"
@@ -2944,6 +2956,7 @@
    "María E. Francia"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -2997,6 +3010,7 @@
    "Emilie Wientjes"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "cryo-ExM",
   "organism": [
    "synechocystis sp. pcc 6803",
@@ -3153,6 +3167,7 @@
    "Joshua C. Vaughan"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -3265,6 +3280,7 @@
    "Hu Cang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExSTORM",
   "organism": [
    "mouse"
@@ -3452,6 +3468,7 @@
    "Jeremy M. Baskin"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -3530,6 +3547,7 @@
    "Alan Wainman"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "drosophila melanogaster"
@@ -3605,6 +3623,7 @@
    "Joshua C Vaughan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -3885,6 +3904,7 @@
    "Zhifeng Shao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "CT-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -3992,6 +4012,7 @@
    "Ulrike Endesfelder"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "SExY",
   "organism": [
    "schizosaccharomyces pombe"
@@ -4078,6 +4099,7 @@
    "Helge Ewers"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExSTED",
   "organism": [],
   "organism_canonical": [],
@@ -4218,6 +4240,7 @@
    "Kwanghun Chung"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "eMAP",
   "organism": [
    "mouse",
@@ -4590,6 +4613,7 @@
    "Torsten Ochsenreiter"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -4806,6 +4830,7 @@
    "Pallav Kosuri"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "tetra-gel ExM",
   "organism": [],
   "organism_canonical": [],
@@ -4859,6 +4884,7 @@
    "Philip Tinnefeld"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -4900,6 +4926,7 @@
    "Andrea Gaion"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "paracentrotus lividus"
@@ -5000,6 +5027,7 @@
    "Paul Tillberg"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "TREx",
   "organism": [
    "mouse",
@@ -5128,6 +5156,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -5181,6 +5210,7 @@
    "Yongzin Zhao"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -5264,6 +5294,7 @@
    "Thomas Rudel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -5391,6 +5422,7 @@
    "Martin Fraunholz"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "staphylococcus aureus",
@@ -5612,6 +5644,7 @@
    "Adam C. Paré"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -5716,6 +5749,7 @@
    "Joshua C. Vaughan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "FLARE",
   "organism": [
    "human",
@@ -5839,6 +5873,7 @@
    "Emilie Wientjes"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "spinacia oleracea"
@@ -5883,6 +5918,7 @@
    "A. D. Vedyaykin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "escherichia coli"
@@ -5929,6 +5965,7 @@
    "Mario Del Rosario"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "saccharomyces cerevisiae"
@@ -5986,6 +6023,7 @@
    "I. B. Bezprozvanny"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -6069,6 +6107,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -6155,6 +6194,7 @@
    "Thirumala-Devi Kanneganti"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -6266,6 +6306,7 @@
    "M A Khodorkovskii"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "escherichia coli"
@@ -6325,6 +6366,7 @@
    "Vladimir Varga"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei",
@@ -6572,6 +6614,7 @@
    "Laurie A Boyer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "HiExM",
   "organism": [
    "human"
@@ -6636,6 +6679,7 @@
    "Bo Wang"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "locked-ExM",
   "organism": [
    "escherichia coli",
@@ -6784,6 +6828,7 @@
    "Jay Z. Parrish"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -6931,6 +6976,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii",
@@ -7178,6 +7224,7 @@
    "Kristen E. Severi"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "danio rerio",
@@ -7218,6 +7265,7 @@
    "Allan E. Herbison"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -7393,6 +7441,7 @@
    "Menachem Hanani"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -7482,6 +7531,7 @@
    "Emmanuelle M Bayer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ROOT-ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -7741,6 +7791,7 @@
    "Luise Erpenbeck"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": null,
   "organism": [
    "human"
@@ -7905,6 +7956,7 @@
    "Jeremy M. Baskin"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -8014,6 +8066,7 @@
    "Silvio O Rizzoli"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "X10",
   "organism": [
    "rat"
@@ -8217,6 +8270,7 @@
    "Hwei‐Jan Hsu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -8341,6 +8395,7 @@
    "Ali Khademhosseini"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExMM",
   "organism": [
    "mouse",
@@ -8441,6 +8496,7 @@
    "Virginie Hamel"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -8664,6 +8720,7 @@
    "Victoria Lucia Alonso"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -8784,6 +8841,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -8831,6 +8889,7 @@
    "Edward S Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "iExM",
   "organism": [
    "mouse"
@@ -9218,6 +9277,7 @@
    "Johan Hofkens"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -9273,6 +9333,7 @@
    "Jiong Ma"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "saccharomyces cerevisiae"
@@ -9335,6 +9396,7 @@
    "Martin Conrad Harmsen"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": null,
   "organism": [],
   "organism_canonical": [],
@@ -9364,6 +9426,7 @@
    "Ekaterina Pchitskaya"
   ],
   "article_type": "protocol",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -9452,6 +9515,7 @@
    "Helge Ewers"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -9520,6 +9584,7 @@
    "Kazuhisa Nakayama"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "human"
@@ -9906,6 +9971,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -10099,6 +10165,7 @@
    "R. Scott Hawley"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -10326,6 +10393,7 @@
    "Leonid L. Moroz"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "trichoplax adhaerens"
@@ -10386,6 +10454,7 @@
    "Salvador Borrós"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PExM",
   "organism": [
    "human"
@@ -10489,6 +10558,7 @@
    "Mélanie Bonhivers"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -10629,6 +10699,7 @@
    "Yuanqing Zhang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "RCA-ExM",
   "organism": [
    "human"
@@ -10718,6 +10789,7 @@
    "Dihua Shangguan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "aptamer-ExM",
   "organism": [
    "human"
@@ -10840,6 +10912,7 @@
    "Paul Guichard"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -10875,6 +10948,7 @@
    "Johan Hofkens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -10974,6 +11048,7 @@
    "Ulrich Terpitz"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "ustilago maydis",
@@ -11086,6 +11161,7 @@
    "Kristi S. Anseth"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PhotoExM",
   "organism": [
    "human",
@@ -11327,6 +11403,7 @@
    "Wen-Xiong Wang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "oryzias melastigma"
@@ -11388,6 +11465,7 @@
    "P. Tůmová"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "giardia intestinalis"
@@ -11490,6 +11568,7 @@
    "Johan Hofkens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExEpi",
   "organism": [
    "human"
@@ -11659,6 +11738,7 @@
    "Hai-yan He"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "M/WExM",
   "organism": [
    "xenopus laevis",
@@ -11840,6 +11920,7 @@
    "Keisha B. Walters"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -11901,6 +11982,7 @@
    "Joshua C. Vaughan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -12165,6 +12247,7 @@
    "Silvio O. Rizzoli"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ONE",
   "organism": [
    "rat",
@@ -12438,6 +12521,7 @@
    "Kristi S. Anseth"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PhASE-ExM",
   "organism": [
    "mouse"
@@ -12574,6 +12658,7 @@
    "Edward S Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse",
@@ -12938,6 +13023,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -13284,6 +13370,7 @@
    "Xianting Ding"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "NIFS",
   "organism": [],
   "organism_canonical": [],
@@ -13389,6 +13476,7 @@
    "Aussie Suzuki"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -13499,6 +13587,7 @@
    "Lene N. Nejsum"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -13577,6 +13666,7 @@
    "Alberto E Pereda"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "zebrafish"
@@ -13788,6 +13878,7 @@
    "Wen-Xiong Wang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "whole-ExM",
   "organism": [
    "zebrafish"
@@ -13859,6 +13950,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "EExM",
   "organism": [
    "rat"
@@ -13969,6 +14061,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -14072,6 +14165,7 @@
    "Veit Schubert"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "hordeum vulgare"
@@ -14147,6 +14241,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -14178,6 +14273,7 @@
    "Joanna C. Young"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "StcE-U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -14423,6 +14519,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -14667,6 +14764,7 @@
    "Xia Chu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "0.06%-MBAA ExM",
   "organism": [],
   "organism_canonical": [],
@@ -14723,6 +14821,7 @@
    "Joshua C Vaughan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "SCEPTRE",
   "organism": [
    "human"
@@ -14935,6 +15034,7 @@
    "Iva M Tolić"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -15017,6 +15117,7 @@
    "Vladimír Hampl"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": null,
   "organism": [
    "euglena gracilis"
@@ -15131,6 +15232,7 @@
    "Ali H. Shaib"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "X10 ExM",
   "organism": [],
   "organism_canonical": [],
@@ -15335,6 +15437,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "iU-ExM",
   "organism": [
    "chlamydomonas reinhardtii",
@@ -15626,6 +15729,7 @@
    "Severina Klaus"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -15896,6 +16000,7 @@
    "Huizhong Xu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "pig",
@@ -15999,6 +16104,7 @@
    "Helge Ewers"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExSTED",
   "organism": [
    "mouse",
@@ -16179,6 +16285,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "cryo-ExM",
   "organism": [
    "human",
@@ -16461,6 +16568,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -16680,6 +16788,7 @@
    "Shaoqun Zeng"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExT",
   "organism": [
    "mouse"
@@ -16836,6 +16945,7 @@
    "Hjalmar Brismar"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -17034,6 +17144,7 @@
    "Xiaoyu Shi"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PL-ExM",
   "organism": [
    "mouse"
@@ -17265,6 +17376,7 @@
    "Xianting Ding"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -17293,6 +17405,7 @@
    "Murielle Saade"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "chick"
@@ -17482,6 +17595,7 @@
    "Lukas C Kapitein"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "rat",
@@ -17588,6 +17702,7 @@
    "Ricardo Henriques"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExSRRF",
   "organism": [
    "human"
@@ -17678,6 +17793,7 @@
    "Xianting Ding"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Phan-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -17853,6 +17969,7 @@
    "Johan Hofkens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -17894,6 +18011,7 @@
    "Michael D Nodine"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -18017,6 +18135,7 @@
    "Irmgard D. Dietzel"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -18118,6 +18237,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Ex-SMLM",
   "organism": [
    "monkey",
@@ -18294,6 +18414,7 @@
    "Edward S Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExPath",
   "organism": [
    "human"
@@ -18575,6 +18696,7 @@
    "Christian Werner"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -18736,6 +18858,7 @@
    "Li-An Chu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "X10",
   "organism": [
    "drosophila"
@@ -18798,6 +18921,7 @@
    "Joanna R. Morris"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -18924,6 +19048,7 @@
    "Shannon Farris"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -19169,6 +19294,7 @@
    "Romain Gibeaux"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "xenopus laevis",
@@ -19262,6 +19388,7 @@
    "Ruxandra Bachmann-Gagescu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -19348,6 +19475,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "MAP-SIM",
   "organism": [
    "mouse"
@@ -19458,6 +19586,7 @@
    "Emilie Wientjes"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana",
@@ -19513,6 +19642,7 @@
    "Antonio J. Giraldez"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ChromExM",
   "organism": [
    "zebrafish"
@@ -19632,6 +19762,7 @@
    "Xiaoli Zhu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "o-DAExM",
   "organism": [
    "Homo sapiens"
@@ -19834,6 +19965,7 @@
    "Wei-Chuan Shih"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -19903,6 +20035,7 @@
    "Xiaowei Zhuang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "expansion MERFISH",
   "organism": [
    "human"
@@ -20018,6 +20151,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Plate-based ExM",
   "organism": [
    "human",
@@ -20178,6 +20312,7 @@
    "Moe R. Mahjoub"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -20517,6 +20652,7 @@
    "Yan Lee"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "T-RevExM",
   "organism": [
    "human",
@@ -20724,6 +20860,7 @@
    "J. LONCAREK"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "cMAP",
   "organism": [
    "human",
@@ -20995,6 +21132,7 @@
    "Victoria J. DeRose"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -21145,6 +21283,7 @@
    "Kwanghun Chung"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "MAP",
   "organism": [
    "mouse"
@@ -21563,6 +21702,7 @@
    "Hiroki R. Ueda"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "CUBIC-X",
   "organism": [
    "mouse"
@@ -21615,6 +21755,7 @@
    "Chang Ho Sohn"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "exTEM",
   "organism": [
    "mouse"
@@ -21986,6 +22127,7 @@
    "Meredith Teilhet Morris"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -22073,6 +22215,7 @@
    "Carlos Robello"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -22158,6 +22301,7 @@
    "Torsten Ochsenreiter"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PS-ExM",
   "organism": [
    "plasmodium berghei",
@@ -22338,6 +22482,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "μMagnify",
   "organism": [
    "escherichia coli",
@@ -22689,6 +22834,7 @@
    "Jürgen Seibel"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -22810,6 +22956,7 @@
    "Li‐An Chu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ColExM",
   "organism": [
    "mouse"
@@ -22946,6 +23093,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExR",
   "organism": [
    "mouse"
@@ -23259,6 +23407,7 @@
    "Jing Yuan"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "iU-ExM",
   "organism": [
    "plasmodium yoelii",
@@ -23407,6 +23556,7 @@
    "Edward S Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExCel",
   "organism": [
    "caenorhabditis elegans"
@@ -23898,6 +24048,7 @@
    "David Mayerich"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -24024,6 +24175,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -24151,6 +24303,7 @@
    "Megan C. King"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "pan-ExM",
   "organism": [
    "human"
@@ -24495,6 +24648,7 @@
    "X. Zhuang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExSeq",
   "organism": [
    "mouse",
@@ -24780,6 +24934,7 @@
    "Ruixuan Gao"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -24821,6 +24976,7 @@
    "Bo Huang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "LR-ExM",
   "organism": [
    "human",
@@ -25069,6 +25225,7 @@
    "Johan Hofkens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -25179,6 +25336,7 @@
    "Martin K. Schwarz"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "LSFEM",
   "organism": [
    "mouse"
@@ -25330,6 +25488,7 @@
    "Bianxiao Cui"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -25455,6 +25614,7 @@
    "Giuseppe Sancataldo"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExLSFM",
   "organism": [],
   "organism_canonical": [],
@@ -25497,6 +25657,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "zebrafish"
@@ -25611,6 +25772,7 @@
    "Alberto Diaspro"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExCIDS",
   "organism": [],
   "organism_canonical": [],
@@ -25656,6 +25818,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -26102,6 +26265,7 @@
    "Johann G. Danzl"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM, MAP",
   "organism": [
    "mouse"
@@ -26237,6 +26401,7 @@
    "Xing Chen"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "click-ExM",
   "organism": [
    "human",
@@ -26448,6 +26613,7 @@
    "Lingjun Li"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TEMI",
   "organism": [
    "mouse"
@@ -26521,6 +26687,7 @@
    "Thomas H. Gillingwater"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -26613,6 +26780,7 @@
    "Steffen Härtel"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PmbExM",
   "organism": [
    "Proteus mirabilis"
@@ -26683,6 +26851,7 @@
    "Wen-Xiong Wang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "oryzias melastigma"
@@ -26749,6 +26918,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "20ExM",
   "organism": [
    "mouse"
@@ -26903,6 +27073,7 @@
    "Srikanth Singamaneni"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "p-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -26946,6 +27117,7 @@
    "Iván López-Montero"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "limosilactobacillus reuteri",
@@ -27070,6 +27242,7 @@
    "Qing Ye"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "monkey"
@@ -27159,6 +27332,7 @@
    "Kirk J. Czymmek"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExPOSE",
   "organism": [
    "arabidopsis thaliana",
@@ -27261,6 +27435,7 @@
    "Kaustuv Sanyal"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "candida albicans",
@@ -27408,6 +27583,7 @@
    "Mathieu Brochet"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM, Pan-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -27546,6 +27722,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "umExM",
   "organism": [
    "mouse"
@@ -27685,6 +27862,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -28010,6 +28188,7 @@
    "Bhanu P. Jena"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "DiExM",
   "organism": [
    "rat",
@@ -28098,6 +28277,7 @@
    "Johan Hofkens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -28244,6 +28424,7 @@
    "John E Ladbury"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "EExM",
   "organism": [
    "caenorhabditis elegans"
@@ -28357,6 +28538,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TREx",
   "organism": [],
   "organism_canonical": [],
@@ -28515,6 +28697,7 @@
    "Eizo Takashima"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -28612,6 +28795,7 @@
    "Joshua C. Vaughan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExSIM",
   "organism": [
    "giardia lamblia"
@@ -28741,6 +28925,7 @@
    "Steven G. Thomas"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -28822,6 +29007,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "dual-ExM",
   "organism": [
    "mouse"
@@ -28986,6 +29172,7 @@
    "Wolfgang Rössler"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "honeybee"
@@ -29177,6 +29364,7 @@
    "R. Scott Hawley"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM-SIM",
   "organism": [
    "drosophila melanogaster"
@@ -29265,6 +29453,7 @@
    "Ulrich Terpitz"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -29430,6 +29619,7 @@
    "Liping Qiu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -29489,6 +29679,7 @@
    "Maxence Wisztorski"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -29519,6 +29710,7 @@
    "Lei Xi"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PAExM",
   "organism": [],
   "organism_canonical": [],
@@ -29546,6 +29738,7 @@
    "Vera Kozjak-Pavlovic"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -29753,6 +29946,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei",
@@ -29920,6 +30114,7 @@
    "Katharina Reglinski"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -30048,6 +30243,7 @@
    "Matthew J. Paszek"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "caenorhabditis elegans",
@@ -30141,6 +30337,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "saccharomyces cerevisiae",
@@ -30435,6 +30632,7 @@
    "Kiryl D. Piatkevich"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ProteomEx",
   "organism": [
    "mouse"
@@ -30520,6 +30718,7 @@
    "Julien Vermot"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TissUExM",
   "organism": [
    "zebrafish",
@@ -30781,6 +30980,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "sphingolipid ExM",
   "organism": [
    "human",
@@ -30911,6 +31111,7 @@
    "Laura Trinkle-Mulcahy"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "X10",
   "organism": [
    "human"
@@ -31063,6 +31264,7 @@
    "Bi-Chang Chen"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "KA-ExM/PKA-ExM",
   "organism": [
    "drosophila melanogaster",
@@ -31196,6 +31398,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExPath",
   "organism": [
    "human"
@@ -31620,6 +31823,7 @@
    "William A. Beltran"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -32057,6 +32261,7 @@
    "Chulhong Kim"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "PAExM",
   "organism": [
    "mouse"
@@ -32087,6 +32292,7 @@
    "Gary G. Borisy"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "heterotropic expansion microscopy",
   "organism": [
    "streptococcus mutans",
@@ -32160,6 +32366,7 @@
    "Bi-Chang Chen"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TT-ExM",
   "organism": [
    "monkey",
@@ -32286,6 +32493,7 @@
    "Johan Hofkens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -32509,6 +32717,7 @@
    "Teemu O. Ihalainen"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "dog",
@@ -32628,6 +32837,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -32954,6 +33164,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "uniExM",
   "organism": [
    "human",
@@ -33628,6 +33839,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "TG-based ExM",
   "organism": [
    "mouse",
@@ -33849,6 +34061,7 @@
    "Veit Schubert"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "hordeum vulgare"
@@ -33938,6 +34151,7 @@
    "Changfeng Wu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -34146,6 +34360,7 @@
    "Toby D. M. Bell"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -34201,6 +34416,7 @@
    "Alberto Pereda"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "danio rerio"
@@ -34399,6 +34615,7 @@
    "Octavian Bucur"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -34425,6 +34642,7 @@
    "Wanderley de Souza"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "trichomonas vaginalis",
@@ -34537,6 +34755,7 @@
    "Yujie Sun"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExN",
   "organism": [
    "mouse"
@@ -34688,6 +34907,7 @@
    "Johann G. Danzl"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "X10",
   "organism": [
    "rat"
@@ -34797,6 +35017,7 @@
    "William A. Beltran"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "canine",
@@ -34835,6 +35056,7 @@
    "Maxence V. Nachury"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "pan-ExM-t",
   "organism": [
    "mouse"
@@ -34985,6 +35207,7 @@
    "T. Tony Yang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "hiHomoExM",
   "organism": [
    "human"
@@ -35239,6 +35462,7 @@
    "William A. Beltran"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -35769,6 +35993,7 @@
    "Amandine Guérin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum",
@@ -35914,6 +36139,7 @@
    "Achim Schnaufer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -36068,6 +36294,7 @@
    "Li-Huei Tsai"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExRPath",
   "organism": [
    "human"
@@ -36104,6 +36331,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -36528,6 +36756,7 @@
    "Gaelle Lentini"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi",
@@ -36630,6 +36859,7 @@
    "Changyang Linghu"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "GLOBE",
   "organism": [
    "Mus musculus"
@@ -36662,6 +36892,7 @@
    "Yunxiang Zhang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExSTORM",
   "organism": [],
   "organism_canonical": [],
@@ -36763,6 +36994,7 @@
    "Lydia Kisley"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "TExM",
   "organism": [],
   "organism_canonical": [],
@@ -36817,6 +37049,7 @@
    "Claire M. Brown"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -36850,6 +37083,7 @@
    "Karl Peter Giese"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": null,
   "organism": [
    "rat"
@@ -36965,6 +37199,7 @@
    "Joerg Bewersdorf"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "pan-ExM",
   "organism": [
    "mouse"
@@ -37061,6 +37296,7 @@
    "Kai Johnsson"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -37150,6 +37386,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "10× ExM",
   "organism": [
    "human"
@@ -37413,6 +37650,7 @@
    "Benjamin D. Engel"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -37622,6 +37860,7 @@
    "Carlo Rivolta"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "iU-ExM",
   "organism": [
    "human"
@@ -37739,6 +37978,7 @@
    "Melike Lakadamyali"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "FLARE-ExM",
   "organism": [
    "mouse",
@@ -37857,6 +38097,7 @@
    "Lucia Gardini"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Ex-PALM",
   "organism": [
    "escherichia coli"
@@ -37918,6 +38159,7 @@
    "Megan L. Povelones"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "Crithidia fasciculata",
@@ -38101,6 +38343,7 @@
    "Angela M. Oliverio"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "Incendiamoeba cascadensis",
@@ -38133,6 +38376,7 @@
    "Kirk J Czymmek"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "hordeum vulgare",
@@ -38190,6 +38434,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM / iU-ExM",
   "organism": [
    "human",
@@ -38541,6 +38786,7 @@
    "Lukas C. Kapitein"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -38648,6 +38894,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -38735,6 +38982,7 @@
    "Anastas G. Gospodinov"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": null,
   "organism": [
    "human"
@@ -38783,6 +39031,7 @@
    "Ali Shaib"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -38824,6 +39073,7 @@
    "Xiang Hao"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "SMOP-ExSTED",
   "organism": [
    "monkey",
@@ -38897,6 +39147,7 @@
    "Maija Vihinen-Ranta"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "felis catus",
@@ -39013,6 +39264,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -39100,6 +39352,7 @@
    "Balpreet Singh Ahluwalia"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -39139,6 +39392,7 @@
    "Scott M. Coyle"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "podophrya collini"
@@ -39253,6 +39507,7 @@
    "Inki Kim"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "iExM",
   "organism": [
    "human"
@@ -39316,6 +39571,7 @@
    "Tim Stearns"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "rhizoclosmatium globosum"
@@ -39474,6 +39730,7 @@
    "Su Guo"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "LR-ExM",
   "organism": [
    "zebrafish"
@@ -39709,6 +39966,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "iU-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -39797,6 +40055,7 @@
    "Hiroki Shibuya"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -40101,6 +40360,7 @@
    "Gustavo D. Aguirre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -40213,6 +40473,7 @@
    "Zihao Ou"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -40245,6 +40506,7 @@
    "Katharina M. Scherer"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": null,
   "organism": [],
   "organism_canonical": [],
@@ -40284,6 +40546,7 @@
    "Chongzhao Ran"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": null,
   "organism": [
    "mouse",
@@ -40374,6 +40637,7 @@
    "Kevin M. Dean"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Cy-ExM",
   "organism": [
    "mouse"
@@ -40472,6 +40736,7 @@
    "James D. Manton"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -40595,6 +40860,7 @@
    "Aussie Suzuki"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "3D-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -40621,6 +40887,7 @@
    "Xiaoyu Shi"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "land-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -40902,6 +41169,7 @@
    "Nasser M. Rusan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster",
@@ -41198,6 +41466,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -41226,6 +41495,7 @@
    "Hjalmar Brismar"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -41324,6 +41594,7 @@
    "Jeffrey D. Dvorin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -41453,6 +41724,7 @@
    "Boone M. Prentice"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExIMS",
   "organism": [
    "mouse"
@@ -41509,6 +41781,7 @@
    "Emilie Wientjes"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "cryo-ExM",
   "organism": [
    "synechocystis sp. pcc 6803",
@@ -41663,6 +41936,7 @@
    "Marie Jalovecka"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "babesia divergens"
@@ -41825,6 +42099,7 @@
    "Brittany M. White-Mathieu"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -41898,6 +42173,7 @@
    "Omaya Dudin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "amphidinium carterae",
@@ -42220,6 +42496,7 @@
    "Abhishek Kumar Singh"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "SREM",
   "organism": [],
   "organism_canonical": [],
@@ -42260,6 +42537,7 @@
    "Flora Vincent"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "cryo-ExM",
   "organism": [
    "coscinodiscus granii",
@@ -42405,6 +42683,7 @@
    "Anna Akhmanova"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "human"
@@ -43022,6 +43301,7 @@
    "Magali S. Grison"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -43060,6 +43340,7 @@
    "Benita Wolf"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "cryo-ExM",
   "organism": [
    "human"
@@ -43548,6 +43829,7 @@
    "Qing Ye"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -43605,6 +43887,7 @@
    "Prasanna Katti"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -43634,6 +43917,7 @@
    "Eva Gluenz"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "leishmania mexicana"
@@ -43733,6 +44017,7 @@
    "Marine H. Laporte"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "cryo-ExM",
   "organism": [
    "human",
@@ -43861,6 +44146,7 @@
    "Marcela Nouzova"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "aedes aegypti"
@@ -43925,6 +44211,7 @@
    "Gary Han Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "drosophila",
@@ -43963,6 +44250,7 @@
    "Alejandra Álvarez R."
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -44034,6 +44322,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -44146,6 +44435,7 @@
    "Jeffrey D. Dvorin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -44313,6 +44603,7 @@
    "Joerg Bewersdorf"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "pan-ExM-t",
   "organism": [
    "mouse",
@@ -44527,6 +44818,7 @@
    "Maria E. Francia"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -44590,6 +44882,7 @@
    "Ruixuan Gao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "VIPS",
   "organism": [
    "mouse",
@@ -44697,6 +44990,7 @@
    "Omaya Dudin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "sphaeroforma arctica"
@@ -44887,6 +45181,7 @@
    "Jeffrey D. Dvorin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -45022,6 +45317,7 @@
    "Thomas Rudel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "chlamydia trachomatis"
@@ -45179,6 +45475,7 @@
    "Zhixing Chen"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "iU-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -45275,6 +45572,7 @@
    "Michael J Ackerman"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -45306,6 +45604,7 @@
    "Lydia Kisley"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "TExM",
   "organism": [
    "mouse"
@@ -45372,6 +45671,7 @@
    "Chen-Hui Chen"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "WAO-ExM",
   "organism": [
    "zebrafish"
@@ -45478,6 +45778,7 @@
    "Thomas A. Richards"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "pirsonia diadema",
@@ -45604,6 +45905,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "nfExM",
   "organism": [
    "human"
@@ -45717,6 +46019,7 @@
    "Hani Y. Suleiman"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -45804,6 +46107,7 @@
    "Damian Ekiert"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "encephalitozoon intestinalis",
@@ -45932,6 +46236,7 @@
    "Donglai Wei"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "zebrafish",
@@ -46032,6 +46337,7 @@
    "Silvio O. Rizzoli"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "X10",
   "organism": [
    "rat"
@@ -46214,6 +46520,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -46346,6 +46653,7 @@
    "Lukas C. Kapitein"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -46384,6 +46692,7 @@
    "Markus Ganter"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -46505,6 +46814,7 @@
    "Misha B. Ahrens"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "WB-ExM",
   "organism": [
    "danio rerio",
@@ -46681,6 +46991,7 @@
    "Aussie Suzuki"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -46712,6 +47023,7 @@
    "Bungo Akiyoshi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "diplonema papillatum"
@@ -46803,6 +47115,7 @@
    "André Schneider"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -46937,6 +47250,7 @@
    "Aprotim Mazumder"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -47177,6 +47491,7 @@
    "Oleg V. Kim"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -47253,6 +47568,7 @@
    "Raju Tomer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM-SCOPE",
   "organism": [
    "mouse",
@@ -47317,6 +47633,7 @@
    "Magali Grison"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ROOT-ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -47424,6 +47741,7 @@
    "Stefan Wilhelm"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "Magnify",
   "organism": [
    "mouse"
@@ -47477,6 +47795,7 @@
    "Saravanan Palani"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "IntAct-U-ExM",
   "organism": [
    "saccharomyces cerevisiae",
@@ -47608,6 +47927,7 @@
    "Martin Jonikas"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -47765,6 +48085,7 @@
    "Isabelle Jéru"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -47875,6 +48196,7 @@
    "David M. Glover"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -47942,6 +48264,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "dTREx",
   "organism": [
    "mouse"
@@ -48159,6 +48482,7 @@
    "Catherine J. Merrick"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "plasmodium falciparum"
@@ -48241,6 +48565,7 @@
    "Markus Sauer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Ex-SMLM",
   "organism": [
    "monkey"
@@ -48413,6 +48738,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "1000ExM",
   "organism": [],
   "organism_canonical": [],
@@ -48492,6 +48818,7 @@
    "Kevin M. Dean"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -48654,6 +48981,7 @@
    "Ali H. Shaib"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": null,
   "organism": [],
   "organism_canonical": [],
@@ -48687,6 +49015,7 @@
    "Laurie A. Boyer"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "HiExM",
   "organism": [
    "human"
@@ -48854,6 +49183,7 @@
    "Inmaculada Andreu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -48950,6 +49280,7 @@
    "Guan Zhu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum"
@@ -49048,6 +49379,7 @@
    "Wallace F. Marshall"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "Magnify",
   "organism": [
    "stentor coeruleus"
@@ -49217,6 +49549,7 @@
    "Kaspar Podgorski"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "LICONN",
   "organism": [
    "mouse"
@@ -49347,6 +49680,7 @@
    "Emily R. Derbyshire"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -49446,6 +49780,7 @@
    "Jufang He"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -49533,6 +49868,7 @@
    "Limor Freifeld"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "zebrafish"
@@ -49624,6 +49960,7 @@
    "Mohan Balasubramanian"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "zebrafish"
@@ -49727,6 +50064,7 @@
    "Kurt Farrell"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -49870,6 +50208,7 @@
    "Martin K. Schwarz"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "LSFEM",
   "organism": [
    "mouse"
@@ -49948,6 +50287,7 @@
    "Martin Pilhofer"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "prometheoarchaeum syntrophicum"
@@ -50032,6 +50372,7 @@
    "Sylvia Erhardt"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "human"
@@ -50208,6 +50549,7 @@
    "Wanderley de Souza"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "iU-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -50282,6 +50624,7 @@
    "Maurizio Molinari"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -50500,6 +50843,7 @@
    "Isabelle Tardieux"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -50644,6 +50988,7 @@
    "Paul R. Gilson"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -50800,6 +51145,7 @@
    "Sharief Taraman"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "multiExR",
   "organism": [
    "mouse"
@@ -50875,6 +51221,7 @@
    "Omaya Dudin"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "chromosphaera perkinsii",
@@ -51111,6 +51458,7 @@
    "Buzz Baum"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "ignicoccus hospitalis",
@@ -51240,6 +51588,7 @@
    "Gonzalo Greif"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma evansi",
@@ -51308,6 +51657,7 @@
    "Thibaut Brunet"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "salpingoeca rosetta"
@@ -51439,6 +51789,7 @@
    "Jens B. Bosse"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "sars-cov-2"
@@ -51694,6 +52045,7 @@
    "En Cai"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "NanoMAP",
   "organism": [
    "mouse",
@@ -51926,6 +52278,7 @@
    "Linda Blackall"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "breviolum minutum"
@@ -52099,6 +52452,7 @@
    "Mark E. Pownall"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ChromExM",
   "organism": [
    "zebrafish"
@@ -52203,6 +52557,7 @@
    "Anna Akhmanova"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -52361,6 +52716,7 @@
    "Markus Sauer"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Mega-ExM",
   "organism": [
    "mouse",
@@ -52623,6 +52979,7 @@
    "Markus Sauer"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "TREx",
   "organism": [],
   "organism_canonical": [],
@@ -52681,6 +53038,7 @@
    "Véronique Morel"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -52950,6 +53308,7 @@
    "Manuel Rojo"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -53054,6 +53413,7 @@
    "Mathieu Brochet"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -53176,6 +53536,7 @@
    "Jan Tachezy"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "trichomonas vaginalis"
@@ -53280,6 +53641,7 @@
    "Elvir Becirovic"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -53391,6 +53753,7 @@
    "Kiryl D. Piatkevich"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "microProteomEx",
   "organism": [
    "mouse",
@@ -53487,6 +53850,7 @@
    "David M. Glover"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -53525,6 +53889,7 @@
    "Lukas C. Kapitein"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -53687,6 +54052,7 @@
    "Julia Mahamid"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "iU-ExM",
   "organism": [
    "human"
@@ -53832,6 +54198,7 @@
    "Ginny G. Farías"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -53892,6 +54259,7 @@
    "Daiju Kitagawa"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -54065,6 +54433,7 @@
    "Mainak Bose"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "UREx",
   "organism": [
    "human",
@@ -54327,6 +54696,7 @@
    "Marcel Rühling"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "4xExM",
   "organism": [
    "human",
@@ -54425,6 +54795,7 @@
    "Pablo Loza-Alvarez"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "iU-ExM",
   "organism": [
    "rat"
@@ -54538,6 +54909,7 @@
    "Markus Sauer"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Ex-TDI-DNA-PAINT",
   "organism": [],
   "organism_canonical": [],
@@ -54678,6 +55050,7 @@
    "Loïc Rivière"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "cryo-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -54811,6 +55184,7 @@
    "Francesco Cardarelli"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "Magnify",
   "organism": [
    "human"
@@ -54857,6 +55231,7 @@
    "Shuhei Chiba"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "uniExM",
   "organism": [
    "dog"
@@ -54954,6 +55329,7 @@
    "Paul G. Donlin-Asp"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -55218,6 +55594,7 @@
    "Masayuki Onishi"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -55350,6 +55727,7 @@
    "Clinton K. Lau"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -55486,6 +55864,7 @@
    "Jeroen Bakkers"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "zebrafish"
@@ -55560,6 +55939,7 @@
    "Taco W.A. Kooij"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -55674,6 +56054,7 @@
    "Manfred Alsheimer"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -55776,6 +56157,7 @@
    "Chao Sun"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -55918,6 +56300,7 @@
    "Paul R. Gilson"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -56054,6 +56437,7 @@
    "Guillermina R. Ramirez-San Juan"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "paramecium tetraurelia"
@@ -56180,6 +56564,7 @@
    "Suliana Manley"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "qExM",
   "organism": [
    "human"
@@ -56438,6 +56823,7 @@
    "Christophe Leterrier"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -56553,6 +56939,7 @@
    "Asif Mohmmed"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -56656,6 +57043,7 @@
    "Stella Y. Sun"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "Magnify",
   "organism": [
    "trypanosoma brucei"
@@ -56725,6 +57113,7 @@
    "Ellen S.C. Bushell"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -56912,6 +57301,7 @@
    "Lukas C. Kapitein"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "human",
@@ -57055,6 +57445,7 @@
    "Folma Buss"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -57214,6 +57605,7 @@
    "Buzz Baum"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "candidatus y. umbracryptum"
@@ -57301,6 +57693,7 @@
    "Patrick Meraldi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -57391,6 +57784,7 @@
    "Boris Striepen"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum",
@@ -57499,6 +57893,7 @@
    "Andrew C. Payne"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "PRISM",
   "organism": [
    "mouse"
@@ -58469,6 +58864,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum",
@@ -58652,6 +59048,7 @@
    "H. Ewers"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "rat"
@@ -59125,6 +59522,7 @@
    "Richárd Bártfai"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -59221,6 +59619,7 @@
    "Ke Hu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "chromera velia",
@@ -59366,6 +59765,7 @@
    "Joerg Bewersdorf"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "pan-ExM",
   "organism": [
    "mouse"
@@ -59521,6 +59921,7 @@
    "Moses V Chao"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -59635,6 +60036,7 @@
    "TB Aydemir"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -59700,6 +60102,7 @@
    "Volker Heussler"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM / PS-ExM",
   "organism": [
    "plasmodium berghei",
@@ -60029,6 +60432,7 @@
    "Srigokul Upadhyayula"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "human"
@@ -60120,6 +60524,7 @@
    "Boris Striepen"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum",
@@ -60195,6 +60600,7 @@
    "Lu Wei"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "VISTA",
   "organism": [
    "rat"
@@ -60227,6 +60633,7 @@
    "Pierre Gönczy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-Ex-STED",
   "organism": [
    "caenorhabditis elegans"
@@ -60381,6 +60788,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "MoTissU-ExM",
   "organism": [
    "plasmodium yoelii",
@@ -60574,6 +60982,7 @@
    "James E. Rothman"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "pan-ExM",
   "organism": [
    "human"
@@ -60652,6 +61061,7 @@
    "Bonhivers Mélanie"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -60923,6 +61333,7 @@
    "Lukáš Čajánek"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -60962,6 +61373,7 @@
    "Mark S. Moehle"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -61103,6 +61515,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -61228,6 +61641,7 @@
    "Zongwei Cai"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "10x-DESI ExMSI",
   "organism": [
    "mouse"
@@ -61259,6 +61673,7 @@
    "Leslie C. Griffith"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -61446,6 +61861,7 @@
    "Andreas Merdes"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -61591,6 +62007,7 @@
    "Francisco-Javier Gamo"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -61694,6 +62111,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -61788,6 +62206,7 @@
    "Abraham G. Beyene"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -61940,6 +62359,7 @@
    "Bhanu P. Jena"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "Magnify",
   "organism": [
    "human"
@@ -62039,6 +62459,7 @@
    "Ting-Fang Wang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TT-ExM",
   "organism": [
    "monkey"
@@ -62177,6 +62598,7 @@
    "Akira Ono"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -62347,6 +62769,7 @@
    "A. Acker-Palmer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -62478,6 +62901,7 @@
    "Dragomir Milovanovic"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -62593,6 +63017,7 @@
    "Yang Liu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "Magnify",
   "organism": [
    "mouse"
@@ -62638,6 +63063,7 @@
    "Ke Hu"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "toxoplasma gondii"
@@ -62773,6 +63199,7 @@
    "Haibo Jiang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "BOOST",
   "organism": [
    "mouse",
@@ -63019,6 +63446,7 @@
    "Xiaoyu Shi"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "LR-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -63347,6 +63775,7 @@
    "Elif Nur Firat-Karalar"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -63417,6 +63846,7 @@
    "Ellen S. C. Bushell"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -63474,6 +63904,7 @@
    "Marc-Jan Gubbels"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "pan-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -63695,6 +64126,7 @@
    "Piere Gönczy"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "naegleria gruberi"
@@ -63817,6 +64249,7 @@
    "Zhe J. Liu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -63980,6 +64413,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "MoTissU-ExM",
   "organism": [
    "anopheles gambiae",
@@ -64123,6 +64557,7 @@
    "Jennifer T Wang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -64619,6 +65054,7 @@
    "Fan-Gang Tseng"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Naked-ExM",
   "organism": [
    "drosophila melanogaster"
@@ -64670,6 +65106,7 @@
    "David K. Breslow"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -64761,6 +65198,7 @@
    "Gustavo Arrizabalaga"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -64863,6 +65301,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -65056,6 +65495,7 @@
    "Isabelle Tardieux"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -65124,6 +65564,7 @@
    "Alice Meunier"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -65171,6 +65612,7 @@
    "Rita Tewari"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -65275,6 +65717,7 @@
    "Vasant Muralidharan"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -65405,6 +65848,7 @@
    "Xinghu Ji"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Ao-ExM",
   "organism": [
    "mouse"
@@ -65464,6 +65908,7 @@
    "Susanne Kramer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM / proExM",
   "organism": [
    "trypanosoma brucei"
@@ -65565,6 +66010,7 @@
    "Michele Solimena"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -65703,6 +66149,7 @@
    "Ke Hu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "toxoplasma gondii",
@@ -65855,6 +66302,7 @@
    "Clay Reid"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "macaca nemestrina",
@@ -65939,6 +66387,7 @@
    "Corinne Kostic"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -66098,6 +66547,7 @@
    "Stefan Hallermann"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExSIM",
   "organism": [],
   "organism_canonical": [],
@@ -66133,6 +66583,7 @@
    "Leann Tilley"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -66289,6 +66740,7 @@
    "Véronique Morel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "drosophila melanogaster",
@@ -66602,6 +67054,7 @@
    "Marion Silies"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -66690,6 +67143,7 @@
    "Norbert Perrimon"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -66759,6 +67213,7 @@
    "Markus Engstler"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "trypanosoma brucei"
@@ -66825,6 +67280,7 @@
    "Yu Shrike Zhang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExFLPAM",
   "organism": [
    "mouse"
@@ -66921,6 +67377,7 @@
    "Mathieu Brochet"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -67009,6 +67466,7 @@
    "Gaia Pigino"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -67163,6 +67621,7 @@
    "Christian Wegener"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -67259,6 +67718,7 @@
    "Christopher L. de Graffenried"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -67389,6 +67849,7 @@
    "Gautam Dey"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "sphaeroforma arctica",
@@ -67602,6 +68063,7 @@
    "Caroline Barisch"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "dictyostelium discoideum",
@@ -67709,6 +68171,7 @@
    "Carlos A. Saura"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -67772,6 +68235,7 @@
    "Mark T. Harnett"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Patch2MAP",
   "organism": [
    "human",
@@ -67979,6 +68443,7 @@
    "Charles Coutton"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -68077,6 +68542,7 @@
    "Christophe Arnoult"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -68259,6 +68725,7 @@
    "Luca Pesce"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -68400,6 +68867,7 @@
    "Nils C. Gauthier"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -68540,6 +69008,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -68685,6 +69154,7 @@
    "Ronald Roepman"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -68906,6 +69376,7 @@
    "Sebastian Lourido"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -68990,6 +69461,7 @@
    "Joerg Bewersdorf"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Unclearing Microscopy",
   "organism": [
    "mouse"
@@ -69152,6 +69624,7 @@
    "Li-An Chu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse",
@@ -69261,6 +69734,7 @@
    "Ginny G. Farías"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -69334,6 +69808,7 @@
    "Lukas C. Kapitein"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -69437,6 +69912,7 @@
    "Bo Wang"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Ex-ST",
   "organism": [
    "mouse"
@@ -69494,6 +69970,7 @@
    "Zoi Lygerou"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -69587,6 +70064,7 @@
    "Patrick Meraldi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -69709,6 +70187,7 @@
    "Jie Qin"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "Cyc-ExM",
   "organism": [
    "pig",
@@ -69866,6 +70345,7 @@
    "Silvio O. Rizzoli"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "X10ht",
   "organism": [
    "rat",
@@ -70460,6 +70940,7 @@
    "Richie E. Kohman"
   ],
   "article_type": "preprint",
+  "paper_focus": "development",
   "acronym": "ExBarSeq",
   "organism": [
    "mouse"
@@ -70533,6 +71014,7 @@
    "Martha S. Cyert"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -70746,6 +71228,7 @@
    "Pierre Gönczy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "caenorhabditis elegans"
@@ -71053,6 +71536,7 @@
    "Gustavo Arrizabalaga"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -71186,6 +71670,7 @@
    "Bo Duan"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "MiriEx",
   "organism": [
    "mouse"
@@ -71340,6 +71825,7 @@
    "André Schneider"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -71454,6 +71940,7 @@
    "Nurcan Üçeyler"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -71647,6 +72134,7 @@
    "Pierre Gönczy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "lecudina tuzetae"
@@ -71700,6 +72188,7 @@
    "Wei Min"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "MAGNIFIERS",
   "organism": [
    "mouse",
@@ -71872,6 +72361,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "dExPath",
   "organism": [
    "human",
@@ -72100,6 +72590,7 @@
    "Robert Mahen"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -72252,6 +72743,7 @@
    "Barry J Dickson"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExLLSM",
   "organism": [
    "drosophila melanogaster"
@@ -72333,6 +72825,7 @@
    "Benjamin D. Engel"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "chlamydomonas reinhardtii"
@@ -72444,6 +72937,7 @@
    "Tim Stearns"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -72636,6 +73130,7 @@
    "Laura A. Volpicelli-Daley"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -72737,6 +73232,7 @@
    "Ilaria Testa"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExSTED",
   "organism": [
    "lampetra fluviatilis"
@@ -72922,6 +73418,7 @@
    "Juliette Azimzadeh"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -73242,6 +73739,7 @@
    "Anne-Marie Tassin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "paramecium tetraurelia",
@@ -73406,6 +73904,7 @@
    "Clemens F. Kaminski"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "sars-cov-2"
@@ -73504,6 +74003,7 @@
    "Anand D. Jeyasekharan"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -73559,6 +74059,7 @@
    "Steven G. Thomas"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -73633,6 +74134,7 @@
    "Tiago F. Outeiro"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "X10",
   "organism": [
    "human",
@@ -73878,6 +74380,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -73986,6 +74489,7 @@
    "Julien Guizetti"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -74151,6 +74655,7 @@
    "Lukas C Kapitein"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -74308,6 +74813,7 @@
    "Katrin G. Heinze"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -74410,6 +74916,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "Protein-retention expansion microscopy",
   "organism": [
    "mouse"
@@ -74445,6 +74952,7 @@
    "Jens Lüders"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM, U-ExM",
   "organism": [
    "human"
@@ -74779,6 +75287,7 @@
    "Lee E. Eiden"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -74868,6 +75377,7 @@
    "Allan E Herbison"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -75010,6 +75520,7 @@
    "John Colyer"
   ],
   "article_type": "preprint",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -75112,6 +75623,7 @@
    "Torsten Ochsenreiter"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -75254,6 +75766,7 @@
    "Su Guo"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "LR-ExM",
   "organism": [
    "zebrafish"
@@ -75432,6 +75945,7 @@
    "Clemens F. Kaminski"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -75548,6 +76062,7 @@
    "Arjun Raj"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -75637,6 +76152,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -75823,6 +76339,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -76052,6 +76569,7 @@
    "Michael D. Nodine"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -76203,6 +76721,7 @@
    "Peng Yin"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Expansion-SABER",
   "organism": [
    "mouse"
@@ -76391,6 +76910,7 @@
    "Paolo Bianchini"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -76513,6 +77033,7 @@
    "Eric Betzig"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExLLSM",
   "organism": [
    "mouse",
@@ -76668,6 +77189,7 @@
    "Erin M. Schuman"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse",
@@ -76922,6 +77444,7 @@
    "Octavian Bucur"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -76958,6 +77481,7 @@
    "Ali Khademhosseini"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExMM",
   "organism": [
    "human",
@@ -77105,6 +77629,7 @@
    "Florian Mueller"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -77183,6 +77708,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -77207,6 +77733,7 @@
    "Edward S Boyden"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "drosophila",
@@ -77241,6 +77768,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -77276,6 +77804,7 @@
    "Arjun Raj"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -77344,6 +77873,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExPath",
   "organism": [
    "human"
@@ -77452,6 +77982,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -77479,6 +78010,7 @@
    "David Fitzpatrick"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "X10",
   "organism": [
    "mouse"
@@ -77683,6 +78215,7 @@
    "Richard Hans Robert Hahnloser"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExLSM",
   "organism": [
    "zebra finch"
@@ -77732,6 +78265,7 @@
    "Ralph Gräf"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "dictyostelium discoideum"
@@ -77788,6 +78322,7 @@
    "James M. Pullman"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -77830,6 +78365,7 @@
    "Stuart J. Shankland"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -77869,6 +78405,7 @@
    "Maija Vihinen-Ranta"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "african green monkey"
@@ -77982,6 +78519,7 @@
    "Kai Zinn"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -78014,6 +78552,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -78102,6 +78641,7 @@
    "Jadranka Loncarek"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "MAP",
   "organism": [
    "human",
@@ -78249,6 +78789,7 @@
    "Nicolas Unsain"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -78351,6 +78892,7 @@
    "Jeong-Yoon Park"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Cell-MAP",
   "organism": [],
   "organism_canonical": [],
@@ -78527,6 +79069,7 @@
    "Chiho Kawashima"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "BATTLE-1EX",
   "organism": [
    "mouse"
@@ -78584,6 +79127,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "research",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -78615,6 +79159,7 @@
    "Yanping Kuang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -78754,6 +79299,7 @@
    "Dawen Cai"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "miriEx",
   "organism": [
    "mouse",
@@ -78964,6 +79510,7 @@
    "Gregory A. Petsko"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -78991,6 +79538,7 @@
    "Keigo Kohara"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "BATTLE-1EX",
   "organism": [
    "mouse"
@@ -79130,6 +79678,7 @@
    "Clemens F. Kaminski"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -79203,6 +79752,7 @@
    "Amparo Acker-Palmer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -79306,6 +79856,7 @@
    "Michael P. Krahn"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -79535,6 +80086,7 @@
    "Florian Berger"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [],
   "organism_canonical": [],
@@ -79612,6 +80164,7 @@
    "Yongxin Zhao"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "caenorhabditis elegans",
@@ -79651,6 +80204,7 @@
    "Iva M. Tolić"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -79710,6 +80264,7 @@
    "Jiong Ma"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -79770,6 +80325,7 @@
    "Bi-Chang Chen"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -79801,6 +80357,7 @@
    "Jens C. Rekling"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -79846,6 +80403,7 @@
    "Irene Meyer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "dictyostelium discoideum"
@@ -79930,6 +80488,7 @@
    "Shigeo Okabe"
   ],
   "article_type": "research",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -79964,6 +80523,7 @@
    "Jin Zhang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -80006,6 +80566,7 @@
    "Thomas E. Lloyd"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -80064,6 +80625,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExCel",
   "organism": [
    "c. elegans"
@@ -80290,6 +80852,7 @@
    "Kiryl D. Piatkevich"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -80330,6 +80893,7 @@
    "José-Alain Sahel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "macaca fascicularis"
@@ -80651,6 +81215,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -80801,6 +81366,7 @@
    "Amparo Acker-Palmer"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -80886,6 +81452,7 @@
    "María E. Francia"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -81015,6 +81582,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -81269,6 +81837,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "EExM",
   "organism": [
    "rat"
@@ -81379,6 +81948,7 @@
    "Christian Henneberger"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -81559,6 +82129,7 @@
    "Karine Frénal"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -81646,6 +82217,7 @@
    "Maryse Lebrun"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -81768,6 +82340,7 @@
    "Jeremy M. Baskin"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "LExM",
   "organism": [],
   "organism_canonical": [],
@@ -81804,6 +82377,7 @@
    "Martino Calamai"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -81868,6 +82442,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Deco-ExM",
   "organism": [
    "mouse"
@@ -81962,6 +82537,7 @@
    "Karin Sadoul"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -82060,6 +82636,7 @@
    "Theodore Wensel"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -82226,6 +82803,7 @@
    "Morten S. Nielsen"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "pig"
@@ -82301,6 +82879,7 @@
    "Elly Nedivi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "MAP",
   "organism": [
    "mouse"
@@ -82433,6 +83012,7 @@
    "Ethan D. Goddard-Borger"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum"
@@ -82600,6 +83180,7 @@
    "Olivier Silvie"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -82671,6 +83252,7 @@
    "Simona Giunta"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -82763,6 +83345,7 @@
    "Victor G. Puelles"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExSRRF",
   "organism": [
    "human",
@@ -83146,6 +83729,7 @@
    "Laura L. Kiessling"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "human",
@@ -83248,6 +83832,7 @@
    "Stefan Wilhelm"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM, pan-ExM",
   "organism": [
    "mouse"
@@ -83335,6 +83920,7 @@
    "Sandra Citi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -83435,6 +84021,7 @@
    "Changfeng Wu"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "FLEM",
   "organism": [],
   "organism_canonical": [],
@@ -83558,6 +84145,7 @@
    "Sizun Jiang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExPRESSO",
   "organism": [
    "human"
@@ -84140,6 +84728,7 @@
    "Donglai Wei"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "zebrafish"
@@ -84178,6 +84767,7 @@
    "Seok-Gu Kang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "MAP",
   "organism": [
    "human"
@@ -84280,6 +84870,7 @@
    "Xiang Hao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "SMOP-ExSTED",
   "organism": [
    "human",
@@ -84491,6 +85082,7 @@
    "Francesco Cardarelli"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -84628,6 +85220,7 @@
    "Gerald Seifert"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -84768,6 +85361,7 @@
    "Yi-Ping Hsueh"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -84845,6 +85439,7 @@
    "Douglas D. Root"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "rabbit",
@@ -84918,6 +85513,7 @@
    "Andrew J. Holland"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -85091,6 +85687,7 @@
    "Elif Nur Firat-Karalar"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human",
@@ -85309,6 +85906,7 @@
    "Izzy Jayasinghe"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "10× EExM",
   "organism": [
    "rat"
@@ -85382,6 +85980,7 @@
    "Carlos Robello"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "neospora caninum"
@@ -85457,6 +86056,7 @@
    "Fedor V. Subach"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Octa-ExM",
   "organism": [
    "mouse"
@@ -85492,6 +86092,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -85980,6 +86581,7 @@
    "Helge Ewers"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -86010,6 +86612,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "caenorhabditis elegans"
@@ -86144,6 +86747,7 @@
    "Ann Marie Craig"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "MAP",
   "organism": [
    "mouse"
@@ -86555,6 +87159,7 @@
    "Pedro H. Gazzinelli‐Guimaraes"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "U-ExM",
   "organism": [
    "ascaris suum"
@@ -86611,6 +87216,7 @@
    "Jeffrey D. Dvorin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -86709,6 +87315,7 @@
    "Jens Rittscher"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "pan-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -86738,6 +87345,7 @@
    "Pingqiang Cai"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -86772,6 +87380,7 @@
    "Ankur Singh"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -86891,6 +87500,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -87015,6 +87625,7 @@
    "T. Tony Yang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Ex-beSTORM",
   "organism": [
    "human"
@@ -87269,6 +87880,7 @@
    "Bi-Chang Chen"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -87298,6 +87910,7 @@
    "Elina Mäntylä"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "IT-IF-ExM",
   "organism": [
    "canine"
@@ -87356,6 +87969,7 @@
    "Duncan Graham"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -87384,6 +87998,7 @@
    "Morten Schallburg Nielsen"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "domestic pig"
@@ -87520,6 +88135,7 @@
    "Cynthia Y. He"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "trypanosoma brucei"
@@ -87633,6 +88249,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -87685,6 +88302,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -87942,6 +88560,7 @@
    "Kristi S. Anseth"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "PhotoExM",
   "organism": [
    "mouse"
@@ -88029,6 +88648,7 @@
    "Hangjun Ke"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -88147,6 +88767,7 @@
    "Aussie Suzuki"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "3D-ExM",
   "organism": [
    "human",
@@ -88525,6 +89146,7 @@
    "David Moreira"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "discocelia plataet"
@@ -88626,6 +89248,7 @@
    "Susanne Kramer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -88698,6 +89321,7 @@
    "Kazuhisa Nakayama"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -88777,6 +89401,7 @@
    "Wanderley de Souza"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "tritrichomonas foetus"
@@ -88895,6 +89520,7 @@
    "Maria Barna"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "RiboExM",
   "organism": [
    "mouse",
@@ -89116,6 +89742,7 @@
    "Samuel Dean"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "trypanosoma brucei"
@@ -89197,6 +89824,7 @@
    "Tim-Wolf Gilberger"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -89257,6 +89885,7 @@
    "Mark Eddison"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "EASI-FISH",
   "organism": [
    "drosophila melanogaster"
@@ -89413,6 +90042,7 @@
    "Mario Delmar"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -89442,6 +90072,7 @@
    "Sabrina Absalon"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -89486,6 +90117,7 @@
    "Jaime Grutzendler"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -89741,6 +90373,7 @@
    "Jing Hughes"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -89824,6 +90457,7 @@
    "T. Tony Yang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "plTREx",
   "organism": [
    "human"
@@ -89939,6 +90573,7 @@
    "Karel Svoboda"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExA-SPIM",
   "organism": [
    "mouse",
@@ -90007,6 +90642,7 @@
    "Luis A. Herrera"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -90123,6 +90759,7 @@
    "Romain Gibeaux"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "xenopus laevis",
@@ -90182,6 +90819,7 @@
    "Camille Boutin"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "TissUExM",
   "organism": [
    "xenopus laevis"
@@ -90303,6 +90941,7 @@
    "Akio Masuda"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "human"
@@ -90415,6 +91054,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -90793,6 +91433,7 @@
    "Dragomir Milovanović"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -90912,6 +91553,7 @@
    "Yaqiong Guo"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "cryptosporidium parvum"
@@ -91002,6 +91644,7 @@
    "Torsten Ochsenreiter"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -91178,6 +91821,7 @@
    "Virginie Hamel"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -91217,6 +91861,7 @@
    "Guoping Feng"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExR",
   "organism": [
    "mouse"
@@ -91380,6 +92025,7 @@
    "Tiannan Guo"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExO",
   "organism": [],
   "organism_canonical": [],
@@ -91410,6 +92056,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -91536,6 +92183,7 @@
    "Gavin Arno"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -91607,6 +92255,7 @@
    "Anne Spang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "SPEx",
   "organism": [
    "human"
@@ -91715,6 +92364,7 @@
    "Mu He"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -92051,6 +92701,7 @@
    "Aussie Suzuki"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "12× 3D-ExM",
   "organism": [
    "human"
@@ -92108,6 +92759,7 @@
    "Vladimír Hampl"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "paratrimastix pyriformis"
@@ -92207,6 +92859,7 @@
    "Peter W Reddien"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "schmidtea mediterranea"
@@ -92274,6 +92927,7 @@
    "Suryaprakash Sambhara"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -92306,6 +92960,7 @@
    "Liqun Luo"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "drosophila"
@@ -92408,6 +93063,7 @@
    "Satyajit Mayor"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -92510,6 +93166,7 @@
    "Raju Tomer"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -92551,6 +93208,7 @@
    "Geert JPL Kops"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -92585,6 +93243,7 @@
    "Guillaume Montagnac"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -92655,6 +93314,7 @@
    "Julie Bossuyt"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "rabbit"
@@ -92807,6 +93467,7 @@
    "Vincent Timmerman"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -92878,6 +93539,7 @@
    "Matthew J. Paszek"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -92924,6 +93586,7 @@
    "Melina Schuh"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -92960,6 +93623,7 @@
    "Casper C Hoogenraad"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -93016,6 +93680,7 @@
    "Casper C. Hoogenraad"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "african green monkey"
@@ -93098,6 +93763,7 @@
    "Joshua J. Breunig"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -93177,6 +93843,7 @@
    "Reto Fiolka"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -93299,6 +93966,7 @@
    "Christine E Holt"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "xenopus laevis"
@@ -93421,6 +94089,7 @@
    "Alberto Cruz-Martín"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -93569,6 +94238,7 @@
    "Evangelos Kiskinis"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -93714,6 +94384,7 @@
    "Jung-Chi Liao"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -93806,6 +94477,7 @@
    "Melanie A Samuel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -93882,6 +94554,7 @@
    "Stuart J. Shankland"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -93913,6 +94586,7 @@
    "Ralph Gräf"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "dictyostelium"
@@ -93944,6 +94618,7 @@
    "Stuart J. Shankland"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -93978,6 +94653,7 @@
    "Michael D. Nodine"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "arabidopsis thaliana"
@@ -94088,6 +94764,7 @@
    "Annalisa Scimemi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -94145,6 +94822,7 @@
    "Carlos A. Saura"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -94187,6 +94865,7 @@
    "Anna Akhmanova"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -94233,6 +94912,7 @@
    "Pierre Gönczy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -94365,6 +95045,7 @@
    "Justin LP Benesch"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -94447,6 +95128,7 @@
    "Todd Charlton Sacktor"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -94536,6 +95218,7 @@
    "Jingyan Fu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "drosophila"
@@ -94609,6 +95292,7 @@
    "Klemens Engelberg"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [
    "toxoplasma gondii"
@@ -94675,6 +95359,7 @@
    "Laura A. Volpicelli-Daley"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -94761,6 +95446,7 @@
    "Ilya Bezprozvanny"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -94870,6 +95556,7 @@
    "Jadranka Loncarek"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -95001,6 +95688,7 @@
    "David K. Breslow"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -95092,6 +95780,7 @@
    "Christian Henneberger"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -95174,6 +95863,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -95259,6 +95949,7 @@
    "Klaus Ley"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "4x-ExM-Airyscan",
   "organism": [
    "human",
@@ -95421,6 +96112,7 @@
    "Jeremy F. Reiter"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "LR-ExSIM",
   "organism": [
    "human"
@@ -95538,6 +96230,7 @@
    "Ginny G. Farías"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "rat"
@@ -95573,6 +96266,7 @@
    "Mélanie Bonhivers"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma brucei"
@@ -95757,6 +96451,7 @@
    "Dawen Cai"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "drosophila melanogaster"
@@ -95975,6 +96670,7 @@
    "Markus Schwaninger"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -96044,6 +96740,7 @@
    "Matthew J. Kennedy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "rat"
@@ -96191,6 +96888,7 @@
    "Francesco S. Pavone"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -96251,6 +96949,7 @@
    "Tamal Das"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "dog"
@@ -96303,6 +97002,7 @@
    "Annalisa Scimemi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -96366,6 +97066,7 @@
    "Heidi Hehnly"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -96442,6 +97143,7 @@
    "Jadranka Loncarek"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -96582,6 +97284,7 @@
    "Claudia M. Moreno"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -96649,6 +97352,7 @@
    "Alexander R. Paredez"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "giardia lamblia"
@@ -96727,6 +97431,7 @@
    "Ian D Forsythe"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -96829,6 +97534,7 @@
    "Teresa Gómez-Isla"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -96951,6 +97657,7 @@
    "Congying Wu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -96989,6 +97696,7 @@
    "Douglas R. Green"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -97086,6 +97794,7 @@
    "Tobias M. Boeckers"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -97171,6 +97880,7 @@
    "Carole A. Parent"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -97272,6 +97982,7 @@
    "Andrew J. Holland"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -97369,6 +98080,7 @@
    "Elif Nur Firat-Karalar"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -97414,6 +98126,7 @@
    "Helen S Bateup"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -97481,6 +98194,7 @@
    "Rita Tewari"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -97542,6 +98256,7 @@
    "Marc-Jan Gubbels"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -97629,6 +98344,7 @@
    "Andrew Jon Holland"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -97701,6 +98417,7 @@
    "Tim Stearns"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -97787,6 +98504,7 @@
    "Mathieu Brochet"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei",
@@ -97882,6 +98600,7 @@
    "Ulrik Gether"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -97949,6 +98668,7 @@
    "Raúl Mendez"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -98031,6 +98751,7 @@
    "Tarun M. Kapoor"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -98099,6 +98820,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -98172,6 +98894,7 @@
    "Elmar Schiebel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -98529,6 +99252,7 @@
    "Gustavo Arrizabalaga"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -98663,6 +99387,7 @@
    "Jing Yuan"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium yoelii"
@@ -98777,6 +99502,7 @@
    "Sheila Nardelli"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -98892,6 +99618,7 @@
    "Etienne Morel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -98926,6 +99653,7 @@
    "Lorraine J. Gudas"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -99057,6 +99785,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -99136,6 +99865,7 @@
    "Davide Calebiro"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -99251,6 +99981,7 @@
    "Carlos Robello"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "trypanosoma cruzi"
@@ -99312,6 +100043,7 @@
    "Laura Trinkle-Mulcahy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "X10",
   "organism": [],
   "organism_canonical": [],
@@ -99413,6 +100145,7 @@
    "Ronald Roepman"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -99491,6 +100224,7 @@
    "Vincent Timmerman"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -99564,6 +100298,7 @@
    "Geert J.P.L. Kops"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -99638,6 +100373,7 @@
    "Shannon Farris"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "mouse"
@@ -99724,6 +100460,7 @@
    "Rajshekhar Y. Gaji"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -99789,6 +100526,7 @@
    "I. Bezprozvanny"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -99879,6 +100617,7 @@
    "Joachim Schachtner"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "tribolium castaneum"
@@ -99919,6 +100658,7 @@
    "Pilnam Kim"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "whole-ExM",
   "organism": [
    "mouse"
@@ -99988,6 +100728,7 @@
    "Angelo Poletti"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -100055,6 +100796,7 @@
    "Mathieu Brochet"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium berghei"
@@ -100171,6 +100913,7 @@
    "Travis H. Stracker"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -100252,6 +100995,7 @@
    "Lu Wei"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "VISTA",
   "organism": [
    "mouse",
@@ -100475,6 +101219,7 @@
    "Tiannan Guo"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "FAXP",
   "organism": [
    "mouse",
@@ -100582,6 +101327,7 @@
    "Edward S. Boyden"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "multiExR",
   "organism": [
    "mouse"
@@ -100928,6 +101674,7 @@
    "Kai Lei"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "C-MAP",
   "organism": [
    "schmidtea mediterranea"
@@ -101190,6 +101937,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "eMAP",
   "organism": [
    "mouse"
@@ -101664,6 +102412,7 @@
    "Joshua C. Vaughan"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "GloMAP",
   "organism": [
    "mouse"
@@ -101711,6 +102460,7 @@
    "W.E. Moerner"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "toxoplasma gondii"
@@ -101807,6 +102557,7 @@
    "Shahar Alon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExSeq",
   "organism": [
    "human"
@@ -101890,6 +102641,7 @@
    "Paul Guichard"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -102078,6 +102830,7 @@
    "Jadranka Loncarek"
   ],
   "article_type": "book_chapter",
+  "paper_focus": "development",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -102125,6 +102878,7 @@
    "Virginie Hamel"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse",
@@ -102288,6 +103042,7 @@
    "Megan A. Stiles"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "proExM",
   "organism": [
    "rat"
@@ -102435,6 +103190,7 @@
    "Julien Vermot"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "TissUExM",
   "organism": [
    "zebrafish",
@@ -102518,6 +103274,7 @@
    "Xiaoyu Shi"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -102547,6 +103304,7 @@
    "Xiaoyu Shi"
   ],
   "article_type": "protocol",
+  "paper_focus": "development",
   "acronym": "LR-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -102681,6 +103439,7 @@
    "Leah F. Rosin"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "U-ExM-IF-FISH",
   "organism": [
    "drosophila melanogaster"
@@ -102831,6 +103590,7 @@
    "Jae-Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "ExELAST",
   "organism": [
    "mouse"
@@ -102965,6 +103725,7 @@
    "Nicole Endlich"
   ],
   "article_type": "review",
+  "paper_focus": "review",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -102990,6 +103751,7 @@
    "T. Tony Yang"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "Ex-dSTORM",
   "organism": [
    "human"
@@ -103207,6 +103969,7 @@
    "Eva Gluenz"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -103305,6 +104068,7 @@
    "Michela Deleidi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -103424,6 +104188,7 @@
    "Kaspar Podgorski"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "mouse"
@@ -103546,6 +104311,7 @@
    "Sandra Citi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -103630,6 +104396,7 @@
    "Jeffrey D. Dvorin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -103744,6 +104511,7 @@
    "Pablo Huertas"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -103826,6 +104594,7 @@
    "Tobias M. Boeckers"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "TREx",
   "organism": [
    "human"
@@ -104011,6 +104780,7 @@
    "Young-Gyu Yoon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "whole-body ExM",
   "organism": [
    "mouse"
@@ -104063,6 +104833,7 @@
    "Bianxiao Cui"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -104090,6 +104861,7 @@
    "Vasant Muralidharan"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -104194,6 +104966,7 @@
    "Jae‐Byum Chang"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -104226,6 +104999,7 @@
    "Gustavo Arrizabalaga"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -104351,6 +105125,7 @@
    "Lilach Sheiner"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -104474,6 +105249,7 @@
    "Dario R. Alessi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -104540,6 +105316,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -104604,6 +105381,7 @@
    "Ken-Ichi Takemaru"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -104713,6 +105491,7 @@
    "Sarah Gallois-Montbrun"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human",
@@ -104823,6 +105602,7 @@
    "S. Lawrence Zipursky"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [
    "drosophila melanogaster"
@@ -104908,6 +105688,7 @@
    "Madhu G. Tapadia"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila"
@@ -104976,6 +105757,7 @@
    "Hisham Bazzi"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -105153,6 +105935,7 @@
    "Ingrid Hoffmann"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [],
   "organism_canonical": [],
@@ -105200,6 +105983,7 @@
    "Isabelle Sagot"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "saccharomyces cerevisiae"
@@ -105295,6 +106079,7 @@
    "Jeffrey D. Dvorin"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium falciparum"
@@ -105441,6 +106226,7 @@
    "Nurcan Üçeyler"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -105503,6 +106289,7 @@
    "Tobias M. Boeckers"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse",
@@ -105650,6 +106437,7 @@
    "Nicholas T. Ingolia"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -105729,6 +106517,7 @@
    "Xuecai Ge"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -105757,6 +106546,7 @@
    "Chad G. Pearson"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "tetrahymena thermophila"
@@ -105837,6 +106627,7 @@
    "Jing Yuan"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium yoelii"
@@ -105901,6 +106692,7 @@
    "Jan Tachezy"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "trichomonas vaginalis"
@@ -106000,6 +106792,7 @@
    "Alison Patteson"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -106090,6 +106883,7 @@
    "Ruixuan Gao"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "GAMSI",
   "organism": [
    "mouse"
@@ -106223,6 +107017,7 @@
    "Eli Arama"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "drosophila melanogaster"
@@ -106320,6 +107115,7 @@
    "Eric A Vitriol"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [],
   "organism_canonical": [],
@@ -106349,6 +107145,7 @@
    "Gautam Dey"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "saccharomyces cerevisiae"
@@ -106425,6 +107222,7 @@
    "William T. Dauer"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "mouse"
@@ -106485,6 +107283,7 @@
    "Dominique Soldati-Favre"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "cryo-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -106540,6 +107339,7 @@
    "Mathieu Gissot"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii",
@@ -106645,6 +107445,7 @@
    "Congying Wu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -106705,6 +107506,7 @@
    "Mathieu Gissot"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "toxoplasma gondii"
@@ -106799,6 +107601,7 @@
    "Hari Shroff"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "caenorhabditis elegans"
@@ -106889,6 +107692,7 @@
    "Scott E. Lindner"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "plasmodium yoelii"
@@ -107027,6 +107831,7 @@
    "Ekaterina Pchitskaya"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "proExM",
   "organism": [],
   "organism_canonical": [],
@@ -107118,6 +107923,7 @@
    "Maude F. Lévêque"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "leishmania mexicana"
@@ -107211,6 +108017,7 @@
    "Mingxi Liu"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "mouse"
@@ -107309,6 +108116,7 @@
    "Jeffrey R. Moffitt"
   ],
   "article_type": "research",
+  "paper_focus": "development",
   "acronym": "bacterial-MERFISH",
   "organism": [
    "escherichia coli",
@@ -107415,6 +108223,7 @@
    "Daiju Kitagawa"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "human"
@@ -107518,6 +108327,7 @@
    "Lukáš Čajánek"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExM",
   "organism": [
    "human"
@@ -107602,6 +108412,7 @@
    "Wallace F. Marshall"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "U-ExM",
   "organism": [
    "stentor pyriformis"
@@ -107650,6 +108461,7 @@
    "Shahar Alon"
   ],
   "article_type": "research",
+  "paper_focus": "application",
   "acronym": "ExSeq",
   "organism": [
    "human"
